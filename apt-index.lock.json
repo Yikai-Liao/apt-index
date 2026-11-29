@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T10:32:01+00:00",
+  "generated_at": "2026-11-29T10:31:32+00:00",
   "packages": {
     "bat": {
       "architectures": {
@@ -2080,13 +2080,13 @@
       "architectures": {
         "amd64": {
           "artifact": {
-            "asset_name": "VutronMusic-4.1.0_linux_amd64.deb",
+            "asset_name": "VutronMusic-4.2.0_linux_amd64.deb",
             "control": {
               "Architecture": "amd64",
               "Depends": "libgtk-3-0, libnotify4, libnss3, libxss1, libxtst6, xdg-utils, libatspi2.0-0, libuuid1, libsecret-1-0",
               "Description": "\n .",
               "Homepage": "https://github.com/stark81",
-              "Installed-Size": "550790",
+              "Installed-Size": "550794",
               "License": "MIT",
               "Maintainer": "stark81 <qq2995734001@gmail.com>",
               "Package": "vutronmusic",
@@ -2094,30 +2094,30 @@
               "Recommends": "libappindicator3-1",
               "Section": "default",
               "Vendor": "stark81 <qq2995734001@gmail.com>",
-              "Version": "4.1.0"
+              "Version": "4.2.0"
             },
-            "filename": "vutronmusic_4.1.0_amd64.deb",
-            "md5": "83ef8385a241035730bcd18a8d5e388b",
-            "sha1": "faddca5026a144aa29723f92ec08a64005f07282",
-            "sha256": "3eab6e6ab9f7eda8ea757b9c1eb637f59d128adaebb72a3b500dd26ce9d459fa",
-            "sha512": "d290ddc494ff7e78b46ca60135df68962d9c22c2b4b393842a81e5b4f7ae90dc2e49dbbe6b7b76fbcc7c88f9faed66c2ddb1280eaef16464ba3b92d7de3ec569",
-            "size": 164905308,
-            "upstream_version": "v4.1.0",
-            "url": "https://github.com/stark81/VutronMusic/releases/download/v4.1.0/VutronMusic-4.1.0_linux_amd64.deb"
+            "filename": "vutronmusic_4.2.0_amd64.deb",
+            "md5": "76ac3dd0b86a9d8c877bc45369965864",
+            "sha1": "b56b3b7feb4293116cc18f824ecbcbcdaae325aa",
+            "sha256": "1280ba727bd2152f947d769b2dd0707155486f8af7e8b57d200f49a688c79237",
+            "sha512": "caf82d8ebb6728d31097505ffb296765d50e2077e034cee1cb8b6db98398f14c5f9cbc1da8ff30637a29b0d8f8ee70cb1a7fbb0604f208c1bd2e9f388c5c5f75",
+            "size": 164952804,
+            "upstream_version": "v4.2.0",
+            "url": "https://github.com/stark81/VutronMusic/releases/download/v4.2.0/VutronMusic-4.2.0_linux_amd64.deb"
           },
-          "resolved_at": "2026-11-26T10:58:39+00:00",
+          "resolved_at": "2026-11-29T10:31:26+00:00",
           "source": "github",
           "update_policy": "track"
         },
         "arm64": {
           "artifact": {
-            "asset_name": "VutronMusic-4.1.0_linux_arm64.deb",
+            "asset_name": "VutronMusic-4.2.0_linux_arm64.deb",
             "control": {
               "Architecture": "arm64",
               "Depends": "libgtk-3-0, libnotify4, libnss3, libxss1, libxtst6, xdg-utils, libatspi2.0-0, libuuid1, libsecret-1-0",
               "Description": "\n .",
               "Homepage": "https://github.com/stark81",
-              "Installed-Size": "555484",
+              "Installed-Size": "555488",
               "License": "MIT",
               "Maintainer": "stark81 <qq2995734001@gmail.com>",
               "Package": "vutronmusic",
@@ -2125,18 +2125,18 @@
               "Recommends": "libappindicator3-1",
               "Section": "default",
               "Vendor": "stark81 <qq2995734001@gmail.com>",
-              "Version": "4.1.0"
+              "Version": "4.2.0"
             },
-            "filename": "vutronmusic_4.1.0_arm64.deb",
-            "md5": "598625664e4d36c314aff8d3412130a3",
-            "sha1": "6f7520e920d2f99f346cf1c4ccbbd2afbf9e552d",
-            "sha256": "7919964570b57b94793f71b8bb656148668b92933b882d8788e4a030bb77c918",
-            "sha512": "b0dacd6aebf445d47562547213be6baa6d090ce3a9d14d85ecbc82ac9a3c5debde87d58973a78eb78a66b2fefa42ee123afbf9e9551d04b821c62bfb12e3c35e",
-            "size": 159114776,
-            "upstream_version": "v4.1.0",
-            "url": "https://github.com/stark81/VutronMusic/releases/download/v4.1.0/VutronMusic-4.1.0_linux_arm64.deb"
+            "filename": "vutronmusic_4.2.0_arm64.deb",
+            "md5": "caeac9dbe44ca24e50e9184104b8fd40",
+            "sha1": "25745670bdd537ceb18c650c241d501a040bd818",
+            "sha256": "a4ea187fd740838e68c38189f7e87085ecba5a89b447b78f6259eba6735ef345",
+            "sha512": "46259b42498c7ed2eec059ff4891b9a3b839b1c15eee3311e9a2bfaff1fe36fe0c18925600c13df758b28a9f36180917181bad18a1f39933715e9f314cce0320",
+            "size": 159116176,
+            "upstream_version": "v4.2.0",
+            "url": "https://github.com/stark81/VutronMusic/releases/download/v4.2.0/VutronMusic-4.2.0_linux_arm64.deb"
           },
-          "resolved_at": "2026-11-26T10:58:41+00:00",
+          "resolved_at": "2026-11-29T10:31:32+00:00",
           "source": "github",
           "update_policy": "track"
         }
