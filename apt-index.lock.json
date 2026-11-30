@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T10:31:32+00:00",
+  "generated_at": "2026-11-30T11:45:45+00:00",
   "packages": {
     "bat": {
       "architectures": {
@@ -868,9 +868,9 @@
             "sha512": "a9720394ca411aa7f9cff8fd95f37feda9390b7b6597fc4a35e2454cafff780a0cab2174b762f66368c43aeb6db78d6729e2d551fd7502757ed99154522c1355",
             "size": 41080148,
             "upstream_version": "v0.9.5",
-            "url": "https://github.com/Vialibrex/FlClash/releases/download/v0.9.5/FlClash-0.9.5-linux-amd64.deb"
+            "url": "https://github.com/concord-net/FlClash/releases/download/v0.9.5/FlClash-0.9.5-linux-amd64.deb"
           },
-          "resolved_at": "2026-11-27T10:56:28+00:00",
+          "resolved_at": "2026-11-30T11:43:30+00:00",
           "source": "github",
           "update_policy": "track"
         },
@@ -896,9 +896,9 @@
             "sha512": "d2458fa91e266600778667eb80066f6e10bb6df92297d937b8a11706f7383781036da380ed5d266c010a964b13c685365d57cb88fdb11f99fe7ef055ecd27e80",
             "size": 37388940,
             "upstream_version": "v0.9.5",
-            "url": "https://github.com/Vialibrex/FlClash/releases/download/v0.9.5/FlClash-0.9.5-linux-arm64.deb"
+            "url": "https://github.com/concord-net/FlClash/releases/download/v0.9.5/FlClash-0.9.5-linux-arm64.deb"
           },
-          "resolved_at": "2026-11-27T10:56:29+00:00",
+          "resolved_at": "2026-11-30T11:43:31+00:00",
           "source": "github",
           "update_policy": "track"
         }
@@ -1647,13 +1647,13 @@
       "architectures": {
         "amd64": {
           "artifact": {
-            "asset_name": "linuxqq_3.2.35-54395_amd64.deb",
+            "asset_name": "linuxqq_3.2.36-55123_amd64.deb",
             "control": {
               "Architecture": "amd64",
               "Depends": "libgtk-3-0, libnotify4, libnss3, libxss1, libxtst6, xdg-utils, libatspi2.0-0, libuuid1, libsecret-1-0",
               "Description": "\n  QQ",
               "Homepage": "https://im.qq.com",
-              "Installed-Size": "625692",
+              "Installed-Size": "628921",
               "License": "unknown",
               "Maintainer": "Tencent <QQ-Team@tencent.com>",
               "Package": "linuxqq",
@@ -1661,30 +1661,30 @@
               "Recommends": "libappindicator3-1",
               "Section": "default",
               "Vendor": "Tencent <QQ-Team@tencent.com>",
-              "Version": "3.2.35-54395"
+              "Version": "3.2.36-55123"
             },
-            "filename": "linuxqq_3.2.35-54395_amd64.deb",
-            "md5": "816b3c7967761f1215316feb737c4d80",
-            "sha1": "828699e6707d2714e79a87e87a814963c1362017",
-            "sha256": "7de03862327abbd16da27130413698c9517782b27194afc593bc3abf9b55f9ac",
-            "sha512": "c1dc085f2b50702a7c408aa6b89754ea5588c0646cf259fdf5c34a63f9883e0617008d6503469e6ae25e85bd1fd4063b56d8479dcd86529587c21a7f7316e95c",
-            "size": 188287504,
-            "upstream_version": "3.2.35_54395",
-            "url": "https://qqdl.gtimg.cn/qqfile/QQNT/9.9.37/beta/816b3c79/linuxqq_3.2.35-54395_amd64.deb"
+            "filename": "linuxqq_3.2.36-55123_amd64.deb",
+            "md5": "c5991759baa45f49e03780b7570cc075",
+            "sha1": "1e6ad5ae81469d28d06430244ed8ed7947a6fe16",
+            "sha256": "92336673431dee3a06f5bb5143bac0127617515c10383e712791106ad3314a9f",
+            "sha512": "19c52c9840fc68f4fac0a5ac6e88e636c1310fb03cd5ef5f2fa5982c1d37d7c0d9f82b29d2419400c99e09cee1b6a6c331353040e19fcd0ba76bd6973d8575bb",
+            "size": 189042132,
+            "upstream_version": "3.2.36_55123",
+            "url": "https://qqdl.gtimg.cn/qqfile/QQNT/9.9.38/beta/c5991759/linuxqq_3.2.36-55123_amd64.deb"
           },
-          "resolved_at": "2026-10-30T08:43:53+00:00",
+          "resolved_at": "2026-11-30T11:44:36+00:00",
           "source": "aur",
           "update_policy": "track"
         },
         "arm64": {
           "artifact": {
-            "asset_name": "linuxqq_3.2.35-54395_arm64.deb",
+            "asset_name": "linuxqq_3.2.36-55123_arm64.deb",
             "control": {
               "Architecture": "arm64",
               "Depends": "libgtk-3-0, libnotify4, libnss3, libxss1, libxtst6, xdg-utils, libatspi2.0-0, libuuid1, libsecret-1-0",
               "Description": "\n  QQ",
               "Homepage": "https://im.qq.com",
-              "Installed-Size": "657652",
+              "Installed-Size": "662850",
               "License": "unknown",
               "Maintainer": "Tencent <QQ-Team@tencent.com>",
               "Package": "linuxqq",
@@ -1692,18 +1692,18 @@
               "Recommends": "libappindicator3-1",
               "Section": "default",
               "Vendor": "Tencent <QQ-Team@tencent.com>",
-              "Version": "3.2.35-54395"
+              "Version": "3.2.36-55123"
             },
-            "filename": "linuxqq_3.2.35-54395_arm64.deb",
-            "md5": "151465e82e10acb14e2b986a1ffa50ad",
-            "sha1": "d84b023eee6ed05868181af61ffbc36e91818f57",
-            "sha256": "5f93ea62347dd772c7be4115413c95d2a60d189f3dd81bc194834bd4d7343cf2",
-            "sha512": "adb5c09354deacc3568607bbea95afcdc8f7c1c076761f08531bc8fcb6bcafdad9c704608635f6680f928c2b7d9bdee26cb4a6cdbcef335cb94566e5c88992c9",
-            "size": 208717176,
-            "upstream_version": "3.2.35_54395",
-            "url": "https://qqdl.gtimg.cn/qqfile/QQNT/9.9.37/beta/816b3c79/linuxqq_3.2.35-54395_arm64.deb"
+            "filename": "linuxqq_3.2.36-55123_arm64.deb",
+            "md5": "b53ceae660f83b8f2d4ee172557115ca",
+            "sha1": "61c47cfd8dd54732fc6a258eb10a298584fcc9f3",
+            "sha256": "9cb27974987d012d4997f7f86c5dabae0e8393f309c3171913a4eb815f771b25",
+            "sha512": "6735c6d6badcd09a134e4f898a31105975fba2eb806f1a9450ddeaae72e9cab101b43295a78980a7dfb6723e6e7c4087c431cead497a2835f719a18a09e53816",
+            "size": 210107460,
+            "upstream_version": "3.2.36_55123",
+            "url": "https://qqdl.gtimg.cn/qqfile/QQNT/9.9.38/beta/c5991759/linuxqq_3.2.36-55123_arm64.deb"
           },
-          "resolved_at": "2026-10-30T08:45:03+00:00",
+          "resolved_at": "2026-11-30T11:45:45+00:00",
           "source": "aur",
           "update_policy": "track"
         }
