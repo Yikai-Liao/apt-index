@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T11:45:45+00:00",
+  "generated_at": "2026-12-01T19:35:13+00:00",
   "packages": {
     "bat": {
       "architectures": {
@@ -66,13 +66,13 @@
       "architectures": {
         "amd64": {
           "artifact": {
-            "asset_name": "beekeeper-studio_6.3.3_amd64.deb",
+            "asset_name": "beekeeper-studio_6.3.4_amd64.deb",
             "control": {
               "Architecture": "amd64",
               "Depends": "libgtk-3-0, libnotify4, libnss3, libxss1, libxtst6, xdg-utils, libatspi2.0-0, libuuid1, libsecret-1-0, gnupg",
               "Description": "\n  An easy-to use SQL query editor and database UI for Mac, Windows, and Linux",
               "Homepage": "https://github.com/beekeeper-studio/beekeeper-studio#readme",
-              "Installed-Size": "1158268",
+              "Installed-Size": "1158271",
               "License": "unknown",
               "Maintainer": "Beekeeper Studio Team <matthew@rathbonelabs.com>",
               "Package": "beekeeper-studio",
@@ -80,30 +80,30 @@
               "Recommends": "libappindicator3-1",
               "Section": "default",
               "Vendor": "Beekeeper Studio Team <matthew@rathbonelabs.com>",
-              "Version": "6.3.3"
+              "Version": "6.3.4"
             },
-            "filename": "beekeeper-studio_6.3.3_amd64.deb",
-            "md5": "135816ac77763902795eb2900bcbbb94",
-            "sha1": "b793209bbeaf98a21eb50b4345503c97e5a7d5aa",
-            "sha256": "1541700120a26cb81c69a4570c9f73d2931555a48a409dc083bc51a1b6345455",
-            "sha512": "728f6d641b844920311977f3add7e31ab787941c6b75ae3401172c541f75b598c90af09a2ab0a0eeeea42d8074716b829d6753a36267debf911b2496e3f3f8e4",
-            "size": 274344460,
-            "upstream_version": "v6.3.3",
-            "url": "https://github.com/beekeeper-studio/beekeeper-studio/releases/download/v6.3.3/beekeeper-studio_6.3.3_amd64.deb"
+            "filename": "beekeeper-studio_6.3.4_amd64.deb",
+            "md5": "38b1e57fe1bce32e7590adf6c0644aeb",
+            "sha1": "68107626ea37d8c21123c92f6ba07835e1080ba0",
+            "sha256": "5e9b71ab7b4b8d69bcbf62cd1e0fcae3360d68dfd8502ddae4603e72e7e957e9",
+            "sha512": "eb129730cdea4577feb71515c7c2bfc6d569eba81686ee98a9bfdfc5ff7f47ede8acc777864f1b047d001872107723a8b7ae5b1dc7553612e663b9085acfc44b",
+            "size": 274664344,
+            "upstream_version": "v6.3.4",
+            "url": "https://github.com/beekeeper-studio/beekeeper-studio/releases/download/v6.3.4/beekeeper-studio_6.3.4_amd64.deb"
           },
-          "resolved_at": "2026-11-20T10:05:29+00:00",
+          "resolved_at": "2026-12-01T19:25:29+00:00",
           "source": "github",
           "update_policy": "track"
         },
         "arm64": {
           "artifact": {
-            "asset_name": "beekeeper-studio_6.3.3_arm64.deb",
+            "asset_name": "beekeeper-studio_6.3.4_arm64.deb",
             "control": {
               "Architecture": "arm64",
               "Depends": "libgtk-3-0, libnotify4, libnss3, libxss1, libxtst6, xdg-utils, libatspi2.0-0, libuuid1, libsecret-1-0, gnupg",
               "Description": "\n  An easy-to use SQL query editor and database UI for Mac, Windows, and Linux",
               "Homepage": "https://github.com/beekeeper-studio/beekeeper-studio#readme",
-              "Installed-Size": "1155976",
+              "Installed-Size": "1155979",
               "License": "unknown",
               "Maintainer": "Beekeeper Studio Team <matthew@rathbonelabs.com>",
               "Package": "beekeeper-studio",
@@ -111,18 +111,18 @@
               "Recommends": "libappindicator3-1",
               "Section": "default",
               "Vendor": "Beekeeper Studio Team <matthew@rathbonelabs.com>",
-              "Version": "6.3.3"
+              "Version": "6.3.4"
             },
-            "filename": "beekeeper-studio_6.3.3_arm64.deb",
-            "md5": "b854ef8f9da66f606509ac22873bd484",
-            "sha1": "f8d377a9b161c309bf57f913b0dd830735deb787",
-            "sha256": "54422a4be3c81ce7b3bde7ed7b1a0a32fdc318329001599a4f9eda5892a7a12e",
-            "sha512": "ab49979f0d5837259fbcddda73b4cc2b24ef5b5c7d1ea0349ceda8f4481d135ef5e5875761124027fe24bf57f0bad88678220699d4573f43f707b4a7eb11fb43",
-            "size": 266961104,
-            "upstream_version": "v6.3.3",
-            "url": "https://github.com/beekeeper-studio/beekeeper-studio/releases/download/v6.3.3/beekeeper-studio_6.3.3_arm64.deb"
+            "filename": "beekeeper-studio_6.3.4_arm64.deb",
+            "md5": "c21de87f759dd4f8e0fe02cf32437d9c",
+            "sha1": "66d84a36a7815c5b419d1eebd086b9a18dd1317a",
+            "sha256": "fa75858d5d80b1bf5fbd62c7973f2a241e2df8ff0ef2b603f62cc90558969275",
+            "sha512": "75f09951dc5efa592cb3f957af5e117448c25b04d720919057ab9c3f108d426c2d7c140c8f05715d0ca899890c6909d99a787cc4bb05f64f48b78ee7febefc5a",
+            "size": 266857952,
+            "upstream_version": "v6.3.4",
+            "url": "https://github.com/beekeeper-studio/beekeeper-studio/releases/download/v6.3.4/beekeeper-studio_6.3.4_arm64.deb"
           },
-          "resolved_at": "2026-11-20T10:05:36+00:00",
+          "resolved_at": "2026-12-01T19:25:33+00:00",
           "source": "github",
           "update_policy": "track"
         }
@@ -263,31 +263,31 @@
       "architectures": {
         "amd64": {
           "artifact": {
-            "asset_name": "cloudflare-warp-bin-2026.8.2115.0.deb",
+            "asset_name": "cloudflare-warp-bin-2026.9.3927.0.deb",
             "control": {
               "Architecture": "amd64",
               "Depends": "libdbus-1-3, libc6, iproute2, nftables, gnupg2, libcap2-bin, libnss3-tools, ca-certificates, libpcap0.8, libtss2-esys-3.0.2-0t64, libtss2-tctildr0t64, desktop-file-utils, libayatana-appindicator3-1, libwebkit2gtk-4.1-0",
               "Description": "Cloudflare WARP Client",
               "Homepage": "https://1.1.1.1",
-              "Installed-Size": "220811",
+              "Installed-Size": "226553",
               "License": "unknown",
               "Maintainer": "Cloudflare <support@cloudflare.com>",
               "Package": "cloudflare-warp",
               "Priority": "optional",
               "Section": "net",
               "Suggests": "traceroute",
-              "Version": "2026.8.2115.0"
+              "Version": "2026.9.3927.0"
             },
-            "filename": "cloudflare-warp_2026.8.2115.0_amd64.deb",
-            "md5": "6e2eaf6df1f34cd4a1e82b558702d9ee",
-            "sha1": "a3062749ccdda26bbc4f46047d14779550887ead",
-            "sha256": "021bfd4741366ee8cb24b71609bbfdf2df4182c7b72fd63fd1520f43092f5747",
-            "sha512": "503ce026bfa0c22abb610823567c2b0d6f56ad41c9ed45c92eabff6872ebef4ca39d5f10a7517ecc61fe24d1d46cbe4394981abc40bd117dbbd2355cd096ef96",
-            "size": 74679294,
-            "upstream_version": "2026.8.2115.0",
-            "url": "https://pkg.cloudflareclient.com/pool/resolute/main/c/cloudflare-warp/cloudflare-warp_2026.8.2115.0_amd64.deb"
+            "filename": "cloudflare-warp_2026.9.3927.0_amd64.deb",
+            "md5": "54b59cadf92652aa5ce3bccf911eadbe",
+            "sha1": "77703dc428db25cea8d04080c63b142f1c3d3079",
+            "sha256": "5287d98df7ba9d24f3e4b58e56595e3ce3cb48a0c80b45a7b4f3b76b7b072707",
+            "sha512": "13cb50799f6b8c0a6eaca587bbd09eac9d31fae14053120ec19630a1f24f48009108133ecbf30727be6b906491f4e04f54f2dcd2317ef6d5d8bacc46f861d36f",
+            "size": 76944270,
+            "upstream_version": "2026.9.3927.0",
+            "url": "https://pkg.cloudflareclient.com/pool/resolute/main/c/cloudflare-warp/cloudflare-warp_2026.9.3927.0_amd64.deb"
           },
-          "resolved_at": "2026-10-27T07:56:08+00:00",
+          "resolved_at": "2026-12-01T19:25:28+00:00",
           "source": "aur",
           "update_policy": "track"
         }
@@ -361,14 +361,14 @@
       "architectures": {
         "amd64": {
           "artifact": {
-            "asset_name": "cursor_3.32.10_amd64.deb",
+            "asset_name": "cursor_3.32.24_amd64.deb",
             "control": {
               "Architecture": "amd64",
               "Conflicts": "cursor",
               "Depends": "ca-certificates, libasound2 (>= 1.0.17) | libasound2t64 (>= 1.0.17), libatk-bridge2.0-0 (>= 2.5.3) | libatk-bridge2.0-0t64 (>= 2.5.3), libatk1.0-0 (>= 2.11.90) | libatk1.0-0t64 (>= 2.11.90), libatspi2.0-0 (>= 2.9.90) | libatspi2.0-0t64 (>= 2.9.90), libc6 (>= 2.16), libc6 (>= 2.17), libc6 (>= 2.2.5), libc6 (>= 2.25), libc6 (>= 2.28), libc6 (>= 2.4), libcairo2 (>= 1.6.0) | libcairo2t64 (>= 1.6.0), libcups2 (>= 1.6.0) | libcups2t64 (>= 1.6.0), libcurl3-gnutls | libcurl3-nss | libcurl4 | libcurl3, libdbus-1-3 (>= 1.9.14) | libdbus-1-3t64 (>= 1.9.14), libexpat1 (>= 2.1~beta3) | libexpat1t64 (>= 2.1~beta3), libgbm1 (>= 17.1.0~rc2) | libgbm1t64 (>= 17.1.0~rc2), libglib2.0-0 (>= 2.12.0) | libglib2.0-0t64 (>= 2.12.0), libglib2.0-0 (>= 2.39.4) | libglib2.0-0t64 (>= 2.39.4), libgtk-3-0 (>= 3.9.10) | libgtk-3-0t64 (>= 3.9.10), libgtk-3-0 (>= 3.9.10) | libgtk-3-0t64 (>= 3.9.10) | libgtk-4-1 | libgtk-4-1t64, libnspr4 (>= 2:4.9-2~) | libnspr4t64 (>= 2:4.9-2~), libnss3 (>= 2:3.30) | libnss3t64 (>= 2:3.30), libnss3 (>= 3.26) | libnss3t64 (>= 3.26), libpango-1.0-0 (>= 1.14.0) | libpango-1.0-0t64 (>= 1.14.0), libudev1 (>= 183), libx11-6 | libx11-6t64, libx11-6 (>= 2:1.4.99.1) | libx11-6t64 (>= 2:1.4.99.1), libxcb1 (>= 1.9.2) | libxcb1t64 (>= 1.9.2), libxcomposite1 (>= 1:0.4.4-1) | libxcomposite1t64 (>= 1:0.4.4-1), libxdamage1 (>= 1:1.1) | libxdamage1t64 (>= 1:1.1), libxext6 | libxext6t64, libxfixes3 | libxfixes3t64, libxkbcommon0 (>= 0.5.0) | libxkbcommon0t64 (>= 0.5.0), libxkbfile1 (>= 1:1.1.0) | libxkbfile1t64 (>= 1:1.1.0), libxrandr2 | libxrandr2t64, xdg-utils (>= 1.0.2)",
               "Description": "The AI Code Editor.",
               "Homepage": "https://cursor.com",
-              "Installed-Size": "1015669",
+              "Installed-Size": "1012873",
               "Maintainer": "Cursor <hi@cursor.com>",
               "Package": "cursor",
               "Priority": "optional",
@@ -376,18 +376,18 @@
               "Recommends": "libvulkan1",
               "Replaces": "cursor",
               "Section": "devel",
-              "Version": "3.32.10-1795672801"
+              "Version": "3.32.24-1796066448"
             },
-            "filename": "cursor_3.32.10_amd64.deb",
-            "md5": "b18d685a953aad6811f7a4d7233b79ce",
-            "sha1": "a1599a27f573be84513a0afc6ec6e6a8f223b852",
-            "sha256": "61d621ffcbdb007efa43df8075d2ff70a77fb74af585dbc2bb8f8158f6ccee4e",
-            "sha512": "c9f7a3b01a4112dfe2d6518245dd132c60182e895cbfa52827d3ab8210a06e900f1fadfa57e9c983fefa3b7cf76c9d61b3caa5ffd0bfe76707b2f8fd466f3a40",
-            "size": 230676408,
-            "upstream_version": "3.32.10",
-            "url": "https://downloads.cursor.com/production/0d3b96e46ce65af82ed74bc6f14883b33e1a0597/linux/x64/deb/amd64/deb/cursor_3.32.10_amd64.deb"
+            "filename": "cursor_3.32.24_amd64.deb",
+            "md5": "5ffcf87cc251de5ae8844017459a0420",
+            "sha1": "76399b6b8c2b72d7a961cbf6b365e80626e25501",
+            "sha256": "ca11c0fad055f87569c8b247cd983c1f7f0953411745d9e5170980e092409e7e",
+            "sha512": "9608ede6cb7be582c741ca7e7760bb19be83bfe02d30aaf0805400f0f522da98c75676340343cb0991bfec90367a1b3f974fb0732df3b0cb6a94cb7576de952e",
+            "size": 228284304,
+            "upstream_version": "3.32.24",
+            "url": "https://downloads.cursor.com/production/35373c21b6adbc9abeeaff77fdc78e2c008ba8a2/linux/x64/deb/amd64/deb/cursor_3.32.24_amd64.deb"
           },
-          "resolved_at": "2026-11-27T10:56:30+00:00",
+          "resolved_at": "2026-12-01T19:25:32+00:00",
           "source": "aur",
           "update_policy": "track"
         }
@@ -404,7 +404,7 @@
               "Depends": "libasound2 (>> 1.0.16), libc6 (>= 2.7-1), libcairo2 (>= 1.2.4), libgcc1 (>= 1:4.1.1), libglib2.0-0 (>= 2.16.0), libgtk2.0-0 (>= 2.12.0), libx11-6",
               "Description": "The Ultimate Music Player\n DeaDBeeF (as in 0xDEADBEEF) is a cross-platform audio player\n .\n Features:\n .\n  * mp3, ogg vorbis, flac, ape, wv, wav\n  * ID3v1, ID3v2.2, ID3v2.3, ID3v2.4, APEv2, xing/info tags support\n  * character set detection for non-unicode ID3 tags - supports cp1251\n    and iso8859-1\n  * unicode tags are fully supported as well (both utf8 and ucs2)\n  * cuesheet support for mp3, ogg, flac, ape\n  * autodetection of utf8/cp1251/iso8859-1 charsets in cuesheets\n  * sid and some popular chiptune formats like nsf\n  * tracker modules like mod, s3m, it, xm, etc\n  * HVSC song length database support for sid\n  * gtk2 interface with custom highly speed/memory optimized widgets\n  * no GNOME or KDE dependencies - just gtk2 and several small libraries\n  * minimize to tray, with scrollwheel volume control\n  * drag and drop, both inside of playlist, and from filemanagers and such\n  * control playback from command line (allows global hotkeys using xbindkeys)\n  * seeking works in all supported formats\n  * plugin support; ships with several standard plugins, such as global hotkeys\n    and last.fm scrobbler; sdk is included\n  * duration calculation is as precise as possible for vbr mp3\n    files (with and without xing/info tags)",
               "Homepage": "http://deadbeef.sourceforge.net/",
-              "Installed-Size": "31955",
+              "Installed-Size": "31959",
               "Maintainer": "Oleksiy Yakovenko <waker@users.sf.net>",
               "Package": "deadbeef-static",
               "Priority": "optional",
@@ -413,15 +413,15 @@
               "Version": "1.10.4-alpha-1"
             },
             "filename": "deadbeef-static_1.10.4~alpha-1_amd64.deb",
-            "md5": "7a47fef9281b4c883032c3267737c588",
-            "sha1": "04b8b219cdee1e9bd626b44116c52cffc44c9ab0",
-            "sha256": "b3b22c51a871b62efdb1919dab195b2a0fc089bac1e7a3441eddf2e662d150c1",
-            "sha512": "54aa9a7531dcdae50d1df5cf607dae5afb6ce420b34a93090621bf460e35efef157c56df95b8d3a24a7b05ff34f3da6f8f90a11d8bc29cd4da02beafad040942",
-            "size": 13234282,
+            "md5": "f898f600263b793d80561089f4020899",
+            "sha1": "0c0317c2dfbc6efc3bb3b3d94e450ec4d82c049f",
+            "sha256": "c49e2573956a3c158fe2b4d1c55a5c25827f14cdd23a6b6f230a3f65eb617d70",
+            "sha512": "b5c260716c3135a2b53938643227d357afb1272b34ee43337b1f2bed9168084861b3e1b73355c95cac38ef805fd02453eda17f8598ec593175867950f034d873",
+            "size": 13237576,
             "upstream_version": "deadbeef-static_1.10.4~alpha-1_amd64.deb",
             "url": "https://sourceforge.net/projects/deadbeef/files/Builds/master/linux/deadbeef-static_1.10.4~alpha-1_amd64.deb/download"
           },
-          "resolved_at": "2026-11-26T10:58:58+00:00",
+          "resolved_at": "2026-12-01T19:30:21+00:00",
           "source": "sourceforge",
           "update_policy": "track"
         },
@@ -433,7 +433,7 @@
               "Depends": "libasound2 (>> 1.0.16), libc6 (>= 2.7-1), libcairo2 (>= 1.2.4), libgcc1 (>= 1:4.1.1), libglib2.0-0 (>= 2.16.0), libgtk2.0-0 (>= 2.12.0), libx11-6",
               "Description": "The Ultimate Music Player\n DeaDBeeF (as in 0xDEADBEEF) is a cross-platform audio player\n .\n Features:\n .\n  * mp3, ogg vorbis, flac, ape, wv, wav\n  * ID3v1, ID3v2.2, ID3v2.3, ID3v2.4, APEv2, xing/info tags support\n  * character set detection for non-unicode ID3 tags - supports cp1251\n    and iso8859-1\n  * unicode tags are fully supported as well (both utf8 and ucs2)\n  * cuesheet support for mp3, ogg, flac, ape\n  * autodetection of utf8/cp1251/iso8859-1 charsets in cuesheets\n  * sid and some popular chiptune formats like nsf\n  * tracker modules like mod, s3m, it, xm, etc\n  * HVSC song length database support for sid\n  * gtk2 interface with custom highly speed/memory optimized widgets\n  * no GNOME or KDE dependencies - just gtk2 and several small libraries\n  * minimize to tray, with scrollwheel volume control\n  * drag and drop, both inside of playlist, and from filemanagers and such\n  * control playback from command line (allows global hotkeys using xbindkeys)\n  * seeking works in all supported formats\n  * plugin support; ships with several standard plugins, such as global hotkeys\n    and last.fm scrobbler; sdk is included\n  * duration calculation is as precise as possible for vbr mp3\n    files (with and without xing/info tags)",
               "Homepage": "http://deadbeef.sourceforge.net/",
-              "Installed-Size": "30603",
+              "Installed-Size": "30607",
               "Maintainer": "Oleksiy Yakovenko <waker@users.sf.net>",
               "Package": "deadbeef-static",
               "Priority": "optional",
@@ -442,15 +442,15 @@
               "Version": "1.10.4-alpha-1"
             },
             "filename": "deadbeef-static_1.10.4~alpha-1_arm64.deb",
-            "md5": "f21eb1a77dae0ab11b5edac4c55397b1",
-            "sha1": "52df3a0ed468887fc7e609c587096a4460595c46",
-            "sha256": "543d3140eec8aad8944673d907a1d0c43f1d17285974f3bd10f2aae458618472",
-            "sha512": "a79e9ec1540f7dde28c220b562d1fd0c1fc913faf9e0939c6b83cba050f69f20d424764706b46722cb8ca9c3ee6bc1b1a50b9d50703846326431b2a70f260a2f",
-            "size": 12776560,
+            "md5": "104b779280111f654ae73d36e60222f3",
+            "sha1": "ee416f0e12f61f8ed3f8f6f1b4b3b646a99c7c62",
+            "sha256": "23636ed7800f45ce2101688106a4b0a7788538886ce0fc31a0f995d12923f85c",
+            "sha512": "03872e18518821a4609e7d1bc7090242e2e9b50875633759fa0fd00080bf9efedb34b0b3156afaf8d15d0865eefa2def3516ea3f8e53371eb6ec9f06499a4f10",
+            "size": 12783016,
             "upstream_version": "deadbeef-static_1.10.4~alpha-1_arm64.deb",
             "url": "https://sourceforge.net/projects/deadbeef/files/Builds/master/linux/deadbeef-static_1.10.4~alpha-1_arm64.deb/download"
           },
-          "resolved_at": "2026-11-26T10:59:38+00:00",
+          "resolved_at": "2026-12-01T19:35:13+00:00",
           "source": "sourceforge",
           "update_policy": "track"
         }
