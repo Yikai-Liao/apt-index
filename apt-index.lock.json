@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T19:35:13+00:00",
+  "generated_at": "2026-12-03T00:36:26+00:00",
   "packages": {
     "bat": {
       "architectures": {
@@ -361,14 +361,14 @@
       "architectures": {
         "amd64": {
           "artifact": {
-            "asset_name": "cursor_3.32.24_amd64.deb",
+            "asset_name": "cursor_3.32.25_amd64.deb",
             "control": {
               "Architecture": "amd64",
               "Conflicts": "cursor",
               "Depends": "ca-certificates, libasound2 (>= 1.0.17) | libasound2t64 (>= 1.0.17), libatk-bridge2.0-0 (>= 2.5.3) | libatk-bridge2.0-0t64 (>= 2.5.3), libatk1.0-0 (>= 2.11.90) | libatk1.0-0t64 (>= 2.11.90), libatspi2.0-0 (>= 2.9.90) | libatspi2.0-0t64 (>= 2.9.90), libc6 (>= 2.16), libc6 (>= 2.17), libc6 (>= 2.2.5), libc6 (>= 2.25), libc6 (>= 2.28), libc6 (>= 2.4), libcairo2 (>= 1.6.0) | libcairo2t64 (>= 1.6.0), libcups2 (>= 1.6.0) | libcups2t64 (>= 1.6.0), libcurl3-gnutls | libcurl3-nss | libcurl4 | libcurl3, libdbus-1-3 (>= 1.9.14) | libdbus-1-3t64 (>= 1.9.14), libexpat1 (>= 2.1~beta3) | libexpat1t64 (>= 2.1~beta3), libgbm1 (>= 17.1.0~rc2) | libgbm1t64 (>= 17.1.0~rc2), libglib2.0-0 (>= 2.12.0) | libglib2.0-0t64 (>= 2.12.0), libglib2.0-0 (>= 2.39.4) | libglib2.0-0t64 (>= 2.39.4), libgtk-3-0 (>= 3.9.10) | libgtk-3-0t64 (>= 3.9.10), libgtk-3-0 (>= 3.9.10) | libgtk-3-0t64 (>= 3.9.10) | libgtk-4-1 | libgtk-4-1t64, libnspr4 (>= 2:4.9-2~) | libnspr4t64 (>= 2:4.9-2~), libnss3 (>= 2:3.30) | libnss3t64 (>= 2:3.30), libnss3 (>= 3.26) | libnss3t64 (>= 3.26), libpango-1.0-0 (>= 1.14.0) | libpango-1.0-0t64 (>= 1.14.0), libudev1 (>= 183), libx11-6 | libx11-6t64, libx11-6 (>= 2:1.4.99.1) | libx11-6t64 (>= 2:1.4.99.1), libxcb1 (>= 1.9.2) | libxcb1t64 (>= 1.9.2), libxcomposite1 (>= 1:0.4.4-1) | libxcomposite1t64 (>= 1:0.4.4-1), libxdamage1 (>= 1:1.1) | libxdamage1t64 (>= 1:1.1), libxext6 | libxext6t64, libxfixes3 | libxfixes3t64, libxkbcommon0 (>= 0.5.0) | libxkbcommon0t64 (>= 0.5.0), libxkbfile1 (>= 1:1.1.0) | libxkbfile1t64 (>= 1:1.1.0), libxrandr2 | libxrandr2t64, xdg-utils (>= 1.0.2)",
               "Description": "The AI Code Editor.",
               "Homepage": "https://cursor.com",
-              "Installed-Size": "1012873",
+              "Installed-Size": "1013109",
               "Maintainer": "Cursor <hi@cursor.com>",
               "Package": "cursor",
               "Priority": "optional",
@@ -376,18 +376,18 @@
               "Recommends": "libvulkan1",
               "Replaces": "cursor",
               "Section": "devel",
-              "Version": "3.32.24-1796066448"
+              "Version": "3.32.25-1796160219"
             },
-            "filename": "cursor_3.32.24_amd64.deb",
-            "md5": "5ffcf87cc251de5ae8844017459a0420",
-            "sha1": "76399b6b8c2b72d7a961cbf6b365e80626e25501",
-            "sha256": "ca11c0fad055f87569c8b247cd983c1f7f0953411745d9e5170980e092409e7e",
-            "sha512": "9608ede6cb7be582c741ca7e7760bb19be83bfe02d30aaf0805400f0f522da98c75676340343cb0991bfec90367a1b3f974fb0732df3b0cb6a94cb7576de952e",
-            "size": 228284304,
-            "upstream_version": "3.32.24",
-            "url": "https://downloads.cursor.com/production/35373c21b6adbc9abeeaff77fdc78e2c008ba8a2/linux/x64/deb/amd64/deb/cursor_3.32.24_amd64.deb"
+            "filename": "cursor_3.32.25_amd64.deb",
+            "md5": "12f8e7a4c72a54887df0dba4c8472b19",
+            "sha1": "0d3adcdc49bec5d334acce7ed8532a9112377125",
+            "sha256": "17a136025eb9455475e2f45d7476d2494a20dc0988367fb4d731606bc2b4a150",
+            "sha512": "4417df8d44110500a99498155654d69542fff089f95dc5dc57528b8025bdfffbc00fa6b3fb1904bb5f84c26e36e372017aafebc2a33983b327ee919fced9818d",
+            "size": 228285196,
+            "upstream_version": "3.32.25",
+            "url": "https://downloads.cursor.com/production/d3b7354f6e7809088c6623719f50cfbdf33a048f/linux/x64/deb/amd64/deb/cursor_3.32.25_amd64.deb"
           },
-          "resolved_at": "2026-12-01T19:25:32+00:00",
+          "resolved_at": "2026-12-03T00:36:07+00:00",
           "source": "aur",
           "update_policy": "track"
         }
@@ -404,7 +404,7 @@
               "Depends": "libasound2 (>> 1.0.16), libc6 (>= 2.7-1), libcairo2 (>= 1.2.4), libgcc1 (>= 1:4.1.1), libglib2.0-0 (>= 2.16.0), libgtk2.0-0 (>= 2.12.0), libx11-6",
               "Description": "The Ultimate Music Player\n DeaDBeeF (as in 0xDEADBEEF) is a cross-platform audio player\n .\n Features:\n .\n  * mp3, ogg vorbis, flac, ape, wv, wav\n  * ID3v1, ID3v2.2, ID3v2.3, ID3v2.4, APEv2, xing/info tags support\n  * character set detection for non-unicode ID3 tags - supports cp1251\n    and iso8859-1\n  * unicode tags are fully supported as well (both utf8 and ucs2)\n  * cuesheet support for mp3, ogg, flac, ape\n  * autodetection of utf8/cp1251/iso8859-1 charsets in cuesheets\n  * sid and some popular chiptune formats like nsf\n  * tracker modules like mod, s3m, it, xm, etc\n  * HVSC song length database support for sid\n  * gtk2 interface with custom highly speed/memory optimized widgets\n  * no GNOME or KDE dependencies - just gtk2 and several small libraries\n  * minimize to tray, with scrollwheel volume control\n  * drag and drop, both inside of playlist, and from filemanagers and such\n  * control playback from command line (allows global hotkeys using xbindkeys)\n  * seeking works in all supported formats\n  * plugin support; ships with several standard plugins, such as global hotkeys\n    and last.fm scrobbler; sdk is included\n  * duration calculation is as precise as possible for vbr mp3\n    files (with and without xing/info tags)",
               "Homepage": "http://deadbeef.sourceforge.net/",
-              "Installed-Size": "31959",
+              "Installed-Size": "32077",
               "Maintainer": "Oleksiy Yakovenko <waker@users.sf.net>",
               "Package": "deadbeef-static",
               "Priority": "optional",
@@ -413,15 +413,15 @@
               "Version": "1.10.4-alpha-1"
             },
             "filename": "deadbeef-static_1.10.4~alpha-1_amd64.deb",
-            "md5": "f898f600263b793d80561089f4020899",
-            "sha1": "0c0317c2dfbc6efc3bb3b3d94e450ec4d82c049f",
-            "sha256": "c49e2573956a3c158fe2b4d1c55a5c25827f14cdd23a6b6f230a3f65eb617d70",
-            "sha512": "b5c260716c3135a2b53938643227d357afb1272b34ee43337b1f2bed9168084861b3e1b73355c95cac38ef805fd02453eda17f8598ec593175867950f034d873",
-            "size": 13237576,
+            "md5": "652c190334195d1c4b53e86f34073846",
+            "sha1": "7381d1df2ce60e78a4401017160d63694a00912a",
+            "sha256": "bababc875dbc68fae88f2a1dd1d86ba0439f8d2ffb9e58cb290c3f2900dff3c7",
+            "sha512": "bd43e4b17bfb6347aaf832c68823fbef37a0d949b25d592957fd5ca8a07d41b0d68dd8fd9b05ef6bc4ee4e637c8d480ddef9afefb4de62654f2e7e30b3e67b0f",
+            "size": 13282968,
             "upstream_version": "deadbeef-static_1.10.4~alpha-1_amd64.deb",
             "url": "https://sourceforge.net/projects/deadbeef/files/Builds/master/linux/deadbeef-static_1.10.4~alpha-1_amd64.deb/download"
           },
-          "resolved_at": "2026-12-01T19:30:21+00:00",
+          "resolved_at": "2026-12-03T00:36:01+00:00",
           "source": "sourceforge",
           "update_policy": "track"
         },
@@ -433,7 +433,7 @@
               "Depends": "libasound2 (>> 1.0.16), libc6 (>= 2.7-1), libcairo2 (>= 1.2.4), libgcc1 (>= 1:4.1.1), libglib2.0-0 (>= 2.16.0), libgtk2.0-0 (>= 2.12.0), libx11-6",
               "Description": "The Ultimate Music Player\n DeaDBeeF (as in 0xDEADBEEF) is a cross-platform audio player\n .\n Features:\n .\n  * mp3, ogg vorbis, flac, ape, wv, wav\n  * ID3v1, ID3v2.2, ID3v2.3, ID3v2.4, APEv2, xing/info tags support\n  * character set detection for non-unicode ID3 tags - supports cp1251\n    and iso8859-1\n  * unicode tags are fully supported as well (both utf8 and ucs2)\n  * cuesheet support for mp3, ogg, flac, ape\n  * autodetection of utf8/cp1251/iso8859-1 charsets in cuesheets\n  * sid and some popular chiptune formats like nsf\n  * tracker modules like mod, s3m, it, xm, etc\n  * HVSC song length database support for sid\n  * gtk2 interface with custom highly speed/memory optimized widgets\n  * no GNOME or KDE dependencies - just gtk2 and several small libraries\n  * minimize to tray, with scrollwheel volume control\n  * drag and drop, both inside of playlist, and from filemanagers and such\n  * control playback from command line (allows global hotkeys using xbindkeys)\n  * seeking works in all supported formats\n  * plugin support; ships with several standard plugins, such as global hotkeys\n    and last.fm scrobbler; sdk is included\n  * duration calculation is as precise as possible for vbr mp3\n    files (with and without xing/info tags)",
               "Homepage": "http://deadbeef.sourceforge.net/",
-              "Installed-Size": "30607",
+              "Installed-Size": "30724",
               "Maintainer": "Oleksiy Yakovenko <waker@users.sf.net>",
               "Package": "deadbeef-static",
               "Priority": "optional",
@@ -442,15 +442,15 @@
               "Version": "1.10.4-alpha-1"
             },
             "filename": "deadbeef-static_1.10.4~alpha-1_arm64.deb",
-            "md5": "104b779280111f654ae73d36e60222f3",
-            "sha1": "ee416f0e12f61f8ed3f8f6f1b4b3b646a99c7c62",
-            "sha256": "23636ed7800f45ce2101688106a4b0a7788538886ce0fc31a0f995d12923f85c",
-            "sha512": "03872e18518821a4609e7d1bc7090242e2e9b50875633759fa0fd00080bf9efedb34b0b3156afaf8d15d0865eefa2def3516ea3f8e53371eb6ec9f06499a4f10",
-            "size": 12783016,
+            "md5": "096f7b17288f823e99310420d8b3f05e",
+            "sha1": "20a3709b630dea5753492cf8970d518839a5ab4e",
+            "sha256": "7738981d9689e79d4e5b7c742fdd9344a11a9c1e98f1acd65327b230c155a726",
+            "sha512": "dd02cc5b49f5d39bf87c902dcbb6da8e5cdba20bc1e6d0692217fc803dce9dfb1df472c02e1950d361bd328311c02067eb732f5a735c5000aeef23fa245c5c17",
+            "size": 12829738,
             "upstream_version": "deadbeef-static_1.10.4~alpha-1_arm64.deb",
             "url": "https://sourceforge.net/projects/deadbeef/files/Builds/master/linux/deadbeef-static_1.10.4~alpha-1_arm64.deb/download"
           },
-          "resolved_at": "2026-12-01T19:35:13+00:00",
+          "resolved_at": "2026-12-03T00:36:04+00:00",
           "source": "sourceforge",
           "update_policy": "track"
         }
@@ -1092,30 +1092,30 @@
       "architectures": {
         "amd64": {
           "artifact": {
-            "asset_name": "google-chrome-stable_158.0.8127.88-1_amd64.deb",
+            "asset_name": "google-chrome-stable_158.0.8127.107-1_amd64.deb",
             "control": {
               "Architecture": "amd64",
               "Depends": "ca-certificates, fonts-liberation, libasound2 (>= 1.0.17), libatk-bridge2.0-0 (>= 2.5.3), libatk1.0-0 (>= 2.11.90), libatspi2.0-0 (>= 2.9.90), libc6 (>= 2.25), libcairo2 (>= 1.14.0), libcups2 (>= 1.7.0), libcurl3-gnutls | libcurl3-nss | libcurl4 | libcurl3, libdbus-1-3 (>= 1.9.14), libexpat1 (>= 2.1~beta3), libgbm1 (>= 17.1.0~rc2), libglib2.0-0 (>= 2.49.3), libgtk-3-0 (>= 3.9.10) | libgtk-4-1, libnspr4 (>= 2:4.9-2~), libnss3 (>= 2:3.35), libpango-1.0-0 (>= 1.14.0), libudev1 (>= 183), libvulkan1, libx11-6 (>= 2:1.4.99.1), libxcb1 (>= 1.9.2), libxcomposite1 (>= 1:0.4.4-1), libxdamage1 (>= 1:1.1), libxext6, libxfixes3, libxkbcommon0 (>= 0.5.0), libxrandr2, wget, xdg-utils (>= 1.0.2)",
               "Description": "The web browser from Google\n Google Chrome is a browser that combines a minimal design with sophisticated technology to make the web faster, safer, and easier.",
-              "Installed-Size": "469601",
+              "Installed-Size": "471152",
               "Maintainer": "Chrome Linux Team <chromium-dev@chromium.org>",
               "Package": "google-chrome-stable",
               "Pre-Depends": "dpkg (>= 1.14.0)",
               "Priority": "optional",
               "Provides": "www-browser",
               "Section": "web",
-              "Version": "158.0.8127.88-1"
+              "Version": "158.0.8127.107-1"
             },
-            "filename": "google-chrome-stable_158.0.8127.88-1_amd64.deb",
-            "md5": "d0d630b470b58e7ce4efce28996efcd1",
-            "sha1": "8cff1840930b8019c547f15af72a02fcac3aea0b",
-            "sha256": "a656b2db00a8cb7f13a1d754f6aad91f84014906452c6dfb7f3ead93035da03b",
-            "sha512": "5f8f70d5cee8213dac7a14cff728e48200c8e0b77d10612a72c9b6f54dcbfe3ab23331fea44ea9e25c46d2f6632f0e548ffb7fc8768dca012c1c7b59be3eed34",
-            "size": 152741120,
-            "upstream_version": "158.0.8127.88",
-            "url": "https://dl.google.com/linux/chrome/deb/pool/main/g/google-chrome-stable/google-chrome-stable_158.0.8127.88-1_amd64.deb"
+            "filename": "google-chrome-stable_158.0.8127.107-1_amd64.deb",
+            "md5": "75226bf69c0454fecb28d83318ccf9a2",
+            "sha1": "1c8bd7bcb8d872a37e79d617861835a71699101e",
+            "sha256": "fad824640cf22c30d0107952e4fa725da307e249e3401ffce67106e9229d6c78",
+            "sha512": "15afe09ccd645f6993233b947f71b74fa5172ab7b74afaa22872057750773afd0c9f529b9bbfe9772e6c3de3a80cc0179dcc03372104dc85ced7f1ec5c53ec51",
+            "size": 152350628,
+            "upstream_version": "158.0.8127.107",
+            "url": "https://dl.google.com/linux/chrome/deb/pool/main/g/google-chrome-stable/google-chrome-stable_158.0.8127.107-1_amd64.deb"
           },
-          "resolved_at": "2026-11-24T12:33:35+00:00",
+          "resolved_at": "2026-12-03T00:36:07+00:00",
           "source": "aur",
           "update_policy": "track"
         }
@@ -1412,14 +1412,14 @@
       "architectures": {
         "amd64": {
           "artifact": {
-            "asset_name": "Motrix_2.4.8_amd64.deb",
+            "asset_name": "Motrix_2.5.2_amd64.deb",
             "control": {
               "Architecture": "amd64",
               "Conflicts": "motrix-turbo",
               "Depends": "libgtk-3-0, libnotify4, libnss3, libxss1, libxtst6, xdg-utils, libatspi2.0-0, libuuid1, libsecret-1-0",
               "Description": "Full-featured download manager\n  Motrix is a full-featured download manager that supports HTTP, FTP, BitTorrent and Magnet downloads.",
               "Homepage": "https://motrix.app",
-              "Installed-Size": "327976",
+              "Installed-Size": "328112",
               "License": "MIT",
               "Maintainer": "Dr_rOot <agalwood.net@gmail.com>",
               "Package": "motrix",
@@ -1429,31 +1429,31 @@
               "Replaces": "motrix-turbo",
               "Section": "default",
               "Vendor": "Dr_rOot <agalwood.net@gmail.com>",
-              "Version": "2.4.8"
+              "Version": "2.5.2"
             },
-            "filename": "motrix_2.4.8_amd64.deb",
-            "md5": "bfd1f7abb9eb700ed2b68628d4d2807f",
-            "sha1": "1d08b3b8eca410bd6a2d5d53849c569aa77c2136",
-            "sha256": "a0e876f70de677c78d728ec9d089f6339ffd8c7e6286c6a28ee31cc97ea9beb1",
-            "sha512": "da07d090c741a3800a642716930e0dc8cae0286770866cff8611652c16a10bdc68efab3982bf71d8011c8c056881628eef4c3dbd87c6b85b09df39f8c9e2740a",
-            "size": 112694532,
-            "upstream_version": "v2.4.8",
-            "url": "https://github.com/agalwood/Motrix/releases/download/v2.4.8/Motrix_2.4.8_amd64.deb"
+            "filename": "motrix_2.5.2_amd64.deb",
+            "md5": "d5c31af0456b066aec5432a6d5feaea0",
+            "sha1": "595bca53da71233a9fef6aaa213f8b81eacd530d",
+            "sha256": "5856dd623742746ff1e0be0d190bcc44eb16a00d8d9abda10cdacd8fa3ad4bfb",
+            "sha512": "119e321e4b2b0bfe949f4ebbd220c1f22dafd03dde569f810db54e4340e298d63398c953b57562907daa75c51305e988776c6d25a8420fc61abde10cc27be79b",
+            "size": 112719544,
+            "upstream_version": "v2.5.2",
+            "url": "https://github.com/agalwood/Motrix/releases/download/v2.5.2/Motrix_2.5.2_amd64.deb"
           },
-          "resolved_at": "2026-11-28T10:31:49+00:00",
+          "resolved_at": "2026-12-03T00:36:09+00:00",
           "source": "github",
           "update_policy": "track"
         },
         "arm64": {
           "artifact": {
-            "asset_name": "Motrix_2.4.8_arm64.deb",
+            "asset_name": "Motrix_2.5.2_arm64.deb",
             "control": {
               "Architecture": "arm64",
               "Conflicts": "motrix-turbo",
               "Depends": "libgtk-3-0, libnotify4, libnss3, libxss1, libxtst6, xdg-utils, libatspi2.0-0, libuuid1, libsecret-1-0",
               "Description": "Full-featured download manager\n  Motrix is a full-featured download manager that supports HTTP, FTP, BitTorrent and Magnet downloads.",
               "Homepage": "https://motrix.app",
-              "Installed-Size": "331964",
+              "Installed-Size": "332100",
               "License": "MIT",
               "Maintainer": "Dr_rOot <agalwood.net@gmail.com>",
               "Package": "motrix",
@@ -1463,18 +1463,18 @@
               "Replaces": "motrix-turbo",
               "Section": "default",
               "Vendor": "Dr_rOot <agalwood.net@gmail.com>",
-              "Version": "2.4.8"
+              "Version": "2.5.2"
             },
-            "filename": "motrix_2.4.8_arm64.deb",
-            "md5": "5f1c8a3686cc8c99b83d32e768282385",
-            "sha1": "c7b276812e9f9c0f77f09ae8eb63967fa7e34070",
-            "sha256": "8e4e0e44661c93d214435266b45d4d3368b40e18c0efd258c49fd965805bca21",
-            "sha512": "535e87b04bffcc79f5d2e721216297f0fcf4cb5b6ccd62ce46a680b01ca80a64abec0b617841dd11f043e1daa4455a679eebb0f91b311604c6e0a09985f7f527",
-            "size": 107607368,
-            "upstream_version": "v2.4.8",
-            "url": "https://github.com/agalwood/Motrix/releases/download/v2.4.8/Motrix_2.4.8_arm64.deb"
+            "filename": "motrix_2.5.2_arm64.deb",
+            "md5": "41c453c58e9c3655debe938b7777a2f2",
+            "sha1": "fcb2a93918c8143c45fb93670f9afe015cb48022",
+            "sha256": "50980efd10b69ae18bb0df52f9f67c56eaf5d1725b5f7409f66098769ec7091d",
+            "sha512": "890c7df48f8dc9b387c6956cdc1fbb9335666b7e260bb27a8ca9c51292c403513e3a1283eab90b1124628a4bfc9d797d6d3427b8b7e1911a4a6b9d79a113c225",
+            "size": 107629756,
+            "upstream_version": "v2.5.2",
+            "url": "https://github.com/agalwood/Motrix/releases/download/v2.5.2/Motrix_2.5.2_arm64.deb"
           },
-          "resolved_at": "2026-11-28T10:31:51+00:00",
+          "resolved_at": "2026-12-03T00:36:13+00:00",
           "source": "github",
           "update_policy": "track"
         }
@@ -2011,14 +2011,14 @@
       "architectures": {
         "amd64": {
           "artifact": {
-            "asset_name": "code_1.148.0_amd64.deb",
+            "asset_name": "code_1.149.0_amd64.deb",
             "control": {
               "Architecture": "amd64",
               "Conflicts": "visual-studio-code",
               "Depends": "ca-certificates, libasound2 (>= 1.0.17), libatk-bridge2.0-0 (>= 2.5.3), libatk1.0-0 (>= 2.11.90), libatspi2.0-0 (>= 2.9.90), libc6 (>= 2.15), libc6 (>= 2.16), libc6 (>= 2.17), libc6 (>= 2.2.5), libc6 (>= 2.25), libc6 (>= 2.28), libc6 (>= 2.4), libcairo2 (>= 1.6.0), libcups2 (>= 1.6.0), libcurl3-gnutls | libcurl3-nss | libcurl4 | libcurl3, libdbus-1-3 (>= 1.9.14), libexpat1 (>= 2.1~beta3), libgbm1 (>= 17.1.0~rc2), libglib2.0-0 (>= 2.12.0), libglib2.0-0 (>= 2.39.4), libgtk-3-0 (>= 3.9.10), libgtk-3-0 (>= 3.9.10) | libgtk-4-1, libnspr4 (>= 2:4.9-2~), libnss3 (>= 2:3.30), libnss3 (>= 3.26), libpango-1.0-0 (>= 1.14.0), libudev1 (>= 183), libx11-6, libx11-6 (>= 2:1.4.99.1), libxcb1 (>= 1.9.2), libxcomposite1 (>= 1:0.4.4-1), libxdamage1 (>= 1:1.1), libxext6, libxfixes3, libxkbcommon0 (>= 0.5.0), libxkbfile1 (>= 1:1.1.0), libxrandr2, xdg-utils (>= 1.0.2)",
               "Description": "Code editing. Redefined.\n Visual Studio Code is a new choice of tool that combines the simplicity of\n a code editor with what developers need for the core edit-build-debug cycle.\n See https://code.visualstudio.com/docs/setup/linux for installation\n instructions and FAQ.",
               "Homepage": "https://code.visualstudio.com/",
-              "Installed-Size": "1118384",
+              "Installed-Size": "1085133",
               "Maintainer": "Microsoft Corporation <vscode-linux@microsoft.com>",
               "Package": "code",
               "Priority": "optional",
@@ -2026,31 +2026,31 @@
               "Recommends": "libvulkan1, bubblewrap, socat",
               "Replaces": "visual-studio-code",
               "Section": "devel",
-              "Version": "1.148.0-1795526052"
+              "Version": "1.149.0-1796167719"
             },
-            "filename": "code_1.148.0_amd64.deb",
-            "md5": "44a44bbe3ed6e9d2a4b90a677e0d8d60",
-            "sha1": "9528d8cd31da27c057171976fc22a9b06e3ddf85",
-            "sha256": "da33c10565e17b83f93508a365222f31bba116ab5c9e7bef7f562783943fd513",
-            "sha512": "8ca48b26069e9fed9b1ebef6b5c3f7b620539456176d616f05cd23ec7f5f13037af8620ba7deaba737cb74fab454aa4189cdac2277703a58b3fe2d85e1221a6a",
-            "size": 293756210,
-            "upstream_version": "1.148.0",
-            "url": "https://update.code.visualstudio.com/1.148.0/linux-deb-x64/stable"
+            "filename": "code_1.149.0_amd64.deb",
+            "md5": "bdf7580a8f52d031116fe5f0da96cf24",
+            "sha1": "00d68cecdd27805463aa64fa900dcb244278a0c8",
+            "sha256": "8a0c1d93050d34d35efee5814ac69b55f14ff175f5f05ebfde448850b0f3ad72",
+            "sha512": "fb15defeffdda85a06f1f976bdfab8aefaf037613fcd642486df95b55eb3c242af959310c9ceda0cd4000c16eb388b4e2b1616c97faedd66a81c174d93c7487a",
+            "size": 287782630,
+            "upstream_version": "1.149.0",
+            "url": "https://update.code.visualstudio.com/1.149.0/linux-deb-x64/stable"
           },
-          "resolved_at": "2026-11-25T11:23:16+00:00",
+          "resolved_at": "2026-12-03T00:36:19+00:00",
           "source": "aur",
           "update_policy": "track"
         },
         "arm64": {
           "artifact": {
-            "asset_name": "code_1.148.0_arm64.deb",
+            "asset_name": "code_1.149.0_arm64.deb",
             "control": {
               "Architecture": "arm64",
               "Conflicts": "visual-studio-code",
               "Depends": "ca-certificates, libasound2 (>= 1.0.17), libatk-bridge2.0-0 (>= 2.5.3), libatk1.0-0 (>= 2.11.90), libatspi2.0-0 (>= 2.9.90), libc6 (>= 2.17), libc6 (>= 2.25), libc6 (>= 2.28), libcairo2 (>= 1.6.0), libcups2 (>= 1.6.0), libcurl3-gnutls | libcurl3-nss | libcurl4 | libcurl3, libdbus-1-3 (>= 1.9.14), libexpat1 (>= 2.1~beta3), libgbm1 (>= 17.1.0~rc2), libglib2.0-0 (>= 2.39.4), libgtk-3-0 (>= 3.9.10), libgtk-3-0 (>= 3.9.10) | libgtk-4-1, libnspr4 (>= 2:4.9-2~), libnss3 (>= 2:3.30), libnss3 (>= 3.26), libpango-1.0-0 (>= 1.14.0), libstdc++6 (>= 4.1.1), libstdc++6 (>= 5), libstdc++6 (>= 5.2), libstdc++6 (>= 6), libstdc++6 (>= 9), libudev1 (>= 183), libx11-6, libx11-6 (>= 2:1.4.99.1), libxcb1 (>= 1.9.2), libxcomposite1 (>= 1:0.4.4-1), libxdamage1 (>= 1:1.1), libxext6, libxfixes3, libxkbcommon0 (>= 0.5.0), libxkbfile1 (>= 1:1.1.0), libxrandr2, xdg-utils (>= 1.0.2)",
               "Description": "Code editing. Redefined.\n Visual Studio Code is a new choice of tool that combines the simplicity of\n a code editor with what developers need for the core edit-build-debug cycle.\n See https://code.visualstudio.com/docs/setup/linux for installation\n instructions and FAQ.",
               "Homepage": "https://code.visualstudio.com/",
-              "Installed-Size": "1036061",
+              "Installed-Size": "1000288",
               "Maintainer": "Microsoft Corporation <vscode-linux@microsoft.com>",
               "Package": "code",
               "Priority": "optional",
@@ -2058,18 +2058,18 @@
               "Recommends": "libvulkan1, bubblewrap, socat",
               "Replaces": "visual-studio-code",
               "Section": "devel",
-              "Version": "1.148.0-1795525917"
+              "Version": "1.149.0-1796167586"
             },
-            "filename": "code_1.148.0_arm64.deb",
-            "md5": "89ded295d5ab2ed93fa0fabe5ec27310",
-            "sha1": "e5ec848f793018ed2efb78560e9fb6d75d39f82f",
-            "sha256": "e5615144459c865cf5689ac1cd11ed5507532c64aace93ab8eb2c185a2565f18",
-            "sha512": "5e0eb75c3c1deb0bf0a2f5c99d99a1cf82b6cb9f5b2e01cf7ef06c500cbe8c7aba433a606af38f386563b3de88c15a00f489449076554a804c976532f231079e",
-            "size": 266013782,
-            "upstream_version": "1.148.0",
-            "url": "https://update.code.visualstudio.com/1.148.0/linux-deb-arm64/stable"
+            "filename": "code_1.149.0_arm64.deb",
+            "md5": "2e1df47b6f4bfdf62b31a4747e941f97",
+            "sha1": "9cf2f8f347ded249808f9ad50e8b2bfca492a5a9",
+            "sha256": "f17218b7b90e88deabddf283e3969cc26c7d43e75a6e2bfb711adbc88e643e99",
+            "sha512": "a3e801de697ffff49ad60d55faf6b6239fd8ba0f0d6a88e82f2f7e08998c6fcef7875fde1845e0ac6fcd7d5b057ee913a49eff30e5bd58ff65d79ceb29ee70ea",
+            "size": 259989062,
+            "upstream_version": "1.149.0",
+            "url": "https://update.code.visualstudio.com/1.149.0/linux-deb-arm64/stable"
           },
-          "resolved_at": "2026-11-25T11:23:23+00:00",
+          "resolved_at": "2026-12-03T00:36:26+00:00",
           "source": "aur",
           "update_policy": "track"
         }
