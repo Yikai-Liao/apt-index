@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T00:36:26+00:00",
+  "generated_at": "2026-12-04T03:16:07+00:00",
   "packages": {
     "bat": {
       "architectures": {
@@ -303,25 +303,25 @@
               "Architecture": "amd64",
               "Description": "Cloudflare Tunnel daemon",
               "Homepage": "https://github.com/cloudflare/cloudflared",
-              "Installed-Size": "39389",
+              "Installed-Size": "39473",
               "License": "Apache License Version 2.0",
               "Maintainer": "Cloudflare <support@cloudflare.com>",
               "Package": "cloudflared",
               "Priority": "optional",
               "Section": "default",
               "Vendor": "Cloudflare",
-              "Version": "2026.11.2"
+              "Version": "2026.12.0"
             },
             "filename": "cloudflared-linux-amd64.deb",
-            "md5": "f6b944bfb0db267d5a039a69d76fc746",
-            "sha1": "69551d74e6d72c12e2f3583d3d5a633b3b116a2a",
-            "sha256": "420c785222100e1e6bf9f692aca24ce0971d7918f642c52cf8ad8b6af5b41d2d",
-            "sha512": "784fbfcdb5f8e2b880547868800d20792906d289ff580cc6657bfced68ed53cee7cc12544f2e0ff2cc601a1d5f390ac6fc9eea9e169b633f0abcfc4f67c0506c",
-            "size": 19953732,
-            "upstream_version": "2026.11.2",
-            "url": "https://github.com/cloudflare/cloudflared/releases/download/2026.11.2/cloudflared-linux-amd64.deb"
+            "md5": "a47df4dacb443f9277b130e47785459a",
+            "sha1": "d851318ea91004dae5c47748a24df4e6a5dc3275",
+            "sha256": "463f9762f77350d19cccfa2e8a518f7d69465af9532ef68427c6d1f740c5417d",
+            "sha512": "94de793bb00a64771f0ea585a759666744bb55bf2ee80a0dd03c18cefc51446ecab66d16445179b0dc4533c8da1a2441f1381fc6ef386d5d748b7b48d90cf09a",
+            "size": 19994584,
+            "upstream_version": "2026.12.0",
+            "url": "https://github.com/cloudflare/cloudflared/releases/download/2026.12.0/cloudflared-linux-amd64.deb"
           },
-          "resolved_at": "2026-11-24T12:33:27+00:00",
+          "resolved_at": "2026-12-04T03:15:48+00:00",
           "source": "github",
           "update_policy": "track"
         },
@@ -332,25 +332,25 @@
               "Architecture": "arm64",
               "Description": "Cloudflare Tunnel daemon",
               "Homepage": "https://github.com/cloudflare/cloudflared",
-              "Installed-Size": "36934",
+              "Installed-Size": "36959",
               "License": "Apache License Version 2.0",
               "Maintainer": "Cloudflare <support@cloudflare.com>",
               "Package": "cloudflared",
               "Priority": "optional",
               "Section": "default",
               "Vendor": "Cloudflare",
-              "Version": "2026.11.2"
+              "Version": "2026.12.0"
             },
             "filename": "cloudflared-linux-arm64.deb",
-            "md5": "31f3cbb7f9c7c421631219f8179fb7d1",
-            "sha1": "57d4f033176ae238577698eb9cf761fe382708fb",
-            "sha256": "85bb532501cadec4bcbca2468004afbd0428f7c40d91b6065ad293ab73db6f91",
-            "sha512": "4bbe2a31e041f8296263661675e86758dd24801cc7442e8f281f190f9d9be55332c8c219fe7f686690665b1e10b462e4a1d936ab789a841269ea688770edc5e5",
-            "size": 18324922,
-            "upstream_version": "2026.11.2",
-            "url": "https://github.com/cloudflare/cloudflared/releases/download/2026.11.2/cloudflared-linux-arm64.deb"
+            "md5": "d1b13ba8dbcc2934020937b5df618b2e",
+            "sha1": "8d7b9e679a54ba29c65c0740834e1a4f45f68dcd",
+            "sha256": "d31aef9629b7cd0157baba418cb56f62ef1100e4fca4509cbb6c84ff392f7efe",
+            "sha512": "6f7ea36952b177170f5917e8392ffe327c92380b0ee3d253a37687fbbc82d77f1264805867227798559bbb78d2dce02526dd2f5fe706534617f49b32badeb55c",
+            "size": 18360284,
+            "upstream_version": "2026.12.0",
+            "url": "https://github.com/cloudflare/cloudflared/releases/download/2026.12.0/cloudflared-linux-arm64.deb"
           },
-          "resolved_at": "2026-11-24T12:33:28+00:00",
+          "resolved_at": "2026-12-04T03:15:49+00:00",
           "source": "github",
           "update_policy": "track"
         }
@@ -461,13 +461,13 @@
       "architectures": {
         "amd64": {
           "artifact": {
-            "asset_name": "drawio-amd64-32.7.4.deb",
+            "asset_name": "drawio-amd64-32.8.0.deb",
             "control": {
               "Architecture": "amd64",
               "Depends": "libgtk-3-0, libnotify4, libnss3, libxss1, libxtst6, xdg-utils, libatspi2.0-0, libuuid1, libsecret-1-0",
               "Description": "\n  draw.io desktop",
               "Homepage": "https://github.com/jgraph/drawio",
-              "Installed-Size": "357858",
+              "Installed-Size": "373236",
               "License": "GPL-3.0-only",
               "Maintainer": "draw.io <desktop@draw.io>",
               "Package": "draw.io",
@@ -475,30 +475,30 @@
               "Recommends": "libappindicator3-1",
               "Section": "default",
               "Vendor": "draw.io <desktop@draw.io>",
-              "Version": "32.7.4"
+              "Version": "32.8.0"
             },
-            "filename": "draw.io_32.7.4_amd64.deb",
-            "md5": "1d704a08ea16ee126e4a7db930ecb8dc",
-            "sha1": "cbc652b7ccaa81d9e192ae13b57a811d29b4c610",
-            "sha256": "ffd8c110f1df8cde26a7fbd801212bd8381d257879f424a2191ec4cc491aa50b",
-            "sha512": "46321baef5800118dea6c06faf945db7c33bb57c5290589856828147f5d9c11a471a9c823186887b8ef8126f6c565d7198cd730f51bf64b0b6bfd98b37d64423",
-            "size": 124860732,
-            "upstream_version": "v32.7.4",
-            "url": "https://github.com/jgraph/drawio-desktop/releases/download/v32.7.4/drawio-amd64-32.7.4.deb"
+            "filename": "draw.io_32.8.0_amd64.deb",
+            "md5": "f8711f2bfebac8a030f16fc0941b1a0d",
+            "sha1": "7075c2ac6d2c684d09ee2778c20149408daf54a2",
+            "sha256": "4c1b6a9a6c9faf6659c856aec830685e7ee0c95ebe2ed22896babe49c1ca468e",
+            "sha512": "c06012154647bfab18dd4243399ce573e230076abb182ffb86bd3e181ce3ba8862285c5db83ecafb1648384d2189da9516c851c84c050a1e89a6783e416349ff",
+            "size": 126560956,
+            "upstream_version": "v32.8.0",
+            "url": "https://github.com/jgraph/drawio-desktop/releases/download/v32.8.0/drawio-amd64-32.8.0.deb"
           },
-          "resolved_at": "2026-11-18T10:15:01+00:00",
+          "resolved_at": "2026-12-04T03:15:50+00:00",
           "source": "github",
           "update_policy": "track"
         },
         "arm64": {
           "artifact": {
-            "asset_name": "drawio-arm64-32.7.4.deb",
+            "asset_name": "drawio-arm64-32.8.0.deb",
             "control": {
               "Architecture": "arm64",
               "Depends": "libgtk-3-0, libnotify4, libnss3, libxss1, libxtst6, xdg-utils, libatspi2.0-0, libuuid1, libsecret-1-0",
               "Description": "\n  draw.io desktop",
               "Homepage": "https://github.com/jgraph/drawio",
-              "Installed-Size": "362449",
+              "Installed-Size": "377631",
               "License": "GPL-3.0-only",
               "Maintainer": "draw.io <desktop@draw.io>",
               "Package": "draw.io",
@@ -506,18 +506,18 @@
               "Recommends": "libappindicator3-1",
               "Section": "default",
               "Vendor": "draw.io <desktop@draw.io>",
-              "Version": "32.7.4"
+              "Version": "32.8.0"
             },
-            "filename": "draw.io_32.7.4_arm64.deb",
-            "md5": "551b524ed146feddc68a23ab62336422",
-            "sha1": "fd8d31696296c9a8783f728cf6eaa839eb06be3a",
-            "sha256": "562fe7e0e108342a60019cb3fbd8500b8ba3a3e532cb34b6ac63e5a7a98e998f",
-            "sha512": "93671b08ccc9b59f5dcc5c6b48ef7faa10dc686e6fbde97aab4d531a9f1353e25433491f6bb3fa03feef772fbdaff5cb897d6e3d740d14f86b740459b63f141c",
-            "size": 120017360,
-            "upstream_version": "v32.7.4",
-            "url": "https://github.com/jgraph/drawio-desktop/releases/download/v32.7.4/drawio-arm64-32.7.4.deb"
+            "filename": "draw.io_32.8.0_arm64.deb",
+            "md5": "a64db05766970c669c3aaa9a85fa1fef",
+            "sha1": "6ddbab9962045db7d911ac14b801fd3b62015fc2",
+            "sha256": "e2392604c1db7094036efa172c966a51b9e60854ea614454c69613051b77786a",
+            "sha512": "2d3467a0a401ca3997a5cde77ae9ff67402a9fc0eb5a342baa4646354874cbcaae88ce4fc801009ada312cac5e49583e3df70834b9fae534b05fcb5dfbd2383a",
+            "size": 121618268,
+            "upstream_version": "v32.8.0",
+            "url": "https://github.com/jgraph/drawio-desktop/releases/download/v32.8.0/drawio-arm64-32.8.0.deb"
           },
-          "resolved_at": "2026-11-18T10:15:05+00:00",
+          "resolved_at": "2026-12-04T03:15:53+00:00",
           "source": "github",
           "update_policy": "track"
         }
@@ -1029,59 +1029,59 @@
       "architectures": {
         "amd64": {
           "artifact": {
-            "asset_name": "gh_2.106.0_linux_amd64.deb",
+            "asset_name": "gh_2.106.1_linux_amd64.deb",
             "control": {
               "Architecture": "amd64",
               "Depends": "git",
               "Description": "GitHub\u2019s official command line tool.",
               "Homepage": "https://github.com/cli/cli",
-              "Installed-Size": "40844",
+              "Installed-Size": "41076",
               "License": "MIT",
               "Maintainer": "GitHub",
               "Package": "gh",
               "Priority": "optional",
               "Section": "",
-              "Version": "2.106.0"
+              "Version": "2.106.1"
             },
-            "filename": "gh_2.106.0_linux_amd64.deb",
-            "md5": "0f4f424072af836fdcb40c0e7e7c544d",
-            "sha1": "ff37636c0fbc3768b245cd954a51e3439b1d93dd",
-            "sha256": "d76d387b8fe7619b9b7bfdf40883fa2b38f6e80cf773a3f4b1fcd5e8070ab346",
-            "sha512": "e6d7d384c68978164a5dc206ef57f8023146357dfa99075df4bf95f034c5c87f4827a6c791259f0b78bc48d381ebafa824a24948c6344894e89f787211a0867f",
-            "size": 15175598,
-            "upstream_version": "v2.106.0",
-            "url": "https://github.com/cli/cli/releases/download/v2.106.0/gh_2.106.0_linux_amd64.deb"
+            "filename": "gh_2.106.1_linux_amd64.deb",
+            "md5": "b8ec2773cd65b400236c611401899486",
+            "sha1": "5b9901737ae9e51ec2cd91059be5822b9eb43083",
+            "sha256": "a59bff59fb9652db1047e4574d0cdfb8be907fbc46921edea60555b3a43abcf8",
+            "sha512": "b0535b2ad6d99af2f9204e92e738aa0df7fa37503b61c6a8219acd47e88755c518122e2508bdb0f7369f4b9ea56d13bea781e38b1e9950f7ca43e97810fc30c7",
+            "size": 15262436,
+            "upstream_version": "v2.106.1",
+            "url": "https://github.com/cli/cli/releases/download/v2.106.1/gh_2.106.1_linux_amd64.deb"
           },
-          "resolved_at": "2026-11-26T10:58:30+00:00",
+          "resolved_at": "2026-12-04T03:15:53+00:00",
           "source": "github",
           "update_policy": "track"
         },
         "arm64": {
           "artifact": {
-            "asset_name": "gh_2.106.0_linux_arm64.deb",
+            "asset_name": "gh_2.106.1_linux_arm64.deb",
             "control": {
               "Architecture": "arm64",
               "Depends": "git",
               "Description": "GitHub\u2019s official command line tool.",
               "Homepage": "https://github.com/cli/cli",
-              "Installed-Size": "38008",
+              "Installed-Size": "38264",
               "License": "MIT",
               "Maintainer": "GitHub",
               "Package": "gh",
               "Priority": "optional",
               "Section": "",
-              "Version": "2.106.0"
+              "Version": "2.106.1"
             },
-            "filename": "gh_2.106.0_linux_arm64.deb",
-            "md5": "799d9dcb0bcc799ddfbe55f9fc27bf9a",
-            "sha1": "c0cb8f141e3faceb4a82c6d3afcd216b8677cfb0",
-            "sha256": "8951c515bd53f48b5b98803441d88673651beac96cebbc07a04c3311867148e5",
-            "sha512": "077f33f057c9d2aea0e0665c7a9ede37b10afeec12bca7e0924b12b34a75e579eb70a26dcab683e4875504f51c55efb03dd67e2c047b27ab2b5d5b5538961706",
-            "size": 13798804,
-            "upstream_version": "v2.106.0",
-            "url": "https://github.com/cli/cli/releases/download/v2.106.0/gh_2.106.0_linux_arm64.deb"
+            "filename": "gh_2.106.1_linux_arm64.deb",
+            "md5": "5e1270ec9304112b97b5d1562ca58714",
+            "sha1": "eac000fc36c3ab61366b2737e22d39bc370733dd",
+            "sha256": "082b4873a77da76115128a6e5ee1682bfdf18514068ab9023fd45cd1452e839a",
+            "sha512": "e81b2760d6e004dc56224320d4db20711799dd625dee8b8f206d4d1f7fa1f0e3c346890b0bee65db12485058562d1c9365766d61e348c1fea90ecd1e5dbe7be0",
+            "size": 13876038,
+            "upstream_version": "v2.106.1",
+            "url": "https://github.com/cli/cli/releases/download/v2.106.1/gh_2.106.1_linux_arm64.deb"
           },
-          "resolved_at": "2026-11-26T10:58:30+00:00",
+          "resolved_at": "2026-12-04T03:15:54+00:00",
           "source": "github",
           "update_policy": "track"
         }
