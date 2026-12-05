@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T03:16:07+00:00",
+  "generated_at": "2026-12-05T10:49:47+00:00",
   "packages": {
     "bat": {
       "architectures": {
@@ -66,7 +66,7 @@
       "architectures": {
         "amd64": {
           "artifact": {
-            "asset_name": "beekeeper-studio_6.3.4_amd64.deb",
+            "asset_name": "beekeeper-studio_6.3.5_amd64.deb",
             "control": {
               "Architecture": "amd64",
               "Depends": "libgtk-3-0, libnotify4, libnss3, libxss1, libxtst6, xdg-utils, libatspi2.0-0, libuuid1, libsecret-1-0, gnupg",
@@ -80,24 +80,24 @@
               "Recommends": "libappindicator3-1",
               "Section": "default",
               "Vendor": "Beekeeper Studio Team <matthew@rathbonelabs.com>",
-              "Version": "6.3.4"
+              "Version": "6.3.5"
             },
-            "filename": "beekeeper-studio_6.3.4_amd64.deb",
-            "md5": "38b1e57fe1bce32e7590adf6c0644aeb",
-            "sha1": "68107626ea37d8c21123c92f6ba07835e1080ba0",
-            "sha256": "5e9b71ab7b4b8d69bcbf62cd1e0fcae3360d68dfd8502ddae4603e72e7e957e9",
-            "sha512": "eb129730cdea4577feb71515c7c2bfc6d569eba81686ee98a9bfdfc5ff7f47ede8acc777864f1b047d001872107723a8b7ae5b1dc7553612e663b9085acfc44b",
-            "size": 274664344,
-            "upstream_version": "v6.3.4",
-            "url": "https://github.com/beekeeper-studio/beekeeper-studio/releases/download/v6.3.4/beekeeper-studio_6.3.4_amd64.deb"
+            "filename": "beekeeper-studio_6.3.5_amd64.deb",
+            "md5": "8dbc9ea09aa91a171bbc5d1843ba49e2",
+            "sha1": "9f7fc7f849ddd50f7de502194363a76b0888fd53",
+            "sha256": "0a936496c9efe57aca2360cdb2f620a6bbdfa7dd4e729ae125359ed549b8b897",
+            "sha512": "671d9001f9df0b6cbca6601dd57f5121d27bba5f78ff07240786e8805ba3c7338db8983ed862fca798c7c88144bbb19bf1e363ab40061f9652e52249607e3b30",
+            "size": 274664180,
+            "upstream_version": "v6.3.5",
+            "url": "https://github.com/beekeeper-studio/beekeeper-studio/releases/download/v6.3.5/beekeeper-studio_6.3.5_amd64.deb"
           },
-          "resolved_at": "2026-12-01T19:25:29+00:00",
+          "resolved_at": "2026-12-05T10:49:30+00:00",
           "source": "github",
           "update_policy": "track"
         },
         "arm64": {
           "artifact": {
-            "asset_name": "beekeeper-studio_6.3.4_arm64.deb",
+            "asset_name": "beekeeper-studio_6.3.5_arm64.deb",
             "control": {
               "Architecture": "arm64",
               "Depends": "libgtk-3-0, libnotify4, libnss3, libxss1, libxtst6, xdg-utils, libatspi2.0-0, libuuid1, libsecret-1-0, gnupg",
@@ -111,18 +111,18 @@
               "Recommends": "libappindicator3-1",
               "Section": "default",
               "Vendor": "Beekeeper Studio Team <matthew@rathbonelabs.com>",
-              "Version": "6.3.4"
+              "Version": "6.3.5"
             },
-            "filename": "beekeeper-studio_6.3.4_arm64.deb",
-            "md5": "c21de87f759dd4f8e0fe02cf32437d9c",
-            "sha1": "66d84a36a7815c5b419d1eebd086b9a18dd1317a",
-            "sha256": "fa75858d5d80b1bf5fbd62c7973f2a241e2df8ff0ef2b603f62cc90558969275",
-            "sha512": "75f09951dc5efa592cb3f957af5e117448c25b04d720919057ab9c3f108d426c2d7c140c8f05715d0ca899890c6909d99a787cc4bb05f64f48b78ee7febefc5a",
-            "size": 266857952,
-            "upstream_version": "v6.3.4",
-            "url": "https://github.com/beekeeper-studio/beekeeper-studio/releases/download/v6.3.4/beekeeper-studio_6.3.4_arm64.deb"
+            "filename": "beekeeper-studio_6.3.5_arm64.deb",
+            "md5": "95698e93a7da5e485268fea7f2f3fb45",
+            "sha1": "44276210a10fd2bf656f58b80900e2503f14d2f8",
+            "sha256": "191a8ec11c488d703facce8756ad76135d075fb741c91308627820ca0e0541bb",
+            "sha512": "c6a692fadfa3da3459baddd5fbc4cedf817c871c360dc2ef4d4fa4de78300017b986ba58c4639a39ed9f396db934b540fbaf597e41bb1a6cbc4e61ff0b27028d",
+            "size": 266858496,
+            "upstream_version": "v6.3.5",
+            "url": "https://github.com/beekeeper-studio/beekeeper-studio/releases/download/v6.3.5/beekeeper-studio_6.3.5_arm64.deb"
           },
-          "resolved_at": "2026-12-01T19:25:33+00:00",
+          "resolved_at": "2026-12-05T10:49:34+00:00",
           "source": "github",
           "update_policy": "track"
         }
@@ -1345,13 +1345,13 @@
       "architectures": {
         "amd64": {
           "artifact": {
-            "asset_name": "mockoon-9.10.0.amd64.deb",
+            "asset_name": "mockoon-9.11.0.amd64.deb",
             "control": {
               "Architecture": "amd64",
               "Depends": "libgtk-3-0, libnotify4, libnss3, libxss1, libxtst6, xdg-utils, libatspi2.0-0, libuuid1, libsecret-1-0",
               "Description": "\n  Mockoon is the easiest and quickest way to run mock APIs locally. No remote deployment, no account required, open source.",
               "Homepage": "https://mockoon.com",
-              "Installed-Size": "330792",
+              "Installed-Size": "331460",
               "License": "MIT",
               "Maintainer": "Mockoon <team@mockoon.com>",
               "Package": "mockoon",
@@ -1359,30 +1359,30 @@
               "Recommends": "libappindicator3-1",
               "Section": "default",
               "Vendor": "Mockoon <team@mockoon.com>",
-              "Version": "9.10.0"
+              "Version": "9.11.0"
             },
-            "filename": "mockoon-9.10.0.amd64.deb",
-            "md5": "14b241848808dc18e5c9081cbd9aabc7",
-            "sha1": "4ee9e35eaf56e7fd7b6cfe7e8713b352e699008b",
-            "sha256": "a7ab76e0f26672ffc891c332594337ef35bf1275123e4c49570413061325ddf4",
-            "sha512": "5e45b2883c0b0ab06b32a663f6809419427ca02bc1fe48b70f17fa71cc58f6ee4f51389217026b9ae741f778b3fb3371f65a2533414a42a4197333dfa662fb5f",
-            "size": 107132820,
-            "upstream_version": "v9.10.0",
-            "url": "https://github.com/mockoon/mockoon/releases/download/v9.10.0/mockoon-9.10.0.amd64.deb"
+            "filename": "mockoon-9.11.0.amd64.deb",
+            "md5": "4c0a38a78586aa96a81b179b9a293e24",
+            "sha1": "d57dce0d015e65c2c4948a53b726add5b2895c3e",
+            "sha256": "4605e32615d090346dc8256d86d9a560947d2429a68a6e26be1f249da5948f27",
+            "sha512": "f73f2548886a7088eb1178c0b1d7eebb1ff4ad60d18941c98963e9b95838eaeb2ccda2b0bc500697352d090c84702ecd41ac5fc84d5c4166fcdb48e21e6f326d",
+            "size": 107500188,
+            "upstream_version": "v9.11.0",
+            "url": "https://github.com/mockoon/mockoon/releases/download/v9.11.0/mockoon-9.11.0.amd64.deb"
           },
-          "resolved_at": "2026-10-31T08:28:41+00:00",
+          "resolved_at": "2026-12-05T10:49:35+00:00",
           "source": "github",
           "update_policy": "track"
         },
         "arm64": {
           "artifact": {
-            "asset_name": "mockoon-9.10.0.arm64.deb",
+            "asset_name": "mockoon-9.11.0.arm64.deb",
             "control": {
               "Architecture": "arm64",
               "Depends": "libgtk-3-0, libnotify4, libnss3, libxss1, libxtst6, xdg-utils, libatspi2.0-0, libuuid1, libsecret-1-0",
               "Description": "\n  Mockoon is the easiest and quickest way to run mock APIs locally. No remote deployment, no account required, open source.",
               "Homepage": "https://mockoon.com",
-              "Installed-Size": "335644",
+              "Installed-Size": "336326",
               "License": "MIT",
               "Maintainer": "Mockoon <team@mockoon.com>",
               "Package": "mockoon",
@@ -1390,18 +1390,18 @@
               "Recommends": "libappindicator3-1",
               "Section": "default",
               "Vendor": "Mockoon <team@mockoon.com>",
-              "Version": "9.10.0"
+              "Version": "9.11.0"
             },
-            "filename": "mockoon-9.10.0.arm64.deb",
-            "md5": "76ac4f5d9606dc8180e1056326074081",
-            "sha1": "a94ccac5b76fd9fbeab732f26943ca45688c3665",
-            "sha256": "e3203fd1fb55c49c9d92d47e802a79c0cb2f9dc810b3f75477845e99f396ca0d",
-            "sha512": "aaa0ffb13e181115e95b9b74add553431025ea1f6cd191a3549f57111d9e84d29a6c8120b5dad677baa11adbd53a7c333ac388609a9a699f5a031acf53777707",
-            "size": 102020056,
-            "upstream_version": "v9.10.0",
-            "url": "https://github.com/mockoon/mockoon/releases/download/v9.10.0/mockoon-9.10.0.arm64.deb"
+            "filename": "mockoon-9.11.0.arm64.deb",
+            "md5": "be3ef1ec405524fa6f02057e8b1fbed7",
+            "sha1": "441c64a0ed52796e8e4f396aa869311de7fde209",
+            "sha256": "3daa50fdc806ff5b20a01b74ee4a86ab604351b7e4bd1d188ad3c5ca1463db14",
+            "sha512": "00d0080f06d75735575b7e1f23e890406b8ba215a50e998ac07fb090b3c771553010566a3a08aa322c142cdfc636024f8fc8b4c159c3b90c60969a1f45c72dd4",
+            "size": 102391788,
+            "upstream_version": "v9.11.0",
+            "url": "https://github.com/mockoon/mockoon/releases/download/v9.11.0/mockoon-9.11.0.arm64.deb"
           },
-          "resolved_at": "2026-10-31T08:28:42+00:00",
+          "resolved_at": "2026-12-05T10:49:37+00:00",
           "source": "github",
           "update_policy": "track"
         }
@@ -1881,13 +1881,13 @@
       "architectures": {
         "amd64": {
           "artifact": {
-            "asset_name": "teams-for-linux_2.32.1_amd64.deb",
+            "asset_name": "teams-for-linux_2.33.1_amd64.deb",
             "control": {
               "Architecture": "amd64",
               "Depends": "libgtk-3-0, libnotify4, libnss3, libxss1, libxtst6, xdg-utils, libatspi2.0-0, libuuid1, libsecret-1-0, libgbm1, libasound2t64 | libasound2",
               "Description": "Teams for Linux\n  Unofficial Microsoft Teams client for Linux using Electron. It uses the Web App and wraps it as a standalone application using Electron.",
               "Homepage": "https://github.com/IsmaelMartinez/teams-for-linux",
-              "Installed-Size": "311948",
+              "Installed-Size": "312123",
               "License": "GPL-3.0-or-later",
               "Maintainer": "Ismael Martinez <ismaelmartinez@gmail.com>",
               "Package": "teams-for-linux",
@@ -1895,30 +1895,30 @@
               "Recommends": "libappindicator3-1, fido2-tools",
               "Section": "net",
               "Vendor": "Ismael Martinez <ismaelmartinez@gmail.com>",
-              "Version": "2.32.1"
+              "Version": "2.33.1"
             },
-            "filename": "teams-for-linux_2.32.1_amd64.deb",
-            "md5": "67876fe1558270e634a325e51e815126",
-            "sha1": "d1c92168cc17c8a47a16f94856ec1829e1bf2b96",
-            "sha256": "93b2cc3aae4fc8f5ecc521a4cd6c59409a8aff17ae7ab0d9289c9a6fb08a9aaf",
-            "sha512": "fed985f35db2c68a2a72c6d4ac21968acca413b0aa4d6314577c3e97da30a84d3cb6475954358d525a05d90f1922971b5822517e315a8d8c5dfb78e8f6decfcc",
-            "size": 117283372,
-            "upstream_version": "v2.32.1",
-            "url": "https://github.com/IsmaelMartinez/teams-for-linux/releases/download/v2.32.1/teams-for-linux_2.32.1_amd64.deb"
+            "filename": "teams-for-linux_2.33.1_amd64.deb",
+            "md5": "e6e9fce12f295b695fe0ed2850d73d87",
+            "sha1": "942ffeea30a14d8e1e7e4681137c5d133467bae6",
+            "sha256": "a3d4966fad27bc9c798a4b23d5f1bc1eb84e8a57c80e4042abf5d57e01dcb2f2",
+            "sha512": "a19b665d438882ff0eb748a67a426c445b7aa6fd32a92a980ff0553439170d3fd423a4435e7c422435795afcc85c903c774f7a92a92535048266d403d0fea1bb",
+            "size": 116941788,
+            "upstream_version": "v2.33.1",
+            "url": "https://github.com/IsmaelMartinez/teams-for-linux/releases/download/v2.33.1/teams-for-linux_2.33.1_amd64.deb"
           },
-          "resolved_at": "2026-11-20T10:05:41+00:00",
+          "resolved_at": "2026-12-05T10:49:39+00:00",
           "source": "github",
           "update_policy": "track"
         },
         "arm64": {
           "artifact": {
-            "asset_name": "teams-for-linux_2.32.1_arm64.deb",
+            "asset_name": "teams-for-linux_2.33.1_arm64.deb",
             "control": {
               "Architecture": "arm64",
               "Depends": "libgtk-3-0, libnotify4, libnss3, libxss1, libxtst6, xdg-utils, libatspi2.0-0, libuuid1, libsecret-1-0, libgbm1, libasound2t64 | libasound2",
               "Description": "Teams for Linux\n  Unofficial Microsoft Teams client for Linux using Electron. It uses the Web App and wraps it as a standalone application using Electron.",
               "Homepage": "https://github.com/IsmaelMartinez/teams-for-linux",
-              "Installed-Size": "316938",
+              "Installed-Size": "317190",
               "License": "GPL-3.0-or-later",
               "Maintainer": "Ismael Martinez <ismaelmartinez@gmail.com>",
               "Package": "teams-for-linux",
@@ -1926,18 +1926,18 @@
               "Recommends": "libappindicator3-1, fido2-tools",
               "Section": "net",
               "Vendor": "Ismael Martinez <ismaelmartinez@gmail.com>",
-              "Version": "2.32.1"
+              "Version": "2.33.1"
             },
-            "filename": "teams-for-linux_2.32.1_arm64.deb",
-            "md5": "8a6ab305cb18bb17e0a6852c47f5d18c",
-            "sha1": "235b2475717b24a1bde40cff06785697016f087a",
-            "sha256": "ce6238951f383d0fc71795a704c6e8c7f29a06e4af5809391064efd72cb5f8cb",
-            "sha512": "3d5287c299f00881b6c6673a15d00a69cb49621ade506f0b483a561f60190f410ee7348853013895bf5aca2c919a9ce2ef590f09db624a880dfc14d45b855987",
-            "size": 112291604,
-            "upstream_version": "v2.32.1",
-            "url": "https://github.com/IsmaelMartinez/teams-for-linux/releases/download/v2.32.1/teams-for-linux_2.32.1_arm64.deb"
+            "filename": "teams-for-linux_2.33.1_arm64.deb",
+            "md5": "3034441c3f56ca679d3e505791db5920",
+            "sha1": "bb58fdb9c65f43224526e60265816d8b23a42db8",
+            "sha256": "0d2844e4ad28fd1cc8ca0977cf469ca0d89c5b3493a0774d093cf37e142ce15b",
+            "sha512": "98fcd1887df145ef937ffa544dc6dc51222143534689b401075a8eb8f89fd897697a0aa7da89a89acef83659e77865c691ac1f94cb9814b97eadd5e0e08ba2ba",
+            "size": 111909240,
+            "upstream_version": "v2.33.1",
+            "url": "https://github.com/IsmaelMartinez/teams-for-linux/releases/download/v2.33.1/teams-for-linux_2.33.1_arm64.deb"
           },
-          "resolved_at": "2026-11-20T10:05:43+00:00",
+          "resolved_at": "2026-12-05T10:49:42+00:00",
           "source": "github",
           "update_policy": "track"
         }
