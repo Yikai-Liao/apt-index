@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T10:49:47+00:00",
+  "generated_at": "2026-12-08T13:20:31+00:00",
   "packages": {
     "bat": {
       "architectures": {
@@ -1816,61 +1816,61 @@
       "architectures": {
         "amd64": {
           "artifact": {
-            "asset_name": "syncthing_2.1.7_amd64.deb",
+            "asset_name": "syncthing_2.2.0_amd64.deb",
             "control": {
               "Architecture": "amd64",
               "Depends": "libc6, procps",
               "Description": "Open Source Continuous File Synchronization",
               "Homepage": "https://syncthing.net/",
-              "Installed-Size": "33445",
+              "Installed-Size": "34755",
               "License": "MPL-2",
               "Maintainer": "Syncthing Release Management <release@syncthing.net>",
               "Package": "syncthing",
               "Priority": "optional",
               "Section": "default",
               "Vendor": "Syncthing Release Management <release@syncthing.net>",
-              "Version": "2.1.7"
+              "Version": "2.2.0"
             },
-            "filename": "syncthing_2.1.7_amd64.deb",
-            "md5": "3050b8167ad3bdeb8a33a998fbe5a862",
-            "sha1": "de88f831814051380c42992013b5263d748c21f2",
-            "sha256": "01400d260bb6e47f1fe432bbb462cdb35ea6f78fc498198dfba6e292a3614837",
-            "sha512": "6c74f6c333ef9a619beca191f2485aadfd76a7627f07c7c9434b9b77ead0eb9da1bd2b7b5c0309262bce312f4b1b567576ddf91c0eeeb0ee240f8d17bb55b939",
-            "size": 14054904,
-            "upstream_version": "v2.1.7",
-            "url": "https://github.com/syncthing/syncthing/releases/download/v2.1.7/syncthing_2.1.7_amd64.deb"
+            "filename": "syncthing_2.2.0_amd64.deb",
+            "md5": "055d8b704bbba5a4485496ce3cf887d5",
+            "sha1": "3c0be482f4203da146f5f0004d7816fc9d9c2aae",
+            "sha256": "f7e4ad217601edc9ca47153cf1525cd809fc2cc7ade84fb262d7fb58d27781ec",
+            "sha512": "88d8c4208a88192c4d348c93b700520b52366520954361ba4de89dd61b1fd7886681ae0cf8c9b7a5ce6facdd53ab9014cff4215160fb959c21646675d0f0f2b5",
+            "size": 14373576,
+            "upstream_version": "v2.2.0",
+            "url": "https://github.com/syncthing/syncthing/releases/download/v2.2.0/syncthing_2.2.0_amd64.deb"
           },
-          "resolved_at": "2026-10-21T07:43:14+00:00",
+          "resolved_at": "2026-12-08T13:20:21+00:00",
           "source": "github",
           "update_policy": "track"
         },
         "arm64": {
           "artifact": {
-            "asset_name": "syncthing_2.1.7_arm64.deb",
+            "asset_name": "syncthing_2.2.0_arm64.deb",
             "control": {
               "Architecture": "arm64",
               "Depends": "libc6, procps",
               "Description": "Open Source Continuous File Synchronization",
               "Homepage": "https://syncthing.net/",
-              "Installed-Size": "31257",
+              "Installed-Size": "32500",
               "License": "MPL-2",
               "Maintainer": "Syncthing Release Management <release@syncthing.net>",
               "Package": "syncthing",
               "Priority": "optional",
               "Section": "default",
               "Vendor": "Syncthing Release Management <release@syncthing.net>",
-              "Version": "2.1.7"
+              "Version": "2.2.0"
             },
-            "filename": "syncthing_2.1.7_arm64.deb",
-            "md5": "ec6044642adab4e03c43553096527ad5",
-            "sha1": "d6a81dc51e329f719740a170c05426406d704b06",
-            "sha256": "1ce6836149febb1409ebe2a9876cb8cd5bba917d64029ed75afe72b780c691a9",
-            "sha512": "8a0ed0c3f32fc0529b267944118c5093d5f88281c4edf9325702e69e88098e4eb70996b6571289b66235fcc06dad84a6fa8371ec27ce78c883ebade895342b38",
-            "size": 12901050,
-            "upstream_version": "v2.1.7",
-            "url": "https://github.com/syncthing/syncthing/releases/download/v2.1.7/syncthing_2.1.7_arm64.deb"
+            "filename": "syncthing_2.2.0_arm64.deb",
+            "md5": "7d2f0187f32fd078dee57a595d702fd7",
+            "sha1": "7cc46126405ae7dc3061707792087e470520db0d",
+            "sha256": "14737659e190a8d4643a9c431f37394621f66d24bab930e7b62908f4f43d7598",
+            "sha512": "964861b0b26b10049458a33655dd6c1b64e3718de2d56fbb917c1a3b2d26c333a3f3b71e8e754a36c5bda283a91debdabae8807bce4027e11d673842a80608f2",
+            "size": 13191764,
+            "upstream_version": "v2.2.0",
+            "url": "https://github.com/syncthing/syncthing/releases/download/v2.2.0/syncthing_2.2.0_arm64.deb"
           },
-          "resolved_at": "2026-10-21T07:43:14+00:00",
+          "resolved_at": "2026-12-08T13:20:22+00:00",
           "source": "github",
           "update_policy": "track"
         }
