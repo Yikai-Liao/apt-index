@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T13:20:31+00:00",
+  "generated_at": "2026-12-09T14:58:24+00:00",
   "packages": {
     "bat": {
       "architectures": {
@@ -968,57 +968,57 @@
       "architectures": {
         "amd64": {
           "artifact": {
-            "asset_name": "fooyin_0.15.1-bookworm_amd64.deb",
+            "asset_name": "fooyin_0.16.0-bookworm_amd64.deb",
             "control": {
               "Architecture": "amd64",
               "Depends": "libc6,\n    libstdc++6,\n    libqt6sql6-sqlite (>= 6.4.0),\n    libqt6svg6 (>= 6.4.0),\n    qt6-image-formats-plugins (>= 6.4.0),\n    qt6-qpa-plugins,\n    zlib1g,\n    libasound2,\n    libjack-jackd2-0,\n    ffmpeg (>= 7:4.4),\n    pipewire,\n    libpulse0,\n    libsdl2-2.0-0,\n    libgme0,\n    libopenmpt0,\n    libarchive13,\n    libsndfile1,\n    libebur128-1,\n    libopusfile0,\n    libvorbisfile3,\n    libsoundtouch1,\n    libsoxr0, libicu72, libtag1v5, libflac12, libmpg123-0, libqt6core6 (>= 6.4.0), libqt6gui6 (>= 6.4.0), libqt6widgets6 (>= 6.4.0), libqt6network6 (>= 6.4.0), libqt6concurrent6 (>= 6.4.0), libqt6sql6 (>= 6.4.0)",
               "Description": "A customisable music player",
               "Homepage": "https://www.fooyin.org",
-              "Installed-Size": "42045",
+              "Installed-Size": "47379",
               "Maintainer": "Luke Taylor <luket@pm.me>",
               "Package": "fooyin",
               "Priority": "optional",
               "Section": "sound",
-              "Version": "0.15.1-1~debian.12~bookworm"
+              "Version": "0.16.0-1~debian.12~bookworm"
             },
-            "filename": "fooyin_0.15.1-bookworm_amd64.deb",
-            "md5": "5c161e13d6d8bd2816e6fea566e67cdb",
-            "sha1": "491ccf53286f5b2500ee155761aa065a47872cad",
-            "sha256": "08f5436802bf21ef13bce177c151707dd026be875e96c541722a33f2819a1967",
-            "sha512": "97a8bf17f8d637a95cf143e8006c9100da41098162b2febe4240d22a9331eea021f2ebfe789336692bd66d30f8770fe47517c0bc51bee44305b3eca65a5723fd",
-            "size": 14231606,
-            "upstream_version": "v0.15.1",
-            "url": "https://github.com/fooyin/fooyin/releases/download/v0.15.1/fooyin_0.15.1-bookworm_amd64.deb"
+            "filename": "fooyin_0.16.0-bookworm_amd64.deb",
+            "md5": "54089cbcc8dad0fe761cca742908e106",
+            "sha1": "2f9a97177fd0340c00d78c1ad7c4acd74d0e11b6",
+            "sha256": "b4156afbbf90c41ef1e28e136c183072341cbb902142054c9229b3505f04f742",
+            "sha512": "e0be5fd7d9319a187971f286d27e43b519c69de2185d56948b6bc9d61c8fb2ae5343f656dc2a57902c5fa892053fc834754996f041d0f99fbb48e9f7e495097c",
+            "size": 16187080,
+            "upstream_version": "v0.16.0",
+            "url": "https://github.com/fooyin/fooyin/releases/download/v0.16.0/fooyin_0.16.0-bookworm_amd64.deb"
           },
-          "resolved_at": "2026-11-11T09:30:07+00:00",
+          "resolved_at": "2026-12-09T14:57:48+00:00",
           "source": "github",
           "update_policy": "track"
         },
         "arm64": {
           "artifact": {
-            "asset_name": "fooyin_0.15.1-bookworm_arm64.deb",
+            "asset_name": "fooyin_0.16.0-bookworm_arm64.deb",
             "control": {
               "Architecture": "arm64",
               "Depends": "libc6,\n    libstdc++6,\n    libqt6sql6-sqlite (>= 6.4.0),\n    libqt6svg6 (>= 6.4.0),\n    qt6-image-formats-plugins (>= 6.4.0),\n    qt6-qpa-plugins,\n    zlib1g,\n    libasound2,\n    libjack-jackd2-0,\n    ffmpeg (>= 7:4.4),\n    pipewire,\n    libpulse0,\n    libsdl2-2.0-0,\n    libgme0,\n    libopenmpt0,\n    libarchive13,\n    libsndfile1,\n    libebur128-1,\n    libopusfile0,\n    libvorbisfile3,\n    libsoundtouch1,\n    libsoxr0, libicu72, libtag1v5, libflac12, libmpg123-0, libqt6core6 (>= 6.4.0), libqt6gui6 (>= 6.4.0), libqt6widgets6 (>= 6.4.0), libqt6network6 (>= 6.4.0), libqt6concurrent6 (>= 6.4.0), libqt6sql6 (>= 6.4.0)",
               "Description": "A customisable music player",
               "Homepage": "https://www.fooyin.org",
-              "Installed-Size": "40629",
+              "Installed-Size": "45316",
               "Maintainer": "Luke Taylor <luket@pm.me>",
               "Package": "fooyin",
               "Priority": "optional",
               "Section": "sound",
-              "Version": "0.15.1-1~debian.12~bookworm"
+              "Version": "0.16.0-1~debian.12~bookworm"
             },
-            "filename": "fooyin_0.15.1-bookworm_arm64.deb",
-            "md5": "85b7d87f50ddabaf6a6a958e3ea391dd",
-            "sha1": "916614a41745d2310f7e2c96ad5969de89a28cde",
-            "sha256": "3c8ce6f967b65b7858a28ca7f034c0cb1fe67bfeb23c8b005236bf22a1bd0970",
-            "sha512": "c6121578df5038d727232491d1f36fcea1971b878d6c62ef2a27d0bf32d7a09a557d5856b91663bf4271dd088f714e01eb2d5f0173fa448c5a46dbd1348deaed",
-            "size": 13498366,
-            "upstream_version": "v0.15.1",
-            "url": "https://github.com/fooyin/fooyin/releases/download/v0.15.1/fooyin_0.15.1-bookworm_arm64.deb"
+            "filename": "fooyin_0.16.0-bookworm_arm64.deb",
+            "md5": "382cf8a86b92ce0d58445351d138f9c7",
+            "sha1": "9c1c189cc0be1a251e4635df43f97ac38d8d950f",
+            "sha256": "5455346e51744421530a9d9dd4745af994145fdeeaf9887ffba69803dbf64494",
+            "sha512": "4f685865decafcff5adeb2bdd8655253c1b4b65b76427bbc63e746e3ba867e698d7415571319db525071a291d18ab7ddcf704b432ccb43608862bb7abf8328ca",
+            "size": 15341788,
+            "upstream_version": "v0.16.0",
+            "url": "https://github.com/fooyin/fooyin/releases/download/v0.16.0/fooyin_0.16.0-bookworm_arm64.deb"
           },
-          "resolved_at": "2026-11-11T09:30:07+00:00",
+          "resolved_at": "2026-12-09T14:57:49+00:00",
           "source": "github",
           "update_policy": "track"
         }
@@ -1092,30 +1092,30 @@
       "architectures": {
         "amd64": {
           "artifact": {
-            "asset_name": "google-chrome-stable_158.0.8127.107-1_amd64.deb",
+            "asset_name": "google-chrome-stable_159.0.8154.58-1_amd64.deb",
             "control": {
               "Architecture": "amd64",
               "Depends": "ca-certificates, fonts-liberation, libasound2 (>= 1.0.17), libatk-bridge2.0-0 (>= 2.5.3), libatk1.0-0 (>= 2.11.90), libatspi2.0-0 (>= 2.9.90), libc6 (>= 2.25), libcairo2 (>= 1.14.0), libcups2 (>= 1.7.0), libcurl3-gnutls | libcurl3-nss | libcurl4 | libcurl3, libdbus-1-3 (>= 1.9.14), libexpat1 (>= 2.1~beta3), libgbm1 (>= 17.1.0~rc2), libglib2.0-0 (>= 2.49.3), libgtk-3-0 (>= 3.9.10) | libgtk-4-1, libnspr4 (>= 2:4.9-2~), libnss3 (>= 2:3.35), libpango-1.0-0 (>= 1.14.0), libudev1 (>= 183), libvulkan1, libx11-6 (>= 2:1.4.99.1), libxcb1 (>= 1.9.2), libxcomposite1 (>= 1:0.4.4-1), libxdamage1 (>= 1:1.1), libxext6, libxfixes3, libxkbcommon0 (>= 0.5.0), libxrandr2, wget, xdg-utils (>= 1.0.2)",
               "Description": "The web browser from Google\n Google Chrome is a browser that combines a minimal design with sophisticated technology to make the web faster, safer, and easier.",
-              "Installed-Size": "471152",
+              "Installed-Size": "467797",
               "Maintainer": "Chrome Linux Team <chromium-dev@chromium.org>",
               "Package": "google-chrome-stable",
               "Pre-Depends": "dpkg (>= 1.14.0)",
               "Priority": "optional",
               "Provides": "www-browser",
               "Section": "web",
-              "Version": "158.0.8127.107-1"
+              "Version": "159.0.8154.58-1"
             },
-            "filename": "google-chrome-stable_158.0.8127.107-1_amd64.deb",
-            "md5": "75226bf69c0454fecb28d83318ccf9a2",
-            "sha1": "1c8bd7bcb8d872a37e79d617861835a71699101e",
-            "sha256": "fad824640cf22c30d0107952e4fa725da307e249e3401ffce67106e9229d6c78",
-            "sha512": "15afe09ccd645f6993233b947f71b74fa5172ab7b74afaa22872057750773afd0c9f529b9bbfe9772e6c3de3a80cc0179dcc03372104dc85ced7f1ec5c53ec51",
-            "size": 152350628,
-            "upstream_version": "158.0.8127.107",
-            "url": "https://dl.google.com/linux/chrome/deb/pool/main/g/google-chrome-stable/google-chrome-stable_158.0.8127.107-1_amd64.deb"
+            "filename": "google-chrome-stable_159.0.8154.58-1_amd64.deb",
+            "md5": "438a3cb8b4e4b761a8994f75fb8d3fae",
+            "sha1": "1d02b5b571fa591bc971b9033378e6f35119df38",
+            "sha256": "5ab9d93f3a84a2b1d9b5f40ef0561a5f67a242c073988054654f97ba2fa98e9a",
+            "sha512": "eae45d0c105ca1a43a4a5d5ae1460d27ce50eef5204448e379168607d58f5e75b0a725d42962e669c5ab62ffb7185e11e64722ce0de16d38c9ac1c52fc7618f6",
+            "size": 151925020,
+            "upstream_version": "159.0.8154.58",
+            "url": "https://dl.google.com/linux/chrome/deb/pool/main/g/google-chrome-stable/google-chrome-stable_159.0.8154.58-1_amd64.deb"
           },
-          "resolved_at": "2026-12-03T00:36:07+00:00",
+          "resolved_at": "2026-12-09T14:57:51+00:00",
           "source": "aur",
           "update_policy": "track"
         }
@@ -1781,7 +1781,7 @@
       "architectures": {
         "amd64": {
           "artifact": {
-            "asset_name": "spotify-1.3.8.620-g39b276d5d7ac-x86_64.deb",
+            "asset_name": "spotify-1.3.12.2781-g1dd5c2566d12-x86_64.deb",
             "control": {
               "Architecture": "amd64",
               "Depends": "libc6 (>= 2.39), libasound2, libatk-bridge2.0-0, libatomic1, libgbm1, libglib2.0-0, libgtk-3-0, libnss3, libxshmfence1, libxss1, libxtst6, xdg-utils, libayatana-appindicator3-1",
@@ -1794,18 +1794,18 @@
               "Recommends": "libavcodec61 | libavcodec60 | libavcodec58, libavformat61 | libavformat60 | libavformat58",
               "Section": "sound",
               "Suggests": "libnotify4",
-              "Version": "1:1.3.8.620.g39b276d5d7ac"
+              "Version": "1:1.3.12.2781.g1dd5c2566d12"
             },
-            "filename": "spotify-client_1%3a1.3.8.620.g39b276d5d7ac_amd64.deb",
-            "md5": "71b62339ddbdd3813bf7932ebb9a2b17",
-            "sha1": "456bbe88b76feff0d9b3eb2d18810db046fa5251",
-            "sha256": "35a0c40059c379ca6af97505918c27dffab467392da65b5e2b51273486589a77",
-            "sha512": "09179c52c37666b7e66f32b9aeb640eb5d8babb163f79ddb68922dfa44c4f1bdb3541bc3b1116d3df3f9747f2756568d9cb4e2fb1c28a66e0152770aa9d4b06d",
-            "size": 181674710,
-            "upstream_version": "1.3.8.620",
-            "url": "http://repository.spotify.com/pool/non-free/s/spotify-client/spotify-client_1.3.8.620.g39b276d5d7ac_amd64.deb"
+            "filename": "spotify-client_1%3a1.3.12.2781.g1dd5c2566d12_amd64.deb",
+            "md5": "a11558915d7bc33d6498285480658f84",
+            "sha1": "2c99eb1a9aa69c75261e46f77f4cd2ff6d7153ce",
+            "sha256": "c93a8778219af5df4dc44220522d16b2ca187ecdeec57731cadb2cfc57ca96b8",
+            "sha512": "bca8ac7f41f8e58edd506b45ab6959c73efcc5826c6618bdf0dcb54da148a3fe60a9024631cc911940bd9c6ee2c53a72dfa80ed1e0109471f4bba8f85ad8b2e5",
+            "size": 190234584,
+            "upstream_version": "1.3.12.2781",
+            "url": "http://repository.spotify.com/pool/non-free/s/spotify-client/spotify-client_1.3.12.2781.g1dd5c2566d12_amd64.deb"
           },
-          "resolved_at": "2026-11-10T09:56:17+00:00",
+          "resolved_at": "2026-12-09T14:57:55+00:00",
           "source": "aur",
           "update_policy": "track"
         }
@@ -2011,14 +2011,14 @@
       "architectures": {
         "amd64": {
           "artifact": {
-            "asset_name": "code_1.149.0_amd64.deb",
+            "asset_name": "code_1.150.0_amd64.deb",
             "control": {
               "Architecture": "amd64",
               "Conflicts": "visual-studio-code",
-              "Depends": "ca-certificates, libasound2 (>= 1.0.17), libatk-bridge2.0-0 (>= 2.5.3), libatk1.0-0 (>= 2.11.90), libatspi2.0-0 (>= 2.9.90), libc6 (>= 2.15), libc6 (>= 2.16), libc6 (>= 2.17), libc6 (>= 2.2.5), libc6 (>= 2.25), libc6 (>= 2.28), libc6 (>= 2.4), libcairo2 (>= 1.6.0), libcups2 (>= 1.6.0), libcurl3-gnutls | libcurl3-nss | libcurl4 | libcurl3, libdbus-1-3 (>= 1.9.14), libexpat1 (>= 2.1~beta3), libgbm1 (>= 17.1.0~rc2), libglib2.0-0 (>= 2.12.0), libglib2.0-0 (>= 2.39.4), libgtk-3-0 (>= 3.9.10), libgtk-3-0 (>= 3.9.10) | libgtk-4-1, libnspr4 (>= 2:4.9-2~), libnss3 (>= 2:3.30), libnss3 (>= 3.26), libpango-1.0-0 (>= 1.14.0), libudev1 (>= 183), libx11-6, libx11-6 (>= 2:1.4.99.1), libxcb1 (>= 1.9.2), libxcomposite1 (>= 1:0.4.4-1), libxdamage1 (>= 1:1.1), libxext6, libxfixes3, libxkbcommon0 (>= 0.5.0), libxkbfile1 (>= 1:1.1.0), libxrandr2, xdg-utils (>= 1.0.2)",
+              "Depends": "ca-certificates, libasound2 (>= 1.0.17), libatk-bridge2.0-0 (>= 2.5.3), libatk1.0-0 (>= 2.11.90), libatspi2.0-0 (>= 2.9.90), libc6 (>= 2.15), libc6 (>= 2.16), libc6 (>= 2.17), libc6 (>= 2.2.5), libc6 (>= 2.25), libc6 (>= 2.28), libc6 (>= 2.4), libcairo2 (>= 1.6.0), libcups2 (>= 1.6.0), libcurl3-gnutls | libcurl3-nss | libcurl4 | libcurl3, libdbus-1-3 (>= 1.9.14), libexpat1 (>= 2.1~beta3), libgbm1 (>= 17.1.0~rc2), libglib2.0-0 (>= 2.12.0), libglib2.0-0 (>= 2.39.4), libgtk-3-0 (>= 3.9.10), libgtk-3-0 (>= 3.9.10) | libgtk-4-1, libnspr4 (>= 2:4.9-2~), libnss3 (>= 2:3.30), libnss3 (>= 3.26), libpango-1.0-0 (>= 1.14.0), libudev1 (>= 183), libx11-6, libx11-6 (>= 2:1.4.99.1), libx11-xcb1, libxcb1 (>= 1.9.2), libxcomposite1 (>= 1:0.4.4-1), libxdamage1 (>= 1:1.1), libxext6, libxfixes3, libxkbcommon0 (>= 0.5.0), libxkbfile1 (>= 1:1.1.0), libxrandr2, xdg-utils (>= 1.0.2)",
               "Description": "Code editing. Redefined.\n Visual Studio Code is a new choice of tool that combines the simplicity of\n a code editor with what developers need for the core edit-build-debug cycle.\n See https://code.visualstudio.com/docs/setup/linux for installation\n instructions and FAQ.",
               "Homepage": "https://code.visualstudio.com/",
-              "Installed-Size": "1085133",
+              "Installed-Size": "976081",
               "Maintainer": "Microsoft Corporation <vscode-linux@microsoft.com>",
               "Package": "code",
               "Priority": "optional",
@@ -2026,31 +2026,31 @@
               "Recommends": "libvulkan1, bubblewrap, socat",
               "Replaces": "visual-studio-code",
               "Section": "devel",
-              "Version": "1.149.0-1796167719"
+              "Version": "1.150.0-1796795979"
             },
-            "filename": "code_1.149.0_amd64.deb",
-            "md5": "bdf7580a8f52d031116fe5f0da96cf24",
-            "sha1": "00d68cecdd27805463aa64fa900dcb244278a0c8",
-            "sha256": "8a0c1d93050d34d35efee5814ac69b55f14ff175f5f05ebfde448850b0f3ad72",
-            "sha512": "fb15defeffdda85a06f1f976bdfab8aefaf037613fcd642486df95b55eb3c242af959310c9ceda0cd4000c16eb388b4e2b1616c97faedd66a81c174d93c7487a",
-            "size": 287782630,
-            "upstream_version": "1.149.0",
-            "url": "https://update.code.visualstudio.com/1.149.0/linux-deb-x64/stable"
+            "filename": "code_1.150.0_amd64.deb",
+            "md5": "56654277a8f0c90a872ade906597acdf",
+            "sha1": "f6726a2df73581a8d9da11286988708bfd654bc9",
+            "sha256": "62f0f3444fd6da00b5cbb5112e35c32d974913be7d19aa9c3b42eafc20dd706e",
+            "sha512": "e1166af6980b61f712fad24e2778972dd446862a22651a3b0f159439191c5e61367c38813801276c5438b13825644acbc9b98104a8b3eec10669e0412ee155dc",
+            "size": 261846202,
+            "upstream_version": "1.150.0",
+            "url": "https://update.code.visualstudio.com/1.150.0/linux-deb-x64/stable"
           },
-          "resolved_at": "2026-12-03T00:36:19+00:00",
+          "resolved_at": "2026-12-09T14:57:59+00:00",
           "source": "aur",
           "update_policy": "track"
         },
         "arm64": {
           "artifact": {
-            "asset_name": "code_1.149.0_arm64.deb",
+            "asset_name": "code_1.150.0_arm64.deb",
             "control": {
               "Architecture": "arm64",
               "Conflicts": "visual-studio-code",
-              "Depends": "ca-certificates, libasound2 (>= 1.0.17), libatk-bridge2.0-0 (>= 2.5.3), libatk1.0-0 (>= 2.11.90), libatspi2.0-0 (>= 2.9.90), libc6 (>= 2.17), libc6 (>= 2.25), libc6 (>= 2.28), libcairo2 (>= 1.6.0), libcups2 (>= 1.6.0), libcurl3-gnutls | libcurl3-nss | libcurl4 | libcurl3, libdbus-1-3 (>= 1.9.14), libexpat1 (>= 2.1~beta3), libgbm1 (>= 17.1.0~rc2), libglib2.0-0 (>= 2.39.4), libgtk-3-0 (>= 3.9.10), libgtk-3-0 (>= 3.9.10) | libgtk-4-1, libnspr4 (>= 2:4.9-2~), libnss3 (>= 2:3.30), libnss3 (>= 3.26), libpango-1.0-0 (>= 1.14.0), libstdc++6 (>= 4.1.1), libstdc++6 (>= 5), libstdc++6 (>= 5.2), libstdc++6 (>= 6), libstdc++6 (>= 9), libudev1 (>= 183), libx11-6, libx11-6 (>= 2:1.4.99.1), libxcb1 (>= 1.9.2), libxcomposite1 (>= 1:0.4.4-1), libxdamage1 (>= 1:1.1), libxext6, libxfixes3, libxkbcommon0 (>= 0.5.0), libxkbfile1 (>= 1:1.1.0), libxrandr2, xdg-utils (>= 1.0.2)",
+              "Depends": "ca-certificates, libasound2 (>= 1.0.17), libatk-bridge2.0-0 (>= 2.5.3), libatk1.0-0 (>= 2.11.90), libatspi2.0-0 (>= 2.9.90), libc6 (>= 2.17), libc6 (>= 2.25), libc6 (>= 2.28), libcairo2 (>= 1.6.0), libcups2 (>= 1.6.0), libcurl3-gnutls | libcurl3-nss | libcurl4 | libcurl3, libdbus-1-3 (>= 1.9.14), libexpat1 (>= 2.1~beta3), libgbm1 (>= 17.1.0~rc2), libglib2.0-0 (>= 2.39.4), libgtk-3-0 (>= 3.9.10), libgtk-3-0 (>= 3.9.10) | libgtk-4-1, libnspr4 (>= 2:4.9-2~), libnss3 (>= 2:3.30), libnss3 (>= 3.26), libpango-1.0-0 (>= 1.14.0), libstdc++6 (>= 4.1.1), libstdc++6 (>= 5), libstdc++6 (>= 5.2), libstdc++6 (>= 6), libstdc++6 (>= 9), libudev1 (>= 183), libx11-6, libx11-6 (>= 2:1.4.99.1), libx11-xcb1, libxcb1 (>= 1.9.2), libxcomposite1 (>= 1:0.4.4-1), libxdamage1 (>= 1:1.1), libxext6, libxfixes3, libxkbcommon0 (>= 0.5.0), libxkbfile1 (>= 1:1.1.0), libxrandr2, xdg-utils (>= 1.0.2)",
               "Description": "Code editing. Redefined.\n Visual Studio Code is a new choice of tool that combines the simplicity of\n a code editor with what developers need for the core edit-build-debug cycle.\n See https://code.visualstudio.com/docs/setup/linux for installation\n instructions and FAQ.",
               "Homepage": "https://code.visualstudio.com/",
-              "Installed-Size": "1000288",
+              "Installed-Size": "903350",
               "Maintainer": "Microsoft Corporation <vscode-linux@microsoft.com>",
               "Package": "code",
               "Priority": "optional",
@@ -2058,18 +2058,18 @@
               "Recommends": "libvulkan1, bubblewrap, socat",
               "Replaces": "visual-studio-code",
               "Section": "devel",
-              "Version": "1.149.0-1796167586"
+              "Version": "1.150.0-1796796028"
             },
-            "filename": "code_1.149.0_arm64.deb",
-            "md5": "2e1df47b6f4bfdf62b31a4747e941f97",
-            "sha1": "9cf2f8f347ded249808f9ad50e8b2bfca492a5a9",
-            "sha256": "f17218b7b90e88deabddf283e3969cc26c7d43e75a6e2bfb711adbc88e643e99",
-            "sha512": "a3e801de697ffff49ad60d55faf6b6239fd8ba0f0d6a88e82f2f7e08998c6fcef7875fde1845e0ac6fcd7d5b057ee913a49eff30e5bd58ff65d79ceb29ee70ea",
-            "size": 259989062,
-            "upstream_version": "1.149.0",
-            "url": "https://update.code.visualstudio.com/1.149.0/linux-deb-arm64/stable"
+            "filename": "code_1.150.0_arm64.deb",
+            "md5": "7b0c971983198a90b7173b6e4b8f0fdd",
+            "sha1": "4790560f81ff853159d5b50c09110ffd022ee203",
+            "sha256": "1993b01db5776d0bdfa79244ff74debd0328fa37ce0f99260bc58532a74825a3",
+            "sha512": "558a1f2453a3aeee36f69a5b85c5ade7166926cf7d4b84c6c3789aa76a628c9cd0f0f7ef30ace09d56f90a9297a6f0da127bdb48cc928345c125cbdb7d8012ca",
+            "size": 235474198,
+            "upstream_version": "1.150.0",
+            "url": "https://update.code.visualstudio.com/1.150.0/linux-deb-arm64/stable"
           },
-          "resolved_at": "2026-12-03T00:36:26+00:00",
+          "resolved_at": "2026-12-09T14:58:24+00:00",
           "source": "aur",
           "update_policy": "track"
         }
