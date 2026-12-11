@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T16:57:41+00:00",
+  "generated_at": "2026-12-11T18:17:20+00:00",
   "packages": {
     "bat": {
       "architectures": {
@@ -361,14 +361,14 @@
       "architectures": {
         "amd64": {
           "artifact": {
-            "asset_name": "cursor_3.32.25_amd64.deb",
+            "asset_name": "cursor_3.34.8_amd64.deb",
             "control": {
               "Architecture": "amd64",
               "Conflicts": "cursor",
               "Depends": "ca-certificates, libasound2 (>= 1.0.17) | libasound2t64 (>= 1.0.17), libatk-bridge2.0-0 (>= 2.5.3) | libatk-bridge2.0-0t64 (>= 2.5.3), libatk1.0-0 (>= 2.11.90) | libatk1.0-0t64 (>= 2.11.90), libatspi2.0-0 (>= 2.9.90) | libatspi2.0-0t64 (>= 2.9.90), libc6 (>= 2.16), libc6 (>= 2.17), libc6 (>= 2.2.5), libc6 (>= 2.25), libc6 (>= 2.28), libc6 (>= 2.4), libcairo2 (>= 1.6.0) | libcairo2t64 (>= 1.6.0), libcups2 (>= 1.6.0) | libcups2t64 (>= 1.6.0), libcurl3-gnutls | libcurl3-nss | libcurl4 | libcurl3, libdbus-1-3 (>= 1.9.14) | libdbus-1-3t64 (>= 1.9.14), libexpat1 (>= 2.1~beta3) | libexpat1t64 (>= 2.1~beta3), libgbm1 (>= 17.1.0~rc2) | libgbm1t64 (>= 17.1.0~rc2), libglib2.0-0 (>= 2.12.0) | libglib2.0-0t64 (>= 2.12.0), libglib2.0-0 (>= 2.39.4) | libglib2.0-0t64 (>= 2.39.4), libgtk-3-0 (>= 3.9.10) | libgtk-3-0t64 (>= 3.9.10), libgtk-3-0 (>= 3.9.10) | libgtk-3-0t64 (>= 3.9.10) | libgtk-4-1 | libgtk-4-1t64, libnspr4 (>= 2:4.9-2~) | libnspr4t64 (>= 2:4.9-2~), libnss3 (>= 2:3.30) | libnss3t64 (>= 2:3.30), libnss3 (>= 3.26) | libnss3t64 (>= 3.26), libpango-1.0-0 (>= 1.14.0) | libpango-1.0-0t64 (>= 1.14.0), libudev1 (>= 183), libx11-6 | libx11-6t64, libx11-6 (>= 2:1.4.99.1) | libx11-6t64 (>= 2:1.4.99.1), libxcb1 (>= 1.9.2) | libxcb1t64 (>= 1.9.2), libxcomposite1 (>= 1:0.4.4-1) | libxcomposite1t64 (>= 1:0.4.4-1), libxdamage1 (>= 1:1.1) | libxdamage1t64 (>= 1:1.1), libxext6 | libxext6t64, libxfixes3 | libxfixes3t64, libxkbcommon0 (>= 0.5.0) | libxkbcommon0t64 (>= 0.5.0), libxkbfile1 (>= 1:1.1.0) | libxkbfile1t64 (>= 1:1.1.0), libxrandr2 | libxrandr2t64, xdg-utils (>= 1.0.2)",
               "Description": "The AI Code Editor.",
               "Homepage": "https://cursor.com",
-              "Installed-Size": "1013109",
+              "Installed-Size": "741450",
               "Maintainer": "Cursor <hi@cursor.com>",
               "Package": "cursor",
               "Priority": "optional",
@@ -376,18 +376,18 @@
               "Recommends": "libvulkan1",
               "Replaces": "cursor",
               "Section": "devel",
-              "Version": "3.32.25-1796160219"
+              "Version": "3.34.8-1796885323"
             },
-            "filename": "cursor_3.32.25_amd64.deb",
-            "md5": "12f8e7a4c72a54887df0dba4c8472b19",
-            "sha1": "0d3adcdc49bec5d334acce7ed8532a9112377125",
-            "sha256": "17a136025eb9455475e2f45d7476d2494a20dc0988367fb4d731606bc2b4a150",
-            "sha512": "4417df8d44110500a99498155654d69542fff089f95dc5dc57528b8025bdfffbc00fa6b3fb1904bb5f84c26e36e372017aafebc2a33983b327ee919fced9818d",
-            "size": 228285196,
-            "upstream_version": "3.32.25",
-            "url": "https://downloads.cursor.com/production/d3b7354f6e7809088c6623719f50cfbdf33a048f/linux/x64/deb/amd64/deb/cursor_3.32.25_amd64.deb"
+            "filename": "cursor_3.34.8_amd64.deb",
+            "md5": "5fdf1c08d1d9eb3cb91a4638a7f845d6",
+            "sha1": "3e71517c1fcb48444ea99a34fd4b7a14f82e5b4b",
+            "sha256": "0eefcd8183a33e765f4daa460480b71b3124932635990b77eadb3792900d0fc2",
+            "sha512": "cbbdac36bbadca5503e2c5b404bf0b39782d3df6b46890c122455cd024d9b077084959936234fdca60c434d5eeaf74871fd1d4d2a47efcc3e3a1c07c20f66bae",
+            "size": 191763496,
+            "upstream_version": "3.34.8",
+            "url": "https://downloads.cursor.com/production/c46d33c724e6701d300a14fedf90b9b3af416377/linux/x64/deb/amd64/deb/cursor_3.34.8_amd64.deb"
           },
-          "resolved_at": "2026-12-03T00:36:07+00:00",
+          "resolved_at": "2026-12-11T18:17:07+00:00",
           "source": "aur",
           "update_policy": "track"
         }
@@ -1029,59 +1029,59 @@
       "architectures": {
         "amd64": {
           "artifact": {
-            "asset_name": "gh_2.106.1_linux_amd64.deb",
+            "asset_name": "gh_2.107.0_linux_amd64.deb",
             "control": {
               "Architecture": "amd64",
               "Depends": "git",
               "Description": "GitHub\u2019s official command line tool.",
               "Homepage": "https://github.com/cli/cli",
-              "Installed-Size": "41076",
+              "Installed-Size": "41143",
               "License": "MIT",
               "Maintainer": "GitHub",
               "Package": "gh",
               "Priority": "optional",
               "Section": "",
-              "Version": "2.106.1"
+              "Version": "2.107.0"
             },
-            "filename": "gh_2.106.1_linux_amd64.deb",
-            "md5": "b8ec2773cd65b400236c611401899486",
-            "sha1": "5b9901737ae9e51ec2cd91059be5822b9eb43083",
-            "sha256": "a59bff59fb9652db1047e4574d0cdfb8be907fbc46921edea60555b3a43abcf8",
-            "sha512": "b0535b2ad6d99af2f9204e92e738aa0df7fa37503b61c6a8219acd47e88755c518122e2508bdb0f7369f4b9ea56d13bea781e38b1e9950f7ca43e97810fc30c7",
-            "size": 15262436,
-            "upstream_version": "v2.106.1",
-            "url": "https://github.com/cli/cli/releases/download/v2.106.1/gh_2.106.1_linux_amd64.deb"
+            "filename": "gh_2.107.0_linux_amd64.deb",
+            "md5": "b67b224aa2dd209b863c4df99801d5e7",
+            "sha1": "a427e429f5c67a618fb53e975700afa08d006ea5",
+            "sha256": "eef63efde703127117947baa68b4b21d29b3959a839a5ff131bcbad5e1967ba2",
+            "sha512": "73084e8af4d01e215824df9fcc19438bc3e8ee04961fabca4f3c8cce4f36eeee86c12bbe4dcc8c8adbcad27596801d4e8910b2515af5126acb7e79e99589bd34",
+            "size": 15291238,
+            "upstream_version": "v2.107.0",
+            "url": "https://github.com/cli/cli/releases/download/v2.107.0/gh_2.107.0_linux_amd64.deb"
           },
-          "resolved_at": "2026-12-04T03:15:53+00:00",
+          "resolved_at": "2026-12-11T18:17:06+00:00",
           "source": "github",
           "update_policy": "track"
         },
         "arm64": {
           "artifact": {
-            "asset_name": "gh_2.106.1_linux_arm64.deb",
+            "asset_name": "gh_2.107.0_linux_arm64.deb",
             "control": {
               "Architecture": "arm64",
               "Depends": "git",
               "Description": "GitHub\u2019s official command line tool.",
               "Homepage": "https://github.com/cli/cli",
-              "Installed-Size": "38264",
+              "Installed-Size": "38267",
               "License": "MIT",
               "Maintainer": "GitHub",
               "Package": "gh",
               "Priority": "optional",
               "Section": "",
-              "Version": "2.106.1"
+              "Version": "2.107.0"
             },
-            "filename": "gh_2.106.1_linux_arm64.deb",
-            "md5": "5e1270ec9304112b97b5d1562ca58714",
-            "sha1": "eac000fc36c3ab61366b2737e22d39bc370733dd",
-            "sha256": "082b4873a77da76115128a6e5ee1682bfdf18514068ab9023fd45cd1452e839a",
-            "sha512": "e81b2760d6e004dc56224320d4db20711799dd625dee8b8f206d4d1f7fa1f0e3c346890b0bee65db12485058562d1c9365766d61e348c1fea90ecd1e5dbe7be0",
-            "size": 13876038,
-            "upstream_version": "v2.106.1",
-            "url": "https://github.com/cli/cli/releases/download/v2.106.1/gh_2.106.1_linux_arm64.deb"
+            "filename": "gh_2.107.0_linux_arm64.deb",
+            "md5": "3ded40984fb3231fbda39e9e3d42cb3c",
+            "sha1": "3ed1e44317aeb6e269121095e6be2f776ba01a97",
+            "sha256": "5bfb8243c06d2ae01f7370ebe8d04cac4ff76c46e9b0348e57489eb4415151c5",
+            "sha512": "93805945a4a090d11b5bfd4600c14684552c489d6c137df22d1858884ca67db43e0fe5d2ef840fbd31d7e9830d125a092f4d8029a65f224651d500e309f229b5",
+            "size": 13900884,
+            "upstream_version": "v2.107.0",
+            "url": "https://github.com/cli/cli/releases/download/v2.107.0/gh_2.107.0_linux_arm64.deb"
           },
-          "resolved_at": "2026-12-04T03:15:54+00:00",
+          "resolved_at": "2026-12-11T18:17:07+00:00",
           "source": "github",
           "update_policy": "track"
         }
@@ -1747,7 +1747,7 @@
       "architectures": {
         "amd64": {
           "artifact": {
-            "asset_name": "slack-desktop-4.53.292-amd64.deb",
+            "asset_name": "slack-desktop-4.53.304-amd64.deb",
             "control": {
               "Architecture": "amd64",
               "Depends": "libgtk-3-0, libappindicator3-1, libnotify4, libnss3, libxss1, libxtst6, xdg-utils, libatspi2.0-0, libuuid1, kde-cli-tools | kde-runtime | trash-cli | libglib2.0-bin | gvfs-bin, apt-transport-https",
@@ -1759,18 +1759,18 @@
               "Recommends": "pulseaudio | libasound2",
               "Section": "misc",
               "Suggests": "gir1.2-gnomekeyring-1.0, libgnome-keyring0, lsb-release",
-              "Version": "4.53.292"
+              "Version": "4.53.304"
             },
-            "filename": "slack-desktop-4.53.292-amd64.deb",
-            "md5": "8c01c9eb18f714ae8464a4fae38fbb58",
-            "sha1": "e4b0e4705133390869f7991f104a03234b3bd22e",
-            "sha256": "c6316a7d15ebc17527a287f88aa27bed89869b15f32c5abe610475c134c910fd",
-            "sha512": "cf4469d56eccec30b4b914868b7aa63445e6bd263e031c12c6a7393b53ac2e6cb399e6dd896680701fddbff887b0050088b7dbaa03bb7ae5f9ba13f7c15ceb23",
-            "size": 97046174,
-            "upstream_version": "4.53.292",
-            "url": "https://downloads.slack-edge.com/desktop-releases/linux/x64/4.53.292/slack-desktop-4.53.292-amd64.deb"
+            "filename": "slack-desktop-4.53.304-amd64.deb",
+            "md5": "ad010498f381ec99fbc5cf9eb26d0820",
+            "sha1": "744253b958e6a4bb991ca050586af0fccc88a4ac",
+            "sha256": "5a454a99a48f062bc54926a1e0316b5984846db43a0bb3c418d4427c5bf6d309",
+            "sha512": "3662e943db9ce697d0a7ae425d87d91eb653facb8813bbc4959ab48dc703dc5b13c4b4085d7047fda7dc5631146543c33cd09c9872a74dcb5fe922b748712c7a",
+            "size": 97199410,
+            "upstream_version": "4.53.304",
+            "url": "https://downloads.slack-edge.com/desktop-releases/linux/x64/4.53.304/slack-desktop-4.53.304-amd64.deb"
           },
-          "resolved_at": "2026-11-20T10:05:37+00:00",
+          "resolved_at": "2026-12-11T18:17:11+00:00",
           "source": "aur",
           "update_policy": "track"
         }
