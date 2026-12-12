@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T18:17:20+00:00",
+  "generated_at": "2026-12-12T16:57:48+00:00",
   "packages": {
     "bat": {
       "architectures": {
@@ -361,14 +361,14 @@
       "architectures": {
         "amd64": {
           "artifact": {
-            "asset_name": "cursor_3.34.8_amd64.deb",
+            "asset_name": "cursor_3.34.14_amd64.deb",
             "control": {
               "Architecture": "amd64",
               "Conflicts": "cursor",
               "Depends": "ca-certificates, libasound2 (>= 1.0.17) | libasound2t64 (>= 1.0.17), libatk-bridge2.0-0 (>= 2.5.3) | libatk-bridge2.0-0t64 (>= 2.5.3), libatk1.0-0 (>= 2.11.90) | libatk1.0-0t64 (>= 2.11.90), libatspi2.0-0 (>= 2.9.90) | libatspi2.0-0t64 (>= 2.9.90), libc6 (>= 2.16), libc6 (>= 2.17), libc6 (>= 2.2.5), libc6 (>= 2.25), libc6 (>= 2.28), libc6 (>= 2.4), libcairo2 (>= 1.6.0) | libcairo2t64 (>= 1.6.0), libcups2 (>= 1.6.0) | libcups2t64 (>= 1.6.0), libcurl3-gnutls | libcurl3-nss | libcurl4 | libcurl3, libdbus-1-3 (>= 1.9.14) | libdbus-1-3t64 (>= 1.9.14), libexpat1 (>= 2.1~beta3) | libexpat1t64 (>= 2.1~beta3), libgbm1 (>= 17.1.0~rc2) | libgbm1t64 (>= 17.1.0~rc2), libglib2.0-0 (>= 2.12.0) | libglib2.0-0t64 (>= 2.12.0), libglib2.0-0 (>= 2.39.4) | libglib2.0-0t64 (>= 2.39.4), libgtk-3-0 (>= 3.9.10) | libgtk-3-0t64 (>= 3.9.10), libgtk-3-0 (>= 3.9.10) | libgtk-3-0t64 (>= 3.9.10) | libgtk-4-1 | libgtk-4-1t64, libnspr4 (>= 2:4.9-2~) | libnspr4t64 (>= 2:4.9-2~), libnss3 (>= 2:3.30) | libnss3t64 (>= 2:3.30), libnss3 (>= 3.26) | libnss3t64 (>= 3.26), libpango-1.0-0 (>= 1.14.0) | libpango-1.0-0t64 (>= 1.14.0), libudev1 (>= 183), libx11-6 | libx11-6t64, libx11-6 (>= 2:1.4.99.1) | libx11-6t64 (>= 2:1.4.99.1), libxcb1 (>= 1.9.2) | libxcb1t64 (>= 1.9.2), libxcomposite1 (>= 1:0.4.4-1) | libxcomposite1t64 (>= 1:0.4.4-1), libxdamage1 (>= 1:1.1) | libxdamage1t64 (>= 1:1.1), libxext6 | libxext6t64, libxfixes3 | libxfixes3t64, libxkbcommon0 (>= 0.5.0) | libxkbcommon0t64 (>= 0.5.0), libxkbfile1 (>= 1:1.1.0) | libxkbfile1t64 (>= 1:1.1.0), libxrandr2 | libxrandr2t64, xdg-utils (>= 1.0.2)",
               "Description": "The AI Code Editor.",
               "Homepage": "https://cursor.com",
-              "Installed-Size": "741450",
+              "Installed-Size": "741523",
               "Maintainer": "Cursor <hi@cursor.com>",
               "Package": "cursor",
               "Priority": "optional",
@@ -376,18 +376,18 @@
               "Recommends": "libvulkan1",
               "Replaces": "cursor",
               "Section": "devel",
-              "Version": "3.34.8-1796885323"
+              "Version": "3.34.14-1797029231"
             },
-            "filename": "cursor_3.34.8_amd64.deb",
-            "md5": "5fdf1c08d1d9eb3cb91a4638a7f845d6",
-            "sha1": "3e71517c1fcb48444ea99a34fd4b7a14f82e5b4b",
-            "sha256": "0eefcd8183a33e765f4daa460480b71b3124932635990b77eadb3792900d0fc2",
-            "sha512": "cbbdac36bbadca5503e2c5b404bf0b39782d3df6b46890c122455cd024d9b077084959936234fdca60c434d5eeaf74871fd1d4d2a47efcc3e3a1c07c20f66bae",
-            "size": 191763496,
-            "upstream_version": "3.34.8",
-            "url": "https://downloads.cursor.com/production/c46d33c724e6701d300a14fedf90b9b3af416377/linux/x64/deb/amd64/deb/cursor_3.34.8_amd64.deb"
+            "filename": "cursor_3.34.14_amd64.deb",
+            "md5": "6839ea04ea6b87c8c5ed40f95cd88856",
+            "sha1": "eecb64c8406613f7ed0d9b680a3299dc4cca9941",
+            "sha256": "bf71b413cd5ac66c137f209b07a4aecf2d5582af6f20c6e0c0fc2ffaa2249397",
+            "sha512": "76ce9855dc046ec90a508c466aec65876e042763ec52137087e50431f75afafe0175c68280b914c9803f70048d84ac0eab1871b3837afce855135fc26ef6ed08",
+            "size": 191756984,
+            "upstream_version": "3.34.14",
+            "url": "https://downloads.cursor.com/production/7150af14776f93fecc5aa6e07b0ad37930f6e921/linux/x64/deb/amd64/deb/cursor_3.34.14_amd64.deb"
           },
-          "resolved_at": "2026-12-11T18:17:07+00:00",
+          "resolved_at": "2026-12-12T16:57:35+00:00",
           "source": "aur",
           "update_policy": "track"
         }
@@ -1221,7 +1221,7 @@
       "architectures": {
         "amd64": {
           "artifact": {
-            "asset_name": "LocalSend-1.19.0-linux-x86-64.deb",
+            "asset_name": "LocalSend-1.19.1-linux-x86-64.deb",
             "control": {
               "Architecture": "amd64",
               "Depends": "libayatana-appindicator3-1, libayatana-ido3-0.4-0, libegl1, libgles2, xdg-user-dirs",
@@ -1235,24 +1235,24 @@
               "Priority": "optional",
               "Section": "x11",
               "Uploaders": "TheGB0077 <gb.lima.dev@gmail.com>",
-              "Version": "1.19.0+65"
+              "Version": "1.19.1+66"
             },
-            "filename": "localsend_1.19.0+65_amd64.deb",
-            "md5": "fdbaf2d2211b513cc9ef1b9a08a3243f",
-            "sha1": "d895611052049e0b5ac3d99e9b68cfc540002ac2",
-            "sha256": "f2cc2d1f8a2542799576e4c1cc61ed1f35c6a7dba2f375870e8500eab6fbfe66",
-            "sha512": "41927de285ccdcc51d8cb1bdfffe39db1d6353374a90151dfeea093a0806f46da1d046213d6e2007a5cc8e5fccb8fc98e245e840f945205b3989487e525cb606",
-            "size": 24632546,
-            "upstream_version": "v1.19.0",
-            "url": "https://github.com/localsend/localsend/releases/download/v1.19.0/LocalSend-1.19.0-linux-x86-64.deb"
+            "filename": "localsend_1.19.1+66_amd64.deb",
+            "md5": "0f19b038f0def6d6517ad265758e121c",
+            "sha1": "7f0955706253e1d2b5b61683a885188a096a213e",
+            "sha256": "18b5973b332144b75470f1a28d51321da33ba698e286211226fe5278a0181ef8",
+            "sha512": "188f51fd3937cd852ce044c9901174b5cd651fd6ab236b7ffff5bf14bfc75315a616771d0f96394591b4d6366c5787aab4e77f88e4f150bdb7c33c0b8f3dc402",
+            "size": 24667436,
+            "upstream_version": "v1.19.1",
+            "url": "https://github.com/localsend/localsend/releases/download/v1.19.1/LocalSend-1.19.1-linux-x86-64.deb"
           },
-          "resolved_at": "2026-11-25T11:23:04+00:00",
+          "resolved_at": "2026-12-12T16:57:35+00:00",
           "source": "github",
           "update_policy": "track"
         },
         "arm64": {
           "artifact": {
-            "asset_name": "LocalSend-1.19.0-linux-arm-64.deb",
+            "asset_name": "LocalSend-1.19.1-linux-arm-64.deb",
             "control": {
               "Architecture": "arm64",
               "Depends": "libayatana-appindicator3-1, libayatana-ido3-0.4-0, libegl1, libgles2, xdg-user-dirs",
@@ -1266,18 +1266,18 @@
               "Priority": "optional",
               "Section": "x11",
               "Uploaders": "TheGB0077 <gb.lima.dev@gmail.com>",
-              "Version": "1.19.0+65"
+              "Version": "1.19.1+66"
             },
-            "filename": "localsend_1.19.0+65_arm64.deb",
-            "md5": "798faf8c0b0043da3df0880e3bda87e7",
-            "sha1": "fa52e9112ae142c1203162e117dae4d21c573240",
-            "sha256": "8a54f1dc0f70ef4d9fa3037a29e8713d5580c461675fae9a5ba59b39010513c3",
-            "sha512": "c9fe92cfd5bf8a2b0889af6f1fe21654eda978932db661f4cab1521350860ed6ade37f38947719d47b0cde0cc9bd6f9e846737c79a7d3c4c1ac61ecc9bed4b77",
-            "size": 24608686,
-            "upstream_version": "v1.19.0",
-            "url": "https://github.com/localsend/localsend/releases/download/v1.19.0/LocalSend-1.19.0-linux-arm-64.deb"
+            "filename": "localsend_1.19.1+66_arm64.deb",
+            "md5": "df9b5afb42f41cb60dd1a1b143694445",
+            "sha1": "04cad54300de7048f9c7a41cacf82a1468cf0362",
+            "sha256": "de0d03fa5d00d2769009cb9f5457e25bb5268b4ba721cb55327ba965184d6095",
+            "sha512": "378015b69f8ba28dd1eedada4a96a5b524a8f66e5a03afec876142624881ddc0d3b4f10ac4f3f1948529001771cb545d3ef2f3c1ac6bd1f35e585f6c7ac89bba",
+            "size": 24645086,
+            "upstream_version": "v1.19.1",
+            "url": "https://github.com/localsend/localsend/releases/download/v1.19.1/LocalSend-1.19.1-linux-arm-64.deb"
           },
-          "resolved_at": "2026-11-25T11:23:05+00:00",
+          "resolved_at": "2026-12-12T16:57:35+00:00",
           "source": "github",
           "update_policy": "track"
         }
@@ -1881,13 +1881,13 @@
       "architectures": {
         "amd64": {
           "artifact": {
-            "asset_name": "teams-for-linux_2.33.1_amd64.deb",
+            "asset_name": "teams-for-linux_2.34.0_amd64.deb",
             "control": {
               "Architecture": "amd64",
               "Depends": "libgtk-3-0, libnotify4, libnss3, libxss1, libxtst6, xdg-utils, libatspi2.0-0, libuuid1, libsecret-1-0, libgbm1, libasound2t64 | libasound2",
               "Description": "Teams for Linux\n  Unofficial Microsoft Teams client for Linux using Electron. It uses the Web App and wraps it as a standalone application using Electron.",
               "Homepage": "https://github.com/IsmaelMartinez/teams-for-linux",
-              "Installed-Size": "312123",
+              "Installed-Size": "312376",
               "License": "GPL-3.0-or-later",
               "Maintainer": "Ismael Martinez <ismaelmartinez@gmail.com>",
               "Package": "teams-for-linux",
@@ -1895,30 +1895,30 @@
               "Recommends": "libappindicator3-1, fido2-tools",
               "Section": "net",
               "Vendor": "Ismael Martinez <ismaelmartinez@gmail.com>",
-              "Version": "2.33.1"
+              "Version": "2.34.0"
             },
-            "filename": "teams-for-linux_2.33.1_amd64.deb",
-            "md5": "e6e9fce12f295b695fe0ed2850d73d87",
-            "sha1": "942ffeea30a14d8e1e7e4681137c5d133467bae6",
-            "sha256": "a3d4966fad27bc9c798a4b23d5f1bc1eb84e8a57c80e4042abf5d57e01dcb2f2",
-            "sha512": "a19b665d438882ff0eb748a67a426c445b7aa6fd32a92a980ff0553439170d3fd423a4435e7c422435795afcc85c903c774f7a92a92535048266d403d0fea1bb",
-            "size": 116941788,
-            "upstream_version": "v2.33.1",
-            "url": "https://github.com/IsmaelMartinez/teams-for-linux/releases/download/v2.33.1/teams-for-linux_2.33.1_amd64.deb"
+            "filename": "teams-for-linux_2.34.0_amd64.deb",
+            "md5": "76f1d51d98f891a81f34dcf59cdb894a",
+            "sha1": "0b2b1b28efac8b0a6ecca7216a979bec6f328157",
+            "sha256": "6b936b83d8d9dca9a20ddbc9f80f7bf55904c7438aa08d4d7501774a56399826",
+            "sha512": "f5dd785ec700cdb641a95182a0021243b04de37b69fbe2b7c6abbbccb3295b8f78bdbdb8d435cc947a9b98725bd4bd482c282dccfe9c085f640681c63c912dbd",
+            "size": 116958976,
+            "upstream_version": "v2.34.0",
+            "url": "https://github.com/IsmaelMartinez/teams-for-linux/releases/download/v2.34.0/teams-for-linux_2.34.0_amd64.deb"
           },
-          "resolved_at": "2026-12-05T10:49:39+00:00",
+          "resolved_at": "2026-12-12T16:57:38+00:00",
           "source": "github",
           "update_policy": "track"
         },
         "arm64": {
           "artifact": {
-            "asset_name": "teams-for-linux_2.33.1_arm64.deb",
+            "asset_name": "teams-for-linux_2.34.0_arm64.deb",
             "control": {
               "Architecture": "arm64",
               "Depends": "libgtk-3-0, libnotify4, libnss3, libxss1, libxtst6, xdg-utils, libatspi2.0-0, libuuid1, libsecret-1-0, libgbm1, libasound2t64 | libasound2",
               "Description": "Teams for Linux\n  Unofficial Microsoft Teams client for Linux using Electron. It uses the Web App and wraps it as a standalone application using Electron.",
               "Homepage": "https://github.com/IsmaelMartinez/teams-for-linux",
-              "Installed-Size": "317190",
+              "Installed-Size": "317242",
               "License": "GPL-3.0-or-later",
               "Maintainer": "Ismael Martinez <ismaelmartinez@gmail.com>",
               "Package": "teams-for-linux",
@@ -1926,18 +1926,18 @@
               "Recommends": "libappindicator3-1, fido2-tools",
               "Section": "net",
               "Vendor": "Ismael Martinez <ismaelmartinez@gmail.com>",
-              "Version": "2.33.1"
+              "Version": "2.34.0"
             },
-            "filename": "teams-for-linux_2.33.1_arm64.deb",
-            "md5": "3034441c3f56ca679d3e505791db5920",
-            "sha1": "bb58fdb9c65f43224526e60265816d8b23a42db8",
-            "sha256": "0d2844e4ad28fd1cc8ca0977cf469ca0d89c5b3493a0774d093cf37e142ce15b",
-            "sha512": "98fcd1887df145ef937ffa544dc6dc51222143534689b401075a8eb8f89fd897697a0aa7da89a89acef83659e77865c691ac1f94cb9814b97eadd5e0e08ba2ba",
-            "size": 111909240,
-            "upstream_version": "v2.33.1",
-            "url": "https://github.com/IsmaelMartinez/teams-for-linux/releases/download/v2.33.1/teams-for-linux_2.33.1_arm64.deb"
+            "filename": "teams-for-linux_2.34.0_arm64.deb",
+            "md5": "cb6fd08bfd153c2d43455a4dfa748550",
+            "sha1": "0163e791d884a494df226482772020e1b1fe9c0f",
+            "sha256": "45f7b16fa8c33747f5ec559b4eac5fdbf7f6a714a67ed48b0140aeadab7cde2b",
+            "sha512": "2d4295af1a34f5470c5ed9c74fa92b1526ad125a17ad3b2403151646a38eaa1b73fb3bc2e165b719372bdf21061494f49d3ed840a1259fa3c2776dfd1feddba8",
+            "size": 111965932,
+            "upstream_version": "v2.34.0",
+            "url": "https://github.com/IsmaelMartinez/teams-for-linux/releases/download/v2.34.0/teams-for-linux_2.34.0_arm64.deb"
           },
-          "resolved_at": "2026-12-05T10:49:42+00:00",
+          "resolved_at": "2026-12-12T16:57:40+00:00",
           "source": "github",
           "update_policy": "track"
         }
