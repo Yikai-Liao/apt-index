@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T16:57:48+00:00",
+  "generated_at": "2026-12-13T16:05:21+00:00",
   "packages": {
     "bat": {
       "architectures": {
@@ -968,57 +968,57 @@
       "architectures": {
         "amd64": {
           "artifact": {
-            "asset_name": "fooyin_0.16.0-bookworm_amd64.deb",
+            "asset_name": "fooyin_0.16.1-bookworm_amd64.deb",
             "control": {
               "Architecture": "amd64",
               "Depends": "libc6,\n    libstdc++6,\n    libqt6sql6-sqlite (>= 6.4.0),\n    libqt6svg6 (>= 6.4.0),\n    qt6-image-formats-plugins (>= 6.4.0),\n    qt6-qpa-plugins,\n    zlib1g,\n    libasound2,\n    libjack-jackd2-0,\n    ffmpeg (>= 7:4.4),\n    pipewire,\n    libpulse0,\n    libsdl2-2.0-0,\n    libgme0,\n    libopenmpt0,\n    libarchive13,\n    libsndfile1,\n    libebur128-1,\n    libopusfile0,\n    libvorbisfile3,\n    libsoundtouch1,\n    libsoxr0, libicu72, libtag1v5, libflac12, libmpg123-0, libqt6core6 (>= 6.4.0), libqt6gui6 (>= 6.4.0), libqt6widgets6 (>= 6.4.0), libqt6network6 (>= 6.4.0), libqt6concurrent6 (>= 6.4.0), libqt6sql6 (>= 6.4.0)",
               "Description": "A customisable music player",
               "Homepage": "https://www.fooyin.org",
-              "Installed-Size": "47379",
+              "Installed-Size": "47401",
               "Maintainer": "Luke Taylor <luket@pm.me>",
               "Package": "fooyin",
               "Priority": "optional",
               "Section": "sound",
-              "Version": "0.16.0-1~debian.12~bookworm"
+              "Version": "0.16.1-1~debian.12~bookworm"
             },
-            "filename": "fooyin_0.16.0-bookworm_amd64.deb",
-            "md5": "54089cbcc8dad0fe761cca742908e106",
-            "sha1": "2f9a97177fd0340c00d78c1ad7c4acd74d0e11b6",
-            "sha256": "b4156afbbf90c41ef1e28e136c183072341cbb902142054c9229b3505f04f742",
-            "sha512": "e0be5fd7d9319a187971f286d27e43b519c69de2185d56948b6bc9d61c8fb2ae5343f656dc2a57902c5fa892053fc834754996f041d0f99fbb48e9f7e495097c",
-            "size": 16187080,
-            "upstream_version": "v0.16.0",
-            "url": "https://github.com/fooyin/fooyin/releases/download/v0.16.0/fooyin_0.16.0-bookworm_amd64.deb"
+            "filename": "fooyin_0.16.1-bookworm_amd64.deb",
+            "md5": "73ec3da8d54e9318cc833801d6a803bd",
+            "sha1": "41cfc66bbd7f6477b3dc8106a711714763b40373",
+            "sha256": "4f7624f120f9e38245a48d81eb7fec37b3ec0247978e5d84aefd2a6cdb0dff0f",
+            "sha512": "ff3cf8bbbc6b8faaa7549be3ebd8c6229fa0cf958b0c853ee57a4d45b5fb1c6a0767bcb1c80f2ee3dd05891090ea4ae233af5abf6cc9ca3cd3269ef4cfce9d53",
+            "size": 16184408,
+            "upstream_version": "v0.16.1",
+            "url": "https://github.com/fooyin/fooyin/releases/download/v0.16.1/fooyin_0.16.1-bookworm_amd64.deb"
           },
-          "resolved_at": "2026-12-09T14:57:48+00:00",
+          "resolved_at": "2026-12-13T16:05:06+00:00",
           "source": "github",
           "update_policy": "track"
         },
         "arm64": {
           "artifact": {
-            "asset_name": "fooyin_0.16.0-bookworm_arm64.deb",
+            "asset_name": "fooyin_0.16.1-bookworm_arm64.deb",
             "control": {
               "Architecture": "arm64",
               "Depends": "libc6,\n    libstdc++6,\n    libqt6sql6-sqlite (>= 6.4.0),\n    libqt6svg6 (>= 6.4.0),\n    qt6-image-formats-plugins (>= 6.4.0),\n    qt6-qpa-plugins,\n    zlib1g,\n    libasound2,\n    libjack-jackd2-0,\n    ffmpeg (>= 7:4.4),\n    pipewire,\n    libpulse0,\n    libsdl2-2.0-0,\n    libgme0,\n    libopenmpt0,\n    libarchive13,\n    libsndfile1,\n    libebur128-1,\n    libopusfile0,\n    libvorbisfile3,\n    libsoundtouch1,\n    libsoxr0, libicu72, libtag1v5, libflac12, libmpg123-0, libqt6core6 (>= 6.4.0), libqt6gui6 (>= 6.4.0), libqt6widgets6 (>= 6.4.0), libqt6network6 (>= 6.4.0), libqt6concurrent6 (>= 6.4.0), libqt6sql6 (>= 6.4.0)",
               "Description": "A customisable music player",
               "Homepage": "https://www.fooyin.org",
-              "Installed-Size": "45316",
+              "Installed-Size": "45322",
               "Maintainer": "Luke Taylor <luket@pm.me>",
               "Package": "fooyin",
               "Priority": "optional",
               "Section": "sound",
-              "Version": "0.16.0-1~debian.12~bookworm"
+              "Version": "0.16.1-1~debian.12~bookworm"
             },
-            "filename": "fooyin_0.16.0-bookworm_arm64.deb",
-            "md5": "382cf8a86b92ce0d58445351d138f9c7",
-            "sha1": "9c1c189cc0be1a251e4635df43f97ac38d8d950f",
-            "sha256": "5455346e51744421530a9d9dd4745af994145fdeeaf9887ffba69803dbf64494",
-            "sha512": "4f685865decafcff5adeb2bdd8655253c1b4b65b76427bbc63e746e3ba867e698d7415571319db525071a291d18ab7ddcf704b432ccb43608862bb7abf8328ca",
-            "size": 15341788,
-            "upstream_version": "v0.16.0",
-            "url": "https://github.com/fooyin/fooyin/releases/download/v0.16.0/fooyin_0.16.0-bookworm_arm64.deb"
+            "filename": "fooyin_0.16.1-bookworm_arm64.deb",
+            "md5": "d6dc13deafa5772f50d0a43d10b52169",
+            "sha1": "37a99f4114128f16eb8bbbc8a442674de82f40e9",
+            "sha256": "052fe321a4c5a45832b7992578668123fca225a4acad0235e4ac4ceab312c910",
+            "sha512": "bcaa4744c23b06c58f9017b55f4907337d7116b981d6ff606bd6189e95bda9c3d5bdfbb545f4ac1109b57adcd81e8309b0ae686a560000b54a410a6010410c29",
+            "size": 15353034,
+            "upstream_version": "v0.16.1",
+            "url": "https://github.com/fooyin/fooyin/releases/download/v0.16.1/fooyin_0.16.1-bookworm_arm64.deb"
           },
-          "resolved_at": "2026-12-09T14:57:49+00:00",
+          "resolved_at": "2026-12-13T16:05:07+00:00",
           "source": "github",
           "update_policy": "track"
         }
