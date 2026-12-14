@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T16:05:21+00:00",
+  "generated_at": "2026-12-14T17:32:26+00:00",
   "packages": {
     "bat": {
       "architectures": {
@@ -968,57 +968,57 @@
       "architectures": {
         "amd64": {
           "artifact": {
-            "asset_name": "fooyin_0.16.1-bookworm_amd64.deb",
+            "asset_name": "fooyin_0.16.2-bookworm_amd64.deb",
             "control": {
               "Architecture": "amd64",
               "Depends": "libc6,\n    libstdc++6,\n    libqt6sql6-sqlite (>= 6.4.0),\n    libqt6svg6 (>= 6.4.0),\n    qt6-image-formats-plugins (>= 6.4.0),\n    qt6-qpa-plugins,\n    zlib1g,\n    libasound2,\n    libjack-jackd2-0,\n    ffmpeg (>= 7:4.4),\n    pipewire,\n    libpulse0,\n    libsdl2-2.0-0,\n    libgme0,\n    libopenmpt0,\n    libarchive13,\n    libsndfile1,\n    libebur128-1,\n    libopusfile0,\n    libvorbisfile3,\n    libsoundtouch1,\n    libsoxr0, libicu72, libtag1v5, libflac12, libmpg123-0, libqt6core6 (>= 6.4.0), libqt6gui6 (>= 6.4.0), libqt6widgets6 (>= 6.4.0), libqt6network6 (>= 6.4.0), libqt6concurrent6 (>= 6.4.0), libqt6sql6 (>= 6.4.0)",
               "Description": "A customisable music player",
               "Homepage": "https://www.fooyin.org",
-              "Installed-Size": "47401",
+              "Installed-Size": "47505",
               "Maintainer": "Luke Taylor <luket@pm.me>",
               "Package": "fooyin",
               "Priority": "optional",
               "Section": "sound",
-              "Version": "0.16.1-1~debian.12~bookworm"
+              "Version": "0.16.2-1~debian.12~bookworm"
             },
-            "filename": "fooyin_0.16.1-bookworm_amd64.deb",
-            "md5": "73ec3da8d54e9318cc833801d6a803bd",
-            "sha1": "41cfc66bbd7f6477b3dc8106a711714763b40373",
-            "sha256": "4f7624f120f9e38245a48d81eb7fec37b3ec0247978e5d84aefd2a6cdb0dff0f",
-            "sha512": "ff3cf8bbbc6b8faaa7549be3ebd8c6229fa0cf958b0c853ee57a4d45b5fb1c6a0767bcb1c80f2ee3dd05891090ea4ae233af5abf6cc9ca3cd3269ef4cfce9d53",
-            "size": 16184408,
-            "upstream_version": "v0.16.1",
-            "url": "https://github.com/fooyin/fooyin/releases/download/v0.16.1/fooyin_0.16.1-bookworm_amd64.deb"
+            "filename": "fooyin_0.16.2-bookworm_amd64.deb",
+            "md5": "35e8f322f7388b421aa9e102829bc37e",
+            "sha1": "de20a3b7af39ad9ebdfbb58e8803030cb955030c",
+            "sha256": "6a0d099a222d6afcf6444161b1ed47a0ad33f207e537be61dd2347ea1225944a",
+            "sha512": "f2108b60b868244dc4f511f42b995b4775cb759c5638cc6cf03af10aaeaeed49afb3dc34ad658720e84c0f7750672d23f43453bd96348d9443f2bb21334c76c8",
+            "size": 16231254,
+            "upstream_version": "v0.16.2",
+            "url": "https://github.com/fooyin/fooyin/releases/download/v0.16.2/fooyin_0.16.2-bookworm_amd64.deb"
           },
-          "resolved_at": "2026-12-13T16:05:06+00:00",
+          "resolved_at": "2026-12-14T17:32:12+00:00",
           "source": "github",
           "update_policy": "track"
         },
         "arm64": {
           "artifact": {
-            "asset_name": "fooyin_0.16.1-bookworm_arm64.deb",
+            "asset_name": "fooyin_0.16.2-bookworm_arm64.deb",
             "control": {
               "Architecture": "arm64",
               "Depends": "libc6,\n    libstdc++6,\n    libqt6sql6-sqlite (>= 6.4.0),\n    libqt6svg6 (>= 6.4.0),\n    qt6-image-formats-plugins (>= 6.4.0),\n    qt6-qpa-plugins,\n    zlib1g,\n    libasound2,\n    libjack-jackd2-0,\n    ffmpeg (>= 7:4.4),\n    pipewire,\n    libpulse0,\n    libsdl2-2.0-0,\n    libgme0,\n    libopenmpt0,\n    libarchive13,\n    libsndfile1,\n    libebur128-1,\n    libopusfile0,\n    libvorbisfile3,\n    libsoundtouch1,\n    libsoxr0, libicu72, libtag1v5, libflac12, libmpg123-0, libqt6core6 (>= 6.4.0), libqt6gui6 (>= 6.4.0), libqt6widgets6 (>= 6.4.0), libqt6network6 (>= 6.4.0), libqt6concurrent6 (>= 6.4.0), libqt6sql6 (>= 6.4.0)",
               "Description": "A customisable music player",
               "Homepage": "https://www.fooyin.org",
-              "Installed-Size": "45322",
+              "Installed-Size": "45406",
               "Maintainer": "Luke Taylor <luket@pm.me>",
               "Package": "fooyin",
               "Priority": "optional",
               "Section": "sound",
-              "Version": "0.16.1-1~debian.12~bookworm"
+              "Version": "0.16.2-1~debian.12~bookworm"
             },
-            "filename": "fooyin_0.16.1-bookworm_arm64.deb",
-            "md5": "d6dc13deafa5772f50d0a43d10b52169",
-            "sha1": "37a99f4114128f16eb8bbbc8a442674de82f40e9",
-            "sha256": "052fe321a4c5a45832b7992578668123fca225a4acad0235e4ac4ceab312c910",
-            "sha512": "bcaa4744c23b06c58f9017b55f4907337d7116b981d6ff606bd6189e95bda9c3d5bdfbb545f4ac1109b57adcd81e8309b0ae686a560000b54a410a6010410c29",
-            "size": 15353034,
-            "upstream_version": "v0.16.1",
-            "url": "https://github.com/fooyin/fooyin/releases/download/v0.16.1/fooyin_0.16.1-bookworm_arm64.deb"
+            "filename": "fooyin_0.16.2-bookworm_arm64.deb",
+            "md5": "e0e96142ab52efdfcfd1b4f0c1eca981",
+            "sha1": "0343f98f22f5fd53726755d9ee462b527bc29a06",
+            "sha256": "3c65c0f419feb616e29b64c46c09d86ba1c8cf2eecf8ee54f738c67acc66e53a",
+            "sha512": "00d4278b612f912219cef3282f4b3c23c703edf198c8167e6551ed16e8a1f10015cd705b6a397da738bfab944ba16b428565ce1838534d2a2515f3d7c3e197e5",
+            "size": 15385370,
+            "upstream_version": "v0.16.2",
+            "url": "https://github.com/fooyin/fooyin/releases/download/v0.16.2/fooyin_0.16.2-bookworm_arm64.deb"
           },
-          "resolved_at": "2026-12-13T16:05:07+00:00",
+          "resolved_at": "2026-12-14T17:32:12+00:00",
           "source": "github",
           "update_policy": "track"
         }
@@ -1412,14 +1412,14 @@
       "architectures": {
         "amd64": {
           "artifact": {
-            "asset_name": "Motrix_2.5.2_amd64.deb",
+            "asset_name": "Motrix_2.6.0_amd64.deb",
             "control": {
               "Architecture": "amd64",
               "Conflicts": "motrix-turbo",
               "Depends": "libgtk-3-0, libnotify4, libnss3, libxss1, libxtst6, xdg-utils, libatspi2.0-0, libuuid1, libsecret-1-0",
               "Description": "Full-featured download manager\n  Motrix is a full-featured download manager that supports HTTP, FTP, BitTorrent and Magnet downloads.",
               "Homepage": "https://motrix.app",
-              "Installed-Size": "328112",
+              "Installed-Size": "328483",
               "License": "MIT",
               "Maintainer": "Dr_rOot <agalwood.net@gmail.com>",
               "Package": "motrix",
@@ -1429,31 +1429,31 @@
               "Replaces": "motrix-turbo",
               "Section": "default",
               "Vendor": "Dr_rOot <agalwood.net@gmail.com>",
-              "Version": "2.5.2"
+              "Version": "2.6.0"
             },
-            "filename": "motrix_2.5.2_amd64.deb",
-            "md5": "d5c31af0456b066aec5432a6d5feaea0",
-            "sha1": "595bca53da71233a9fef6aaa213f8b81eacd530d",
-            "sha256": "5856dd623742746ff1e0be0d190bcc44eb16a00d8d9abda10cdacd8fa3ad4bfb",
-            "sha512": "119e321e4b2b0bfe949f4ebbd220c1f22dafd03dde569f810db54e4340e298d63398c953b57562907daa75c51305e988776c6d25a8420fc61abde10cc27be79b",
-            "size": 112719544,
-            "upstream_version": "v2.5.2",
-            "url": "https://github.com/agalwood/Motrix/releases/download/v2.5.2/Motrix_2.5.2_amd64.deb"
+            "filename": "motrix_2.6.0_amd64.deb",
+            "md5": "744f3ec9783f2351afd8bbe3637b959c",
+            "sha1": "325237959821edf9550b5a30641ca3376a8c9869",
+            "sha256": "5acb045bd535a9785d210e345a6ebf0486019d429f3401b6d0ebce90617f39fe",
+            "sha512": "e7571b1b45cc3e87014968c609c48b47188cc0d7ede293b07ce0b7db703ba3dcd7da09148bea109a4c3fe5b6e5dcb1daf560726b7e9198445be26f5dab4bbc93",
+            "size": 112821412,
+            "upstream_version": "v2.6.0",
+            "url": "https://github.com/agalwood/Motrix/releases/download/v2.6.0/Motrix_2.6.0_amd64.deb"
           },
-          "resolved_at": "2026-12-03T00:36:09+00:00",
+          "resolved_at": "2026-12-14T17:32:15+00:00",
           "source": "github",
           "update_policy": "track"
         },
         "arm64": {
           "artifact": {
-            "asset_name": "Motrix_2.5.2_arm64.deb",
+            "asset_name": "Motrix_2.6.0_arm64.deb",
             "control": {
               "Architecture": "arm64",
               "Conflicts": "motrix-turbo",
               "Depends": "libgtk-3-0, libnotify4, libnss3, libxss1, libxtst6, xdg-utils, libatspi2.0-0, libuuid1, libsecret-1-0",
               "Description": "Full-featured download manager\n  Motrix is a full-featured download manager that supports HTTP, FTP, BitTorrent and Magnet downloads.",
               "Homepage": "https://motrix.app",
-              "Installed-Size": "332100",
+              "Installed-Size": "332014",
               "License": "MIT",
               "Maintainer": "Dr_rOot <agalwood.net@gmail.com>",
               "Package": "motrix",
@@ -1463,18 +1463,18 @@
               "Replaces": "motrix-turbo",
               "Section": "default",
               "Vendor": "Dr_rOot <agalwood.net@gmail.com>",
-              "Version": "2.5.2"
+              "Version": "2.6.0"
             },
-            "filename": "motrix_2.5.2_arm64.deb",
-            "md5": "41c453c58e9c3655debe938b7777a2f2",
-            "sha1": "fcb2a93918c8143c45fb93670f9afe015cb48022",
-            "sha256": "50980efd10b69ae18bb0df52f9f67c56eaf5d1725b5f7409f66098769ec7091d",
-            "sha512": "890c7df48f8dc9b387c6956cdc1fbb9335666b7e260bb27a8ca9c51292c403513e3a1283eab90b1124628a4bfc9d797d6d3427b8b7e1911a4a6b9d79a113c225",
-            "size": 107629756,
-            "upstream_version": "v2.5.2",
-            "url": "https://github.com/agalwood/Motrix/releases/download/v2.5.2/Motrix_2.5.2_arm64.deb"
+            "filename": "motrix_2.6.0_arm64.deb",
+            "md5": "ade7754d755731a828ecf95f2772edb0",
+            "sha1": "d115c5246863d1c44d5942450fd9de32b05f0ee2",
+            "sha256": "237411335bcfcc8f73b0f3177d807c10134f13c65119eade1991fe6bb8c895ba",
+            "sha512": "562305e924421f49a71555d8baa197c50163645b77ffad628b3a9dcd55c556d595b2e06575e4a88834861403f5315d516573c9c045b18c09b5e00a6887c39025",
+            "size": 107526388,
+            "upstream_version": "v2.6.0",
+            "url": "https://github.com/agalwood/Motrix/releases/download/v2.6.0/Motrix_2.6.0_arm64.deb"
           },
-          "resolved_at": "2026-12-03T00:36:13+00:00",
+          "resolved_at": "2026-12-14T17:32:17+00:00",
           "source": "github",
           "update_policy": "track"
         }
