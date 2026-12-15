@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T17:32:26+00:00",
+  "generated_at": "2026-12-15T21:45:13+00:00",
   "packages": {
     "bat": {
       "architectures": {
@@ -361,14 +361,14 @@
       "architectures": {
         "amd64": {
           "artifact": {
-            "asset_name": "cursor_3.34.14_amd64.deb",
+            "asset_name": "cursor_3.34.23_amd64.deb",
             "control": {
               "Architecture": "amd64",
               "Conflicts": "cursor",
               "Depends": "ca-certificates, libasound2 (>= 1.0.17) | libasound2t64 (>= 1.0.17), libatk-bridge2.0-0 (>= 2.5.3) | libatk-bridge2.0-0t64 (>= 2.5.3), libatk1.0-0 (>= 2.11.90) | libatk1.0-0t64 (>= 2.11.90), libatspi2.0-0 (>= 2.9.90) | libatspi2.0-0t64 (>= 2.9.90), libc6 (>= 2.16), libc6 (>= 2.17), libc6 (>= 2.2.5), libc6 (>= 2.25), libc6 (>= 2.28), libc6 (>= 2.4), libcairo2 (>= 1.6.0) | libcairo2t64 (>= 1.6.0), libcups2 (>= 1.6.0) | libcups2t64 (>= 1.6.0), libcurl3-gnutls | libcurl3-nss | libcurl4 | libcurl3, libdbus-1-3 (>= 1.9.14) | libdbus-1-3t64 (>= 1.9.14), libexpat1 (>= 2.1~beta3) | libexpat1t64 (>= 2.1~beta3), libgbm1 (>= 17.1.0~rc2) | libgbm1t64 (>= 17.1.0~rc2), libglib2.0-0 (>= 2.12.0) | libglib2.0-0t64 (>= 2.12.0), libglib2.0-0 (>= 2.39.4) | libglib2.0-0t64 (>= 2.39.4), libgtk-3-0 (>= 3.9.10) | libgtk-3-0t64 (>= 3.9.10), libgtk-3-0 (>= 3.9.10) | libgtk-3-0t64 (>= 3.9.10) | libgtk-4-1 | libgtk-4-1t64, libnspr4 (>= 2:4.9-2~) | libnspr4t64 (>= 2:4.9-2~), libnss3 (>= 2:3.30) | libnss3t64 (>= 2:3.30), libnss3 (>= 3.26) | libnss3t64 (>= 3.26), libpango-1.0-0 (>= 1.14.0) | libpango-1.0-0t64 (>= 1.14.0), libudev1 (>= 183), libx11-6 | libx11-6t64, libx11-6 (>= 2:1.4.99.1) | libx11-6t64 (>= 2:1.4.99.1), libxcb1 (>= 1.9.2) | libxcb1t64 (>= 1.9.2), libxcomposite1 (>= 1:0.4.4-1) | libxcomposite1t64 (>= 1:0.4.4-1), libxdamage1 (>= 1:1.1) | libxdamage1t64 (>= 1:1.1), libxext6 | libxext6t64, libxfixes3 | libxfixes3t64, libxkbcommon0 (>= 0.5.0) | libxkbcommon0t64 (>= 0.5.0), libxkbfile1 (>= 1:1.1.0) | libxkbfile1t64 (>= 1:1.1.0), libxrandr2 | libxrandr2t64, xdg-utils (>= 1.0.2)",
               "Description": "The AI Code Editor.",
               "Homepage": "https://cursor.com",
-              "Installed-Size": "741523",
+              "Installed-Size": "741990",
               "Maintainer": "Cursor <hi@cursor.com>",
               "Package": "cursor",
               "Priority": "optional",
@@ -376,18 +376,18 @@
               "Recommends": "libvulkan1",
               "Replaces": "cursor",
               "Section": "devel",
-              "Version": "3.34.14-1797029231"
+              "Version": "3.34.23-1797264405"
             },
-            "filename": "cursor_3.34.14_amd64.deb",
-            "md5": "6839ea04ea6b87c8c5ed40f95cd88856",
-            "sha1": "eecb64c8406613f7ed0d9b680a3299dc4cca9941",
-            "sha256": "bf71b413cd5ac66c137f209b07a4aecf2d5582af6f20c6e0c0fc2ffaa2249397",
-            "sha512": "76ce9855dc046ec90a508c466aec65876e042763ec52137087e50431f75afafe0175c68280b914c9803f70048d84ac0eab1871b3837afce855135fc26ef6ed08",
-            "size": 191756984,
-            "upstream_version": "3.34.14",
-            "url": "https://downloads.cursor.com/production/7150af14776f93fecc5aa6e07b0ad37930f6e921/linux/x64/deb/amd64/deb/cursor_3.34.14_amd64.deb"
+            "filename": "cursor_3.34.23_amd64.deb",
+            "md5": "897664225a18f93ad05ccf6dfe1d23fe",
+            "sha1": "4795acd601806d5aa0def6e79a4e4939fa886af8",
+            "sha256": "43583475e03863b79b04d7ca89c2c7858f0905fd5fcbfdb715a3ede728ba377f",
+            "sha512": "3ce79739c0e5851444aea3377f1f821ab07310c994e4017d8ebbb7e88c8a142faef45c88e806037532ce2378689b6abde24fef6cc78e8c4367067e6ad91db08f",
+            "size": 191865772,
+            "upstream_version": "3.34.23",
+            "url": "https://downloads.cursor.com/production/33714e40ca193af7d35bce37ea8f21bc8f26ec32/linux/x64/deb/amd64/deb/cursor_3.34.23_amd64.deb"
           },
-          "resolved_at": "2026-12-12T16:57:35+00:00",
+          "resolved_at": "2026-12-15T21:44:59+00:00",
           "source": "aur",
           "update_policy": "track"
         }
@@ -461,13 +461,13 @@
       "architectures": {
         "amd64": {
           "artifact": {
-            "asset_name": "drawio-amd64-32.8.0.deb",
+            "asset_name": "drawio-amd64-32.8.8.deb",
             "control": {
               "Architecture": "amd64",
               "Depends": "libgtk-3-0, libnotify4, libnss3, libxss1, libxtst6, xdg-utils, libatspi2.0-0, libuuid1, libsecret-1-0",
               "Description": "\n  draw.io desktop",
               "Homepage": "https://github.com/jgraph/drawio",
-              "Installed-Size": "373236",
+              "Installed-Size": "364409",
               "License": "GPL-3.0-only",
               "Maintainer": "draw.io <desktop@draw.io>",
               "Package": "draw.io",
@@ -475,30 +475,30 @@
               "Recommends": "libappindicator3-1",
               "Section": "default",
               "Vendor": "draw.io <desktop@draw.io>",
-              "Version": "32.8.0"
+              "Version": "32.8.8"
             },
-            "filename": "draw.io_32.8.0_amd64.deb",
-            "md5": "f8711f2bfebac8a030f16fc0941b1a0d",
-            "sha1": "7075c2ac6d2c684d09ee2778c20149408daf54a2",
-            "sha256": "4c1b6a9a6c9faf6659c856aec830685e7ee0c95ebe2ed22896babe49c1ca468e",
-            "sha512": "c06012154647bfab18dd4243399ce573e230076abb182ffb86bd3e181ce3ba8862285c5db83ecafb1648384d2189da9516c851c84c050a1e89a6783e416349ff",
-            "size": 126560956,
-            "upstream_version": "v32.8.0",
-            "url": "https://github.com/jgraph/drawio-desktop/releases/download/v32.8.0/drawio-amd64-32.8.0.deb"
+            "filename": "draw.io_32.8.8_amd64.deb",
+            "md5": "9d582f233ad9fd21e583803331358423",
+            "sha1": "d32e967a28f6c20b0f1e029b855d166ffe22a562",
+            "sha256": "7860ada2c05ae432295a837f361876e16a54c674ecef9d089aa55825b3093ab5",
+            "sha512": "f195fa6d5c6ca494f9b3b0cc459bec3f844eb8dcdfa1999be1844639f36f59ded20c89c53e5e66e483f21eb174f3a7b507373deb4807b35ad51594512d95a81e",
+            "size": 128629812,
+            "upstream_version": "v32.8.8",
+            "url": "https://github.com/jgraph/drawio-desktop/releases/download/v32.8.8/drawio-amd64-32.8.8.deb"
           },
-          "resolved_at": "2026-12-04T03:15:50+00:00",
+          "resolved_at": "2026-12-15T21:44:56+00:00",
           "source": "github",
           "update_policy": "track"
         },
         "arm64": {
           "artifact": {
-            "asset_name": "drawio-arm64-32.8.0.deb",
+            "asset_name": "drawio-arm64-32.8.8.deb",
             "control": {
               "Architecture": "arm64",
               "Depends": "libgtk-3-0, libnotify4, libnss3, libxss1, libxtst6, xdg-utils, libatspi2.0-0, libuuid1, libsecret-1-0",
               "Description": "\n  draw.io desktop",
               "Homepage": "https://github.com/jgraph/drawio",
-              "Installed-Size": "377631",
+              "Installed-Size": "368819",
               "License": "GPL-3.0-only",
               "Maintainer": "draw.io <desktop@draw.io>",
               "Package": "draw.io",
@@ -506,18 +506,18 @@
               "Recommends": "libappindicator3-1",
               "Section": "default",
               "Vendor": "draw.io <desktop@draw.io>",
-              "Version": "32.8.0"
+              "Version": "32.8.8"
             },
-            "filename": "draw.io_32.8.0_arm64.deb",
-            "md5": "a64db05766970c669c3aaa9a85fa1fef",
-            "sha1": "6ddbab9962045db7d911ac14b801fd3b62015fc2",
-            "sha256": "e2392604c1db7094036efa172c966a51b9e60854ea614454c69613051b77786a",
-            "sha512": "2d3467a0a401ca3997a5cde77ae9ff67402a9fc0eb5a342baa4646354874cbcaae88ce4fc801009ada312cac5e49583e3df70834b9fae534b05fcb5dfbd2383a",
-            "size": 121618268,
-            "upstream_version": "v32.8.0",
-            "url": "https://github.com/jgraph/drawio-desktop/releases/download/v32.8.0/drawio-arm64-32.8.0.deb"
+            "filename": "draw.io_32.8.8_arm64.deb",
+            "md5": "ac48ba2f69d4453573e42683c1d9fe4b",
+            "sha1": "d9627ffd5b9b9b108288e6194986baf0aae3258f",
+            "sha256": "cfdb4ec21d81444d02182075a558d570f712f583a0bda753c9b30f666aa94149",
+            "sha512": "8417ab0ce35ed4a10bd1705bba1d52798c7170f4df8f97b25047399495d25e2d743f746a416ea8d5d1c0b15c441dd3f958824361f2487b016ef4a92c236d254f",
+            "size": 123678100,
+            "upstream_version": "v32.8.8",
+            "url": "https://github.com/jgraph/drawio-desktop/releases/download/v32.8.8/drawio-arm64-32.8.8.deb"
           },
-          "resolved_at": "2026-12-04T03:15:53+00:00",
+          "resolved_at": "2026-12-15T21:44:58+00:00",
           "source": "github",
           "update_policy": "track"
         }
@@ -848,57 +848,57 @@
       "architectures": {
         "amd64": {
           "artifact": {
-            "asset_name": "FlClash-0.9.5-linux-amd64.deb",
+            "asset_name": "FlClash-0.9.6-linux-amd64.deb",
             "control": {
               "Architecture": "amd64",
               "Depends": "libsecret-1-0",
-              "Description": "A multi-platform proxy client based on ClashMeta, simple and easy to use, open-source and ad-free.",
+              "Description": "A multi-platform proxy client based on the Concord core, simple and easy to use, open-source and ad-free.",
               "Essential": "no",
               "Installed-Size": "6604",
               "Maintainer": "chen08209 <chen08209@gmail.com>",
               "Package": "FlClash",
               "Priority": "optional",
               "Section": "x11",
-              "Version": "0.9.5+2026112607"
+              "Version": "0.9.6+2026121510"
             },
-            "filename": "FlClash-0.9.5-linux-amd64.deb",
-            "md5": "1320cb4b4e61af4df8062c4e7fb2bf6d",
-            "sha1": "e293c68589acc4422d8c2f82a92532de92540d23",
-            "sha256": "360fee8e12d3434d199e773fa3494d064695bbb6b66f3d10bec503017323ffd8",
-            "sha512": "a9720394ca411aa7f9cff8fd95f37feda9390b7b6597fc4a35e2454cafff780a0cab2174b762f66368c43aeb6db78d6729e2d551fd7502757ed99154522c1355",
-            "size": 41080148,
-            "upstream_version": "v0.9.5",
-            "url": "https://github.com/concord-net/FlClash/releases/download/v0.9.5/FlClash-0.9.5-linux-amd64.deb"
+            "filename": "FlClash-0.9.6-linux-amd64.deb",
+            "md5": "1c4a42fd32d0735d871d5a82c2fc6a72",
+            "sha1": "ccfccfe00d8e68f960b92dd8750324801d7373ea",
+            "sha256": "e5ebe87a9132f01922796ca0c36bebc8f57a669e66c853ec2e5e50afaceed239",
+            "sha512": "f084f9e572c898b7c70640b0ed40e2c90ed79f7556ce307f0106045fb92378ba65277b7fbf40eb18920d58f43696fe0854fd572e28371884e90e9701e7301a59",
+            "size": 34911916,
+            "upstream_version": "v0.9.6",
+            "url": "https://github.com/concord-net/FlClash/releases/download/v0.9.6/FlClash-0.9.6-linux-amd64.deb"
           },
-          "resolved_at": "2026-11-30T11:43:30+00:00",
+          "resolved_at": "2026-12-15T21:44:59+00:00",
           "source": "github",
           "update_policy": "track"
         },
         "arm64": {
           "artifact": {
-            "asset_name": "FlClash-0.9.5-linux-arm64.deb",
+            "asset_name": "FlClash-0.9.6-linux-arm64.deb",
             "control": {
               "Architecture": "arm64",
               "Depends": "libsecret-1-0",
-              "Description": "A multi-platform proxy client based on ClashMeta, simple and easy to use, open-source and ad-free.",
+              "Description": "A multi-platform proxy client based on the Concord core, simple and easy to use, open-source and ad-free.",
               "Essential": "no",
               "Installed-Size": "6604",
               "Maintainer": "chen08209 <chen08209@gmail.com>",
               "Package": "FlClash",
               "Priority": "optional",
               "Section": "x11",
-              "Version": "0.9.5+2026112607"
+              "Version": "0.9.6+2026121510"
             },
-            "filename": "FlClash-0.9.5-linux-arm64.deb",
-            "md5": "93bd6fa8a7286b2d9159f45a7c28ddca",
-            "sha1": "3f5c0f1cddbe275b5f885982d899d2f1b1b32371",
-            "sha256": "dbdd83d85d150d44fbed8ce1eb946e9974dcb5d0b84ead3ad4fe61646dc3b30f",
-            "sha512": "d2458fa91e266600778667eb80066f6e10bb6df92297d937b8a11706f7383781036da380ed5d266c010a964b13c685365d57cb88fdb11f99fe7ef055ecd27e80",
-            "size": 37388940,
-            "upstream_version": "v0.9.5",
-            "url": "https://github.com/concord-net/FlClash/releases/download/v0.9.5/FlClash-0.9.5-linux-arm64.deb"
+            "filename": "FlClash-0.9.6-linux-arm64.deb",
+            "md5": "4dccf9c5d5856b2cadd0f055f3dfea15",
+            "sha1": "3cecf58e062f37238b6ce39c8f55b6f2360c7346",
+            "sha256": "98b9624f5bcc9fd9fd41029aabc7deb620ad332d5c4f1a517f26870e3ca91aa3",
+            "sha512": "404ffff57a75c36a1545d224c6bb4906f534664bf716c5bc5413347445f56b751ab9d303c324f2bb66d66c0ff64ca278290a817ddb26b889f31f61f7133cc038",
+            "size": 32025544,
+            "upstream_version": "v0.9.6",
+            "url": "https://github.com/concord-net/FlClash/releases/download/v0.9.6/FlClash-0.9.6-linux-arm64.deb"
           },
-          "resolved_at": "2026-11-30T11:43:31+00:00",
+          "resolved_at": "2026-12-15T21:45:01+00:00",
           "source": "github",
           "update_policy": "track"
         }
@@ -1412,14 +1412,14 @@
       "architectures": {
         "amd64": {
           "artifact": {
-            "asset_name": "Motrix_2.6.0_amd64.deb",
+            "asset_name": "Motrix_2.6.1_amd64.deb",
             "control": {
               "Architecture": "amd64",
               "Conflicts": "motrix-turbo",
               "Depends": "libgtk-3-0, libnotify4, libnss3, libxss1, libxtst6, xdg-utils, libatspi2.0-0, libuuid1, libsecret-1-0",
               "Description": "Full-featured download manager\n  Motrix is a full-featured download manager that supports HTTP, FTP, BitTorrent and Magnet downloads.",
               "Homepage": "https://motrix.app",
-              "Installed-Size": "328483",
+              "Installed-Size": "328481",
               "License": "MIT",
               "Maintainer": "Dr_rOot <agalwood.net@gmail.com>",
               "Package": "motrix",
@@ -1429,31 +1429,31 @@
               "Replaces": "motrix-turbo",
               "Section": "default",
               "Vendor": "Dr_rOot <agalwood.net@gmail.com>",
-              "Version": "2.6.0"
+              "Version": "2.6.1"
             },
-            "filename": "motrix_2.6.0_amd64.deb",
-            "md5": "744f3ec9783f2351afd8bbe3637b959c",
-            "sha1": "325237959821edf9550b5a30641ca3376a8c9869",
-            "sha256": "5acb045bd535a9785d210e345a6ebf0486019d429f3401b6d0ebce90617f39fe",
-            "sha512": "e7571b1b45cc3e87014968c609c48b47188cc0d7ede293b07ce0b7db703ba3dcd7da09148bea109a4c3fe5b6e5dcb1daf560726b7e9198445be26f5dab4bbc93",
-            "size": 112821412,
-            "upstream_version": "v2.6.0",
-            "url": "https://github.com/agalwood/Motrix/releases/download/v2.6.0/Motrix_2.6.0_amd64.deb"
+            "filename": "motrix_2.6.1_amd64.deb",
+            "md5": "9b273db7aa0b89c15cdb5e0c95a52fc2",
+            "sha1": "95ca67014bf3a40835f99cdae4626c16acd2d682",
+            "sha256": "f79d9f4173deed436f28db6609ca8b87ec3221d2eaedfb5e4712fbbe1ed22e72",
+            "sha512": "cae6e90ed49e37325dc93d5f2d834be8d2be797aeda3cd65654e0ffc3694b102ffc1a2565266e0969aefc6b52374a09d0f0e866c8cff0ba74e17dac2a0c3d4ec",
+            "size": 112812448,
+            "upstream_version": "v2.6.1",
+            "url": "https://github.com/agalwood/Motrix/releases/download/v2.6.1/Motrix_2.6.1_amd64.deb"
           },
-          "resolved_at": "2026-12-14T17:32:15+00:00",
+          "resolved_at": "2026-12-15T21:45:02+00:00",
           "source": "github",
           "update_policy": "track"
         },
         "arm64": {
           "artifact": {
-            "asset_name": "Motrix_2.6.0_arm64.deb",
+            "asset_name": "Motrix_2.6.1_arm64.deb",
             "control": {
               "Architecture": "arm64",
               "Conflicts": "motrix-turbo",
               "Depends": "libgtk-3-0, libnotify4, libnss3, libxss1, libxtst6, xdg-utils, libatspi2.0-0, libuuid1, libsecret-1-0",
               "Description": "Full-featured download manager\n  Motrix is a full-featured download manager that supports HTTP, FTP, BitTorrent and Magnet downloads.",
               "Homepage": "https://motrix.app",
-              "Installed-Size": "332014",
+              "Installed-Size": "332012",
               "License": "MIT",
               "Maintainer": "Dr_rOot <agalwood.net@gmail.com>",
               "Package": "motrix",
@@ -1463,18 +1463,18 @@
               "Replaces": "motrix-turbo",
               "Section": "default",
               "Vendor": "Dr_rOot <agalwood.net@gmail.com>",
-              "Version": "2.6.0"
+              "Version": "2.6.1"
             },
-            "filename": "motrix_2.6.0_arm64.deb",
-            "md5": "ade7754d755731a828ecf95f2772edb0",
-            "sha1": "d115c5246863d1c44d5942450fd9de32b05f0ee2",
-            "sha256": "237411335bcfcc8f73b0f3177d807c10134f13c65119eade1991fe6bb8c895ba",
-            "sha512": "562305e924421f49a71555d8baa197c50163645b77ffad628b3a9dcd55c556d595b2e06575e4a88834861403f5315d516573c9c045b18c09b5e00a6887c39025",
-            "size": 107526388,
-            "upstream_version": "v2.6.0",
-            "url": "https://github.com/agalwood/Motrix/releases/download/v2.6.0/Motrix_2.6.0_arm64.deb"
+            "filename": "motrix_2.6.1_arm64.deb",
+            "md5": "87b7c96da393493f6977668c6081bbdc",
+            "sha1": "cfe84c0e240820ef7494c196d0ecf736a9d7cf35",
+            "sha256": "e33167b05166c26ec5ea5eae082a1e2e6b872051fb8f7ed23f5dbf7cccdeb7a6",
+            "sha512": "39c996b1ab6a268f94fa270bab65b3eebddc587382c072ec245f81723b321f8d70cccba73cd6c0742446f016ad026fcdf290752c2291c56d17ea3c8f19f1ac86",
+            "size": 107514044,
+            "upstream_version": "v2.6.1",
+            "url": "https://github.com/agalwood/Motrix/releases/download/v2.6.1/Motrix_2.6.1_arm64.deb"
           },
-          "resolved_at": "2026-12-14T17:32:17+00:00",
+          "resolved_at": "2026-12-15T21:45:04+00:00",
           "source": "github",
           "update_policy": "track"
         }
@@ -1881,13 +1881,13 @@
       "architectures": {
         "amd64": {
           "artifact": {
-            "asset_name": "teams-for-linux_2.34.0_amd64.deb",
+            "asset_name": "teams-for-linux_2.35.0_amd64.deb",
             "control": {
               "Architecture": "amd64",
               "Depends": "libgtk-3-0, libnotify4, libnss3, libxss1, libxtst6, xdg-utils, libatspi2.0-0, libuuid1, libsecret-1-0, libgbm1, libasound2t64 | libasound2",
               "Description": "Teams for Linux\n  Unofficial Microsoft Teams client for Linux using Electron. It uses the Web App and wraps it as a standalone application using Electron.",
               "Homepage": "https://github.com/IsmaelMartinez/teams-for-linux",
-              "Installed-Size": "312376",
+              "Installed-Size": "313525",
               "License": "GPL-3.0-or-later",
               "Maintainer": "Ismael Martinez <ismaelmartinez@gmail.com>",
               "Package": "teams-for-linux",
@@ -1895,30 +1895,30 @@
               "Recommends": "libappindicator3-1, fido2-tools",
               "Section": "net",
               "Vendor": "Ismael Martinez <ismaelmartinez@gmail.com>",
-              "Version": "2.34.0"
+              "Version": "2.35.0"
             },
-            "filename": "teams-for-linux_2.34.0_amd64.deb",
-            "md5": "76f1d51d98f891a81f34dcf59cdb894a",
-            "sha1": "0b2b1b28efac8b0a6ecca7216a979bec6f328157",
-            "sha256": "6b936b83d8d9dca9a20ddbc9f80f7bf55904c7438aa08d4d7501774a56399826",
-            "sha512": "f5dd785ec700cdb641a95182a0021243b04de37b69fbe2b7c6abbbccb3295b8f78bdbdb8d435cc947a9b98725bd4bd482c282dccfe9c085f640681c63c912dbd",
-            "size": 116958976,
-            "upstream_version": "v2.34.0",
-            "url": "https://github.com/IsmaelMartinez/teams-for-linux/releases/download/v2.34.0/teams-for-linux_2.34.0_amd64.deb"
+            "filename": "teams-for-linux_2.35.0_amd64.deb",
+            "md5": "53be7e216be32dad3ba012d8583fc8ac",
+            "sha1": "c387bfd9c68a47d352fbf332d794fb233243eafa",
+            "sha256": "ff3ad43e1c0ddacc65e4f38c0bec6aef6bc584c6ffe17fa4dd42422bc54e1ee3",
+            "sha512": "4e30e0e3bd747d9c8305b3fb1b7a3d13bc5f3a566be8339573b64c846e574eaa5d47b428d04856d788a8e51cb7c07cc612daed567838305ba4690587464d9f9d",
+            "size": 117433136,
+            "upstream_version": "v2.35.0",
+            "url": "https://github.com/IsmaelMartinez/teams-for-linux/releases/download/v2.35.0/teams-for-linux_2.35.0_amd64.deb"
           },
-          "resolved_at": "2026-12-12T16:57:38+00:00",
+          "resolved_at": "2026-12-15T21:45:06+00:00",
           "source": "github",
           "update_policy": "track"
         },
         "arm64": {
           "artifact": {
-            "asset_name": "teams-for-linux_2.34.0_arm64.deb",
+            "asset_name": "teams-for-linux_2.35.0_arm64.deb",
             "control": {
               "Architecture": "arm64",
               "Depends": "libgtk-3-0, libnotify4, libnss3, libxss1, libxtst6, xdg-utils, libatspi2.0-0, libuuid1, libsecret-1-0, libgbm1, libasound2t64 | libasound2",
               "Description": "Teams for Linux\n  Unofficial Microsoft Teams client for Linux using Electron. It uses the Web App and wraps it as a standalone application using Electron.",
               "Homepage": "https://github.com/IsmaelMartinez/teams-for-linux",
-              "Installed-Size": "317242",
+              "Installed-Size": "318181",
               "License": "GPL-3.0-or-later",
               "Maintainer": "Ismael Martinez <ismaelmartinez@gmail.com>",
               "Package": "teams-for-linux",
@@ -1926,18 +1926,18 @@
               "Recommends": "libappindicator3-1, fido2-tools",
               "Section": "net",
               "Vendor": "Ismael Martinez <ismaelmartinez@gmail.com>",
-              "Version": "2.34.0"
+              "Version": "2.35.0"
             },
-            "filename": "teams-for-linux_2.34.0_arm64.deb",
-            "md5": "cb6fd08bfd153c2d43455a4dfa748550",
-            "sha1": "0163e791d884a494df226482772020e1b1fe9c0f",
-            "sha256": "45f7b16fa8c33747f5ec559b4eac5fdbf7f6a714a67ed48b0140aeadab7cde2b",
-            "sha512": "2d4295af1a34f5470c5ed9c74fa92b1526ad125a17ad3b2403151646a38eaa1b73fb3bc2e165b719372bdf21061494f49d3ed840a1259fa3c2776dfd1feddba8",
-            "size": 111965932,
-            "upstream_version": "v2.34.0",
-            "url": "https://github.com/IsmaelMartinez/teams-for-linux/releases/download/v2.34.0/teams-for-linux_2.34.0_arm64.deb"
+            "filename": "teams-for-linux_2.35.0_arm64.deb",
+            "md5": "be7d321dbef74885d404fd571a768b10",
+            "sha1": "a78066e62839ac0865643eea3c6581de465ad082",
+            "sha256": "0815eb500ccd65fa168f2b6b2b64a38b90248848d4abf3407b0144aacf655ef7",
+            "sha512": "b2a4e280068576f8b1063c01465c829f6345f9a59ff45a7ee8d64c24d17514a8f5f604b32cdea36f8f5cf8427f0c0e59f2676e6f3ed02e1837dfb6dbec2ffac6",
+            "size": 112274848,
+            "upstream_version": "v2.35.0",
+            "url": "https://github.com/IsmaelMartinez/teams-for-linux/releases/download/v2.35.0/teams-for-linux_2.35.0_arm64.deb"
           },
-          "resolved_at": "2026-12-12T16:57:40+00:00",
+          "resolved_at": "2026-12-15T21:45:07+00:00",
           "source": "github",
           "update_policy": "track"
         }
