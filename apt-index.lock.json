@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T13:31:04+00:00",
+  "generated_at": "2026-12-17T08:31:07+00:00",
   "packages": {
     "bat": {
       "architectures": {
@@ -303,25 +303,25 @@
               "Architecture": "amd64",
               "Description": "Cloudflare Tunnel daemon",
               "Homepage": "https://github.com/cloudflare/cloudflared",
-              "Installed-Size": "39473",
+              "Installed-Size": "39742",
               "License": "Apache License Version 2.0",
               "Maintainer": "Cloudflare <support@cloudflare.com>",
               "Package": "cloudflared",
               "Priority": "optional",
               "Section": "default",
               "Vendor": "Cloudflare",
-              "Version": "2026.12.0"
+              "Version": "2026.12.1"
             },
             "filename": "cloudflared-linux-amd64.deb",
-            "md5": "a47df4dacb443f9277b130e47785459a",
-            "sha1": "d851318ea91004dae5c47748a24df4e6a5dc3275",
-            "sha256": "463f9762f77350d19cccfa2e8a518f7d69465af9532ef68427c6d1f740c5417d",
-            "sha512": "94de793bb00a64771f0ea585a759666744bb55bf2ee80a0dd03c18cefc51446ecab66d16445179b0dc4533c8da1a2441f1381fc6ef386d5d748b7b48d90cf09a",
-            "size": 19994584,
-            "upstream_version": "2026.12.0",
-            "url": "https://github.com/cloudflare/cloudflared/releases/download/2026.12.0/cloudflared-linux-amd64.deb"
+            "md5": "cc6622758c2fed54ff7edd986797cddd",
+            "sha1": "1e6a868ee263c2624ac7979563fa1bbc69f09cdc",
+            "sha256": "cccb00ab64ad6363f43acad755f37a167dd4942e7fe51de6e9d35f2d1afa1be0",
+            "sha512": "28ab2ddca8d536caec8b8afdfabb99e125cbec83737def668dd4e356da7ad214a9439b969ef77d0ec681e001e591d73759bffb2bc2994b2057af7e06e48d79a2",
+            "size": 20128060,
+            "upstream_version": "2026.12.1",
+            "url": "https://github.com/cloudflare/cloudflared/releases/download/2026.12.1/cloudflared-linux-amd64.deb"
           },
-          "resolved_at": "2026-12-04T03:15:48+00:00",
+          "resolved_at": "2026-12-17T08:30:50+00:00",
           "source": "github",
           "update_policy": "track"
         },
@@ -332,25 +332,25 @@
               "Architecture": "arm64",
               "Description": "Cloudflare Tunnel daemon",
               "Homepage": "https://github.com/cloudflare/cloudflared",
-              "Installed-Size": "36959",
+              "Installed-Size": "37161",
               "License": "Apache License Version 2.0",
               "Maintainer": "Cloudflare <support@cloudflare.com>",
               "Package": "cloudflared",
               "Priority": "optional",
               "Section": "default",
               "Vendor": "Cloudflare",
-              "Version": "2026.12.0"
+              "Version": "2026.12.1"
             },
             "filename": "cloudflared-linux-arm64.deb",
-            "md5": "d1b13ba8dbcc2934020937b5df618b2e",
-            "sha1": "8d7b9e679a54ba29c65c0740834e1a4f45f68dcd",
-            "sha256": "d31aef9629b7cd0157baba418cb56f62ef1100e4fca4509cbb6c84ff392f7efe",
-            "sha512": "6f7ea36952b177170f5917e8392ffe327c92380b0ee3d253a37687fbbc82d77f1264805867227798559bbb78d2dce02526dd2f5fe706534617f49b32badeb55c",
-            "size": 18360284,
-            "upstream_version": "2026.12.0",
-            "url": "https://github.com/cloudflare/cloudflared/releases/download/2026.12.0/cloudflared-linux-arm64.deb"
+            "md5": "584064e214e5dc2bd7789ae9279c2444",
+            "sha1": "6c318a75adec892b2a3b726deec98e0c2b0e7869",
+            "sha256": "12eb7da7d26b901eb3034352b0d13a70368dabf85fdce53373d26e008d49dd05",
+            "sha512": "a407ea13b52ee3f96a82fb4647ed23c6347df3a2a946743d5f6924c88a15ec7a56ab911c1f7d2129f53b73b5a7251c23bd705e5642453b4f27570b5604aaee6c",
+            "size": 18475828,
+            "upstream_version": "2026.12.1",
+            "url": "https://github.com/cloudflare/cloudflared/releases/download/2026.12.1/cloudflared-linux-arm64.deb"
           },
-          "resolved_at": "2026-12-04T03:15:49+00:00",
+          "resolved_at": "2026-12-17T08:30:51+00:00",
           "source": "github",
           "update_policy": "track"
         }
@@ -1029,59 +1029,59 @@
       "architectures": {
         "amd64": {
           "artifact": {
-            "asset_name": "gh_2.107.0_linux_amd64.deb",
+            "asset_name": "gh_2.108.0_linux_amd64.deb",
             "control": {
               "Architecture": "amd64",
               "Depends": "git",
               "Description": "GitHub\u2019s official command line tool.",
               "Homepage": "https://github.com/cli/cli",
-              "Installed-Size": "41143",
+              "Installed-Size": "41189",
               "License": "MIT",
               "Maintainer": "GitHub",
               "Package": "gh",
               "Priority": "optional",
               "Section": "",
-              "Version": "2.107.0"
+              "Version": "2.108.0"
             },
-            "filename": "gh_2.107.0_linux_amd64.deb",
-            "md5": "b67b224aa2dd209b863c4df99801d5e7",
-            "sha1": "a427e429f5c67a618fb53e975700afa08d006ea5",
-            "sha256": "eef63efde703127117947baa68b4b21d29b3959a839a5ff131bcbad5e1967ba2",
-            "sha512": "73084e8af4d01e215824df9fcc19438bc3e8ee04961fabca4f3c8cce4f36eeee86c12bbe4dcc8c8adbcad27596801d4e8910b2515af5126acb7e79e99589bd34",
-            "size": 15291238,
-            "upstream_version": "v2.107.0",
-            "url": "https://github.com/cli/cli/releases/download/v2.107.0/gh_2.107.0_linux_amd64.deb"
+            "filename": "gh_2.108.0_linux_amd64.deb",
+            "md5": "2e5fa40bfcbe733e597e908e665934a0",
+            "sha1": "b5a49b0365689088ce903943b8550f5df0320524",
+            "sha256": "76a64c047e63e296c7dc193ec56918dd852b6da8f1dbeeab5e60eb1faed01b7f",
+            "sha512": "a4aa5b46759eda8d73de22c7ae558d26792bd2bf544715b319130d98738bc441e1b84c60b9fdb6a37622b6609c2fa4018347f42d3a0b2a11b3830f32223857c0",
+            "size": 15327042,
+            "upstream_version": "v2.108.0",
+            "url": "https://github.com/cli/cli/releases/download/v2.108.0/gh_2.108.0_linux_amd64.deb"
           },
-          "resolved_at": "2026-12-11T18:17:06+00:00",
+          "resolved_at": "2026-12-17T08:30:53+00:00",
           "source": "github",
           "update_policy": "track"
         },
         "arm64": {
           "artifact": {
-            "asset_name": "gh_2.107.0_linux_arm64.deb",
+            "asset_name": "gh_2.108.0_linux_arm64.deb",
             "control": {
               "Architecture": "arm64",
               "Depends": "git",
               "Description": "GitHub\u2019s official command line tool.",
               "Homepage": "https://github.com/cli/cli",
-              "Installed-Size": "38267",
+              "Installed-Size": "38269",
               "License": "MIT",
               "Maintainer": "GitHub",
               "Package": "gh",
               "Priority": "optional",
               "Section": "",
-              "Version": "2.107.0"
+              "Version": "2.108.0"
             },
-            "filename": "gh_2.107.0_linux_arm64.deb",
-            "md5": "3ded40984fb3231fbda39e9e3d42cb3c",
-            "sha1": "3ed1e44317aeb6e269121095e6be2f776ba01a97",
-            "sha256": "5bfb8243c06d2ae01f7370ebe8d04cac4ff76c46e9b0348e57489eb4415151c5",
-            "sha512": "93805945a4a090d11b5bfd4600c14684552c489d6c137df22d1858884ca67db43e0fe5d2ef840fbd31d7e9830d125a092f4d8029a65f224651d500e309f229b5",
-            "size": 13900884,
-            "upstream_version": "v2.107.0",
-            "url": "https://github.com/cli/cli/releases/download/v2.107.0/gh_2.107.0_linux_arm64.deb"
+            "filename": "gh_2.108.0_linux_arm64.deb",
+            "md5": "8c075476b05595b19d78051c86b3d0bf",
+            "sha1": "59f47029f86b5addd0adb2df2cd620eb41697bb0",
+            "sha256": "dc79baf37de1cd59e48ea51176ab2e2f86822da14fc1f7aec7a9c5f6792843ac",
+            "sha512": "8a7f72a2a94c2993e961f01e772a7b207d300b54fcc334573f8510cb0309313ecf4f0752476016b79998f9514e29cbfdf9c8b27c4d961be3be1f7b2365814341",
+            "size": 13929354,
+            "upstream_version": "v2.108.0",
+            "url": "https://github.com/cli/cli/releases/download/v2.108.0/gh_2.108.0_linux_arm64.deb"
           },
-          "resolved_at": "2026-12-11T18:17:07+00:00",
+          "resolved_at": "2026-12-17T08:30:54+00:00",
           "source": "github",
           "update_policy": "track"
         }
