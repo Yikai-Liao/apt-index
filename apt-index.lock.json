@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T08:31:07+00:00",
+  "generated_at": "2026-12-18T08:24:50+00:00",
   "packages": {
     "bat": {
       "architectures": {
@@ -303,25 +303,25 @@
               "Architecture": "amd64",
               "Description": "Cloudflare Tunnel daemon",
               "Homepage": "https://github.com/cloudflare/cloudflared",
-              "Installed-Size": "39742",
+              "Installed-Size": "39779",
               "License": "Apache License Version 2.0",
               "Maintainer": "Cloudflare <support@cloudflare.com>",
               "Package": "cloudflared",
               "Priority": "optional",
               "Section": "default",
               "Vendor": "Cloudflare",
-              "Version": "2026.12.1"
+              "Version": "2026.12.2"
             },
             "filename": "cloudflared-linux-amd64.deb",
-            "md5": "cc6622758c2fed54ff7edd986797cddd",
-            "sha1": "1e6a868ee263c2624ac7979563fa1bbc69f09cdc",
-            "sha256": "cccb00ab64ad6363f43acad755f37a167dd4942e7fe51de6e9d35f2d1afa1be0",
-            "sha512": "28ab2ddca8d536caec8b8afdfabb99e125cbec83737def668dd4e356da7ad214a9439b969ef77d0ec681e001e591d73759bffb2bc2994b2057af7e06e48d79a2",
-            "size": 20128060,
-            "upstream_version": "2026.12.1",
-            "url": "https://github.com/cloudflare/cloudflared/releases/download/2026.12.1/cloudflared-linux-amd64.deb"
+            "md5": "e8503aa2b6eeea55553501167731650a",
+            "sha1": "458eee31376a6778c9723d1c029ee802e2fadc71",
+            "sha256": "a260a36f2ca67f64f71c8cdfda0e1c7a5c8bc32c6da0bb186f4a3e4481a11ac9",
+            "sha512": "490c91bd18de49f24e0adb7c28919162b82856792f69ec7f2350566f9662f17c2fac8dba4fa5a137ebfc7019f35a12245558f6414ef7b09caa45ee1205f97fc9",
+            "size": 20152010,
+            "upstream_version": "2026.12.2",
+            "url": "https://github.com/cloudflare/cloudflared/releases/download/2026.12.2/cloudflared-linux-amd64.deb"
           },
-          "resolved_at": "2026-12-17T08:30:50+00:00",
+          "resolved_at": "2026-12-18T08:22:30+00:00",
           "source": "github",
           "update_policy": "track"
         },
@@ -332,25 +332,25 @@
               "Architecture": "arm64",
               "Description": "Cloudflare Tunnel daemon",
               "Homepage": "https://github.com/cloudflare/cloudflared",
-              "Installed-Size": "37161",
+              "Installed-Size": "37236",
               "License": "Apache License Version 2.0",
               "Maintainer": "Cloudflare <support@cloudflare.com>",
               "Package": "cloudflared",
               "Priority": "optional",
               "Section": "default",
               "Vendor": "Cloudflare",
-              "Version": "2026.12.1"
+              "Version": "2026.12.2"
             },
             "filename": "cloudflared-linux-arm64.deb",
-            "md5": "584064e214e5dc2bd7789ae9279c2444",
-            "sha1": "6c318a75adec892b2a3b726deec98e0c2b0e7869",
-            "sha256": "12eb7da7d26b901eb3034352b0d13a70368dabf85fdce53373d26e008d49dd05",
-            "sha512": "a407ea13b52ee3f96a82fb4647ed23c6347df3a2a946743d5f6924c88a15ec7a56ab911c1f7d2129f53b73b5a7251c23bd705e5642453b4f27570b5604aaee6c",
-            "size": 18475828,
-            "upstream_version": "2026.12.1",
-            "url": "https://github.com/cloudflare/cloudflared/releases/download/2026.12.1/cloudflared-linux-arm64.deb"
+            "md5": "3451ef4db8d208edda0f4b78da500651",
+            "sha1": "285b9faea77b4db7c60f896a5711a8d085dea51e",
+            "sha256": "4965447dd47f3a30d3a98cc6b2f17e3bdacf2576d7a987a934b38986397caa33",
+            "sha512": "c4342543252249f1081c248c6e59697581bddd7b2b18c178437a306f62580ff37bf5da1a2e74c663fe1354d1bb82b86b33e8c97d2d9556800bb32264bd40e602",
+            "size": 18499388,
+            "upstream_version": "2026.12.2",
+            "url": "https://github.com/cloudflare/cloudflared/releases/download/2026.12.2/cloudflared-linux-arm64.deb"
           },
-          "resolved_at": "2026-12-17T08:30:51+00:00",
+          "resolved_at": "2026-12-18T08:22:30+00:00",
           "source": "github",
           "update_policy": "track"
         }
@@ -361,14 +361,14 @@
       "architectures": {
         "amd64": {
           "artifact": {
-            "asset_name": "cursor_3.35.4_amd64.deb",
+            "asset_name": "cursor_3.35.11_amd64.deb",
             "control": {
               "Architecture": "amd64",
               "Conflicts": "cursor",
               "Depends": "ca-certificates, libasound2 (>= 1.0.17) | libasound2t64 (>= 1.0.17), libatk-bridge2.0-0 (>= 2.5.3) | libatk-bridge2.0-0t64 (>= 2.5.3), libatk1.0-0 (>= 2.11.90) | libatk1.0-0t64 (>= 2.11.90), libatspi2.0-0 (>= 2.9.90) | libatspi2.0-0t64 (>= 2.9.90), libc6 (>= 2.14), libc6 (>= 2.16), libc6 (>= 2.17), libc6 (>= 2.2.5), libc6 (>= 2.25), libc6 (>= 2.28), libc6 (>= 2.4), libcairo2 (>= 1.6.0) | libcairo2t64 (>= 1.6.0), libcups2 (>= 1.6.0) | libcups2t64 (>= 1.6.0), libcurl3-gnutls | libcurl3-nss | libcurl4 | libcurl3, libdbus-1-3 (>= 1.9.14) | libdbus-1-3t64 (>= 1.9.14), libexpat1 (>= 2.1~beta3) | libexpat1t64 (>= 2.1~beta3), libgbm1 (>= 17.1.0~rc2) | libgbm1t64 (>= 17.1.0~rc2), libglib2.0-0 (>= 2.12.0) | libglib2.0-0t64 (>= 2.12.0), libglib2.0-0 (>= 2.39.4) | libglib2.0-0t64 (>= 2.39.4), libgtk-3-0 (>= 3.9.10) | libgtk-3-0t64 (>= 3.9.10), libgtk-3-0 (>= 3.9.10) | libgtk-3-0t64 (>= 3.9.10) | libgtk-4-1 | libgtk-4-1t64, libnspr4 (>= 2:4.9-2~) | libnspr4t64 (>= 2:4.9-2~), libnss3 (>= 2:3.30) | libnss3t64 (>= 2:3.30), libnss3 (>= 3.26) | libnss3t64 (>= 3.26), libpango-1.0-0 (>= 1.14.0) | libpango-1.0-0t64 (>= 1.14.0), libudev1 (>= 183), libx11-6 | libx11-6t64, libx11-6 (>= 2:1.4.99.1) | libx11-6t64 (>= 2:1.4.99.1), libxcb1 (>= 1.9.2) | libxcb1t64 (>= 1.9.2), libxcomposite1 (>= 1:0.4.4-1) | libxcomposite1t64 (>= 1:0.4.4-1), libxdamage1 (>= 1:1.1) | libxdamage1t64 (>= 1:1.1), libxext6 | libxext6t64, libxfixes3 | libxfixes3t64, libxkbcommon0 (>= 0.5.0) | libxkbcommon0t64 (>= 0.5.0), libxkbfile1 (>= 1:1.1.0) | libxkbfile1t64 (>= 1:1.1.0), libxrandr2 | libxrandr2t64, xdg-utils (>= 1.0.2)",
               "Description": "The AI Code Editor.",
               "Homepage": "https://cursor.com",
-              "Installed-Size": "741035",
+              "Installed-Size": "740678",
               "Maintainer": "Cursor <hi@cursor.com>",
               "Package": "cursor",
               "Priority": "optional",
@@ -376,18 +376,18 @@
               "Recommends": "libvulkan1",
               "Replaces": "cursor",
               "Section": "devel",
-              "Version": "3.35.4-1797385830"
+              "Version": "3.35.11-1797559915"
             },
-            "filename": "cursor_3.35.4_amd64.deb",
-            "md5": "cab75c5885edab686f7c48bcc2dca318",
-            "sha1": "2d7dbe1909d769538ca64f6a7b0ed1cf3007806b",
-            "sha256": "2262b4d8ca8635b482eb952d1ce113e3ee4aa535bf41ecdbc2a1e1f8bd9ff2cd",
-            "sha512": "30ed5528c3801421111e4982f2be3dbe28eb47b7d97db307cfb830820ebb96bd8a24ea83ec37ca99e064f04b975e2ee6018a86c9db394acb0b3972c380f6dc38",
-            "size": 192177384,
-            "upstream_version": "3.35.4",
-            "url": "https://downloads.cursor.com/production/212f328bc5d0111a7380463c78912885b648b440/linux/x64/deb/amd64/deb/cursor_3.35.4_amd64.deb"
+            "filename": "cursor_3.35.11_amd64.deb",
+            "md5": "8d98fb0e93e9357a424bf4a910736f00",
+            "sha1": "759abcc5f3a1cd6fb663c76327001a976fb044e9",
+            "sha256": "9a9a79d349bd3c8851a0fee8c9723e2d8e7465a67ccf5fa07d26961e3c551636",
+            "sha512": "7ec9e48cf7352af97ce522d16034739e0c84dade92607b36969e5d84762e4b796a09fac4abfbc3e669c4ddd0b8d55d80bd82644292cd5a782fd74087ce433389",
+            "size": 192103828,
+            "upstream_version": "3.35.11",
+            "url": "https://downloads.cursor.com/production/5f33098fd15d430a926ed47b4670d4ee2d1ee805/linux/x64/deb/amd64/deb/cursor_3.35.11_amd64.deb"
           },
-          "resolved_at": "2026-12-16T13:30:55+00:00",
+          "resolved_at": "2026-12-18T08:22:36+00:00",
           "source": "aur",
           "update_policy": "track"
         }
@@ -716,12 +716,12 @@
       "architectures": {
         "amd64": {
           "artifact": {
-            "asset_name": "Feishu-linux_x64-7.72.23.deb",
+            "asset_name": "Feishu-linux_x64-8.4.23.deb",
             "control": {
               "Architecture": "amd64",
               "Depends": "ca-certificates, libc6 (>= 2.18), libgcc1 (>= 1:3.0), libnss3 (>= 3.14), libx11-6 (>= 2:1.4.99.1), libxcb1, libxext6, xdg-utils (>= 1.0.2), libgomp1, pulseaudio-utils",
               "Description": "\u98de\u4e66(Feishu)\n \u98de\u4e66\u6574\u5408\u5373\u65f6\u6d88\u606f\u3001\u65e5\u5386\u3001\u97f3\u89c6\u9891\u4f1a\u8bae\u3001\u4e91\u6587\u6863\u3001\u5de5\u4f5c\u53f0\u7b49\u529f\u80fd\u4e8e\u4e00\u4f53\uff0c\u6210\u5c31\u56e2\u961f\u548c\u4e2a\u4eba\uff0c\u66f4\u9ad8\u6548\u3001\u66f4\u6109\u60a6\u3002",
-              "Installed-Size": "1453359",
+              "Installed-Size": "1810645",
               "Maintainer": "Feishu Linux Team <contact@feishu.cn>",
               "Package": "bytedance-feishu-stable",
               "Pre-Depends": "dpkg (>= 1.14.0)",
@@ -729,29 +729,29 @@
               "Recommends": "libu2f-udev, libvulkan1",
               "Replaces": "bytedance-feishu-alpha, bytedance-feishu-beta, bytedance-feishu-dev, bytedance-feishu-release",
               "Section": "web",
-              "Version": "7.72.23-0"
+              "Version": "8.4.23-0"
             },
-            "filename": "bytedance-feishu-stable_7.72.23-0_amd64.deb",
-            "md5": "e7303dfa07c4b6a5e6ef7f92756bee94",
-            "sha1": "0f4eeb6057b6f779a83599fcf260f60ee1938d07",
-            "sha256": "7c744ce101e29f50d8d0fc099788b64cb389dde3178178a7fce9ffcdbf296e13",
-            "sha512": "994bd9c414373c4be9b52074f75099e8a6e557c684193c26d7558bc653184bae729e2fb34f51c182b5e8ee614933c75077dc91f055b82e70a12dab08814baa66",
-            "size": 353992084,
-            "upstream_version": "7.72.23",
-            "url": "https://sf3-cn.feishucdn.com/obj/ee-appcenter/fc38d53a/Feishu-linux_x64-7.72.23.deb"
+            "filename": "bytedance-feishu-stable_8.4.23-0_amd64.deb",
+            "md5": "4e52660e001fb4aaf1f6f53bce493342",
+            "sha1": "33050502d56ed169416d58f5eac0744198331bd3",
+            "sha256": "5212a8706d24c34fdf472850295a8e0d5a2f6843b46274905fbd896474bcbd46",
+            "sha512": "e6c388736d1cf4def1f1f62994eba9d4cfaf0e5bde92d9c525326dc3d6c1cbdaa61839989ef5ede5a2d38e9c70002821d5dee0e1d67fb9730df9b026684caddc",
+            "size": 434777920,
+            "upstream_version": "8.4.23",
+            "url": "https://sf3-cn.feishucdn.com/obj/ee-appcenter/3f2411ec/Feishu-linux_x64-8.4.23.deb"
           },
-          "resolved_at": "2026-08-24T03:18:19+00:00",
+          "resolved_at": "2026-12-18T08:22:55+00:00",
           "source": "aur",
           "update_policy": "track"
         },
         "arm64": {
           "artifact": {
-            "asset_name": "Feishu-linux_arm64-7.72.23.deb",
+            "asset_name": "Feishu-linux_arm64-8.4.23.deb",
             "control": {
               "Architecture": "arm64",
               "Depends": "ca-certificates, libc6 (>= 2.18), libgcc1 (>= 1:3.0), libnss3 (>= 3.14), libx11-6 (>= 2:1.4.99.1), libxcb1, libxext6, xdg-utils (>= 1.0.2), libgomp1, pulseaudio-utils",
               "Description": "\u98de\u4e66(Feishu)\n \u98de\u4e66\u6574\u5408\u5373\u65f6\u6d88\u606f\u3001\u65e5\u5386\u3001\u97f3\u89c6\u9891\u4f1a\u8bae\u3001\u4e91\u6587\u6863\u3001\u5de5\u4f5c\u53f0\u7b49\u529f\u80fd\u4e8e\u4e00\u4f53\uff0c\u6210\u5c31\u56e2\u961f\u548c\u4e2a\u4eba\uff0c\u66f4\u9ad8\u6548\u3001\u66f4\u6109\u60a6\u3002",
-              "Installed-Size": "1349038",
+              "Installed-Size": "1664309",
               "Maintainer": "Feishu Linux Team <contact@feishu.cn>",
               "Package": "bytedance-feishu-stable",
               "Pre-Depends": "dpkg (>= 1.14.0)",
@@ -759,18 +759,18 @@
               "Recommends": "libu2f-udev, libvulkan1",
               "Replaces": "bytedance-feishu-alpha, bytedance-feishu-beta, bytedance-feishu-dev, bytedance-feishu-release",
               "Section": "web",
-              "Version": "7.72.23-0"
+              "Version": "8.4.23-0"
             },
-            "filename": "bytedance-feishu-stable_7.72.23-0_arm64.deb",
-            "md5": "5b63b134ef4888c09f42d76d2f8d17f8",
-            "sha1": "e8aa45d3f3adb7d62956db172c4e41546b259ce4",
-            "sha256": "8052d22189546438e24b3691d64871805961ecea7a45804c75a2960ed2b8710e",
-            "sha512": "17a2b8b58951a4509c4797c76b90c1491973023260af0832d25e08152ae94a615635760fdcb85bcbc9ab79ad1c875609d9cf72859f3cc5563933b08a26c3ec37",
-            "size": 319927704,
-            "upstream_version": "7.72.23",
-            "url": "https://sf3-cn.feishucdn.com/obj/ee-appcenter/8d668c7a/Feishu-linux_arm64-7.72.23.deb"
+            "filename": "bytedance-feishu-stable_8.4.23-0_arm64.deb",
+            "md5": "8469c40cd3554f0008739427ba61ca8d",
+            "sha1": "b7226a9eeab16877e4aa62ce4a60252dfd2366b9",
+            "sha256": "3f2f95a3cbc5c0e0f0c46c5477aae964598f4a96ace35e8007ae30cc31ab77a8",
+            "sha512": "1779a7a1096e1b6585443d0e9893ac61a9c0d71f81a106321f13536b0c8a899eb8c6f0ebc0bc4b5a979c11d7abd26872b1bbca7c15b8152aff6b553a691b14ef",
+            "size": 399773076,
+            "upstream_version": "8.4.23",
+            "url": "https://sf3-cn.feishucdn.com/obj/ee-appcenter/d83d6d7c/Feishu-linux_arm64-8.4.23.deb"
           },
-          "resolved_at": "2026-08-24T03:18:36+00:00",
+          "resolved_at": "2026-12-18T08:23:16+00:00",
           "source": "aur",
           "update_policy": "track"
         }
@@ -1092,30 +1092,30 @@
       "architectures": {
         "amd64": {
           "artifact": {
-            "asset_name": "google-chrome-stable_159.0.8154.107-1_amd64.deb",
+            "asset_name": "google-chrome-stable_159.0.8154.112-1_amd64.deb",
             "control": {
               "Architecture": "amd64",
               "Depends": "ca-certificates, fonts-liberation, libasound2 (>= 1.0.17), libatk-bridge2.0-0 (>= 2.5.3), libatk1.0-0 (>= 2.11.90), libatspi2.0-0 (>= 2.9.90), libc6 (>= 2.25), libcairo2 (>= 1.14.0), libcups2 (>= 1.7.0), libcurl3-gnutls | libcurl3-nss | libcurl4 | libcurl3, libdbus-1-3 (>= 1.9.14), libexpat1 (>= 2.1~beta3), libgbm1 (>= 17.1.0~rc2), libglib2.0-0 (>= 2.49.3), libgtk-3-0 (>= 3.9.10) | libgtk-4-1, libnspr4 (>= 2:4.9-2~), libnss3 (>= 2:3.35), libpango-1.0-0 (>= 1.14.0), libudev1 (>= 183), libvulkan1, libx11-6 (>= 2:1.4.99.1), libxcb1 (>= 1.9.2), libxcomposite1 (>= 1:0.4.4-1), libxdamage1 (>= 1:1.1), libxext6, libxfixes3, libxkbcommon0 (>= 0.5.0), libxrandr2, wget, xdg-utils (>= 1.0.2)",
               "Description": "The web browser from Google\n Google Chrome is a browser that combines a minimal design with sophisticated technology to make the web faster, safer, and easier.",
-              "Installed-Size": "466932",
+              "Installed-Size": "469732",
               "Maintainer": "Chrome Linux Team <chromium-dev@chromium.org>",
               "Package": "google-chrome-stable",
               "Pre-Depends": "dpkg (>= 1.14.0)",
               "Priority": "optional",
               "Provides": "www-browser",
               "Section": "web",
-              "Version": "159.0.8154.107-1"
+              "Version": "159.0.8154.112-1"
             },
-            "filename": "google-chrome-stable_159.0.8154.107-1_amd64.deb",
-            "md5": "999cf841f6f9d6403580ea1fdde072fb",
-            "sha1": "8295576b09c44727db82d54060548ebdb77105ae",
-            "sha256": "eba0cc859cf5a41516fc74caffcfda5630da3a44cb89742500fd172424685fb2",
-            "sha512": "86a378a3d223545e1a15e784407aae93f36ac35be1513604328aa9a23d781c12c3143494a688aed78246cd0ccfc0f94d31f6ad0e4f60028f66d61eda2a2f0f66",
-            "size": 151215876,
-            "upstream_version": "159.0.8154.107",
-            "url": "https://dl.google.com/linux/chrome/deb/pool/main/g/google-chrome-stable/google-chrome-stable_159.0.8154.107-1_amd64.deb"
+            "filename": "google-chrome-stable_159.0.8154.112-1_amd64.deb",
+            "md5": "10d3405ee17558e26dfb9a34fb841530",
+            "sha1": "3d105f11a2db0bfacb89f3ea60d8c90ea6e6c2f4",
+            "sha256": "41145cd1d7b45a1e6138cb5dd57af3ceadd500693c011638c9befc8be8cede84",
+            "sha512": "e20b150142a7781dde57e6c984b42ff45c2b0bd99f89e825e6da68365b6ae87a93519705618df5a3b6eb702fa1543c4770d00893295e1e1fd3c3cbe4436904d3",
+            "size": 151773312,
+            "upstream_version": "159.0.8154.112",
+            "url": "https://dl.google.com/linux/chrome/deb/pool/main/g/google-chrome-stable/google-chrome-stable_159.0.8154.112-1_amd64.deb"
           },
-          "resolved_at": "2026-12-16T13:30:53+00:00",
+          "resolved_at": "2026-12-18T08:22:36+00:00",
           "source": "aur",
           "update_policy": "track"
         }
@@ -1647,13 +1647,13 @@
       "architectures": {
         "amd64": {
           "artifact": {
-            "asset_name": "linuxqq_3.2.36-55539_amd64.deb",
+            "asset_name": "linuxqq_3.2.36-55723_amd64.deb",
             "control": {
               "Architecture": "amd64",
               "Depends": "libgtk-3-0, libnotify4, libnss3, libxss1, libxtst6, xdg-utils, libatspi2.0-0, libuuid1, libsecret-1-0",
               "Description": "\n  QQ",
               "Homepage": "https://im.qq.com",
-              "Installed-Size": "632022",
+              "Installed-Size": "632025",
               "License": "unknown",
               "Maintainer": "Tencent <QQ-Team@tencent.com>",
               "Package": "linuxqq",
@@ -1661,30 +1661,30 @@
               "Recommends": "libappindicator3-1",
               "Section": "default",
               "Vendor": "Tencent <QQ-Team@tencent.com>",
-              "Version": "3.2.36-55539"
+              "Version": "3.2.36-55723"
             },
-            "filename": "linuxqq_3.2.36-55539_amd64.deb",
-            "md5": "005a66c9706479ab1f71c5553b40c33b",
-            "sha1": "020ac9a343e0c99f66e66cc44086888aa956b2ba",
-            "sha256": "1fe79bc980a022f9d0770fd89320773f709dbb796bb10abd3b3dd70ccc2453bd",
-            "sha512": "a6ac5d835c67de4c54b270c91bd3ff9c8b610c9cdf9a3c69faed9b46993da5d905e61d178f34fd886b10fccbbfc2126ae9c554e3c7659674d65d48c698d3bc19",
-            "size": 189593446,
-            "upstream_version": "3.2.36_55539",
-            "url": "https://qqdl.gtimg.cn/qqfile/QQNT/9.9.38/beta/005a66c9/linuxqq_3.2.36-55539_amd64.deb"
+            "filename": "linuxqq_3.2.36-55723_amd64.deb",
+            "md5": "1f13231af8bb81143ec425dfabdcadf2",
+            "sha1": "5db1fe51f253992a692f2e73a39fbcbe939ee4c3",
+            "sha256": "68da7d61a0798f79e65788fb8c07497e1800954c3b7110e510a576d21312f48c",
+            "sha512": "43ff54299eebf3069ccfc4d9f07c40092d842109b3a991f4d967c7613486ab93c76f66b0371fdbee7ec3054cac53a12ae1b64eb9a053d97fe578f91a171b7ddb",
+            "size": 189613316,
+            "upstream_version": "3.2.36_55723",
+            "url": "https://qqdl.gtimg.cn/qqfile/QQNT/9.9.38/beta/1f13231a/linuxqq_3.2.36-55723_amd64.deb"
           },
-          "resolved_at": "2026-12-10T16:56:31+00:00",
+          "resolved_at": "2026-12-18T08:23:39+00:00",
           "source": "aur",
           "update_policy": "track"
         },
         "arm64": {
           "artifact": {
-            "asset_name": "linuxqq_3.2.36-55539_arm64.deb",
+            "asset_name": "linuxqq_3.2.36-55723_arm64.deb",
             "control": {
               "Architecture": "arm64",
               "Depends": "libgtk-3-0, libnotify4, libnss3, libxss1, libxtst6, xdg-utils, libatspi2.0-0, libuuid1, libsecret-1-0",
               "Description": "\n  QQ",
               "Homepage": "https://im.qq.com",
-              "Installed-Size": "663965",
+              "Installed-Size": "663979",
               "License": "unknown",
               "Maintainer": "Tencent <QQ-Team@tencent.com>",
               "Package": "linuxqq",
@@ -1692,18 +1692,18 @@
               "Recommends": "libappindicator3-1",
               "Section": "default",
               "Vendor": "Tencent <QQ-Team@tencent.com>",
-              "Version": "3.2.36-55539"
+              "Version": "3.2.36-55723"
             },
-            "filename": "linuxqq_3.2.36-55539_arm64.deb",
-            "md5": "e8f28836008d56b964aa4e6313ca0ae9",
-            "sha1": "1a813b51ed95b0dc78e76c852a2fd2d14195fa4b",
-            "sha256": "283e15ce945359570f45bc9bccb4b1b031e99b7e21876b19cf5afbd2ffb8751a",
-            "sha512": "952a0329a6669a17d7334194fbd5cdf3c1fe97d2149d855896e5fee9867d55bbac67f335e44bcf218ca13c43f64fc48d5f2724b803972d96d3f0ec56cd7e9294",
-            "size": 210447024,
-            "upstream_version": "3.2.36_55539",
-            "url": "https://qqdl.gtimg.cn/qqfile/QQNT/9.9.38/beta/005a66c9/linuxqq_3.2.36-55539_arm64.deb"
+            "filename": "linuxqq_3.2.36-55723_arm64.deb",
+            "md5": "e299689a5fc18a4b2fd086f43ecc3db2",
+            "sha1": "d57005ecef2e1048fbce29e502a6c74aa92e1ec9",
+            "sha256": "d523b00a52fb8cc81cf40700943fa51dd57b925c2210fda80de5ebdfa364d167",
+            "sha512": "eb9758cdce8f91edf1600f19cb90bf02a6176a554df49f47bfc93c8b1654f4e9b25c9bbe6e97f7f6458f045fa4ec3abc65dbc08bc7210933ec064b3f287dcfd8",
+            "size": 210318640,
+            "upstream_version": "3.2.36_55723",
+            "url": "https://qqdl.gtimg.cn/qqfile/QQNT/9.9.38/beta/1f13231a/linuxqq_3.2.36-55723_arm64.deb"
           },
-          "resolved_at": "2026-12-10T16:57:41+00:00",
+          "resolved_at": "2026-12-18T08:24:50+00:00",
           "source": "aur",
           "update_policy": "track"
         }
