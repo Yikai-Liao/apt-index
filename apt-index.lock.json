@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T07:59:06+00:00",
+  "generated_at": "2026-12-20T08:16:39+00:00",
   "packages": {
     "bat": {
       "architectures": {
@@ -600,23 +600,23 @@
               "Depends": "libc6 (>= 2.35)",
               "Description": "Fast neofetch-like system information tool\n fastfetch is a neofetch-like tool for fetching system information and displaying them in a pretty way. It is written mostly in C to achieve much better performance.",
               "Homepage": "https://github.com/fastfetch-cli/fastfetch",
-              "Installed-Size": "4619",
+              "Installed-Size": "4623",
               "Maintainer": "Carter Li <zhangsongcui@live.cn>",
               "Package": "fastfetch",
               "Priority": "optional",
               "Section": "utils",
-              "Version": "2.73.0"
+              "Version": "2.73.1"
             },
             "filename": "fastfetch-linux-amd64.deb",
-            "md5": "40442dd736edd06af6e51f62733b1514",
-            "sha1": "dc1ada75125bef390c72903711a34dac335ae9fa",
-            "sha256": "fdda4908a634fcbd45e038a609b92dddda4929a3117ed4ea5bc6f472a5adaf92",
-            "sha512": "ec02102a45876fee315f27b8428e5e0dc145ad4d2586adc6ff4e76ed7d2c60e4831be4d936fe56658aac72a589e55d801e4c1e9b5aba73064f7ac4b9128879e5",
-            "size": 1537440,
-            "upstream_version": "2.73.0",
-            "url": "https://github.com/fastfetch-cli/fastfetch/releases/download/2.73.0/fastfetch-linux-amd64.deb"
+            "md5": "e5e289ea77e4b3948a898ea8c2ef4a6a",
+            "sha1": "f3b98115229c5f8b84045c66b54658ef4430cd8d",
+            "sha256": "2654351546c3a3ecb81f8ace541d797a35c88aa350b69649108d83ab07c2cc39",
+            "sha512": "e11bab6f6ff1e8ce91234fad1b4b51d86a08d7b1d9a7b73fedbb68d303e0be2b6de0ccf735bf4039e54db22463ffdf9cd2d732351eb4420f95d4427aa9cc4cd3",
+            "size": 1539716,
+            "upstream_version": "2.73.1",
+            "url": "https://github.com/fastfetch-cli/fastfetch/releases/download/2.73.1/fastfetch-linux-amd64.deb"
           },
-          "resolved_at": "2026-12-19T07:58:49+00:00",
+          "resolved_at": "2026-12-20T08:16:13+00:00",
           "source": "github",
           "update_policy": "track"
         },
@@ -628,23 +628,23 @@
               "Depends": "libc6 (>= 2.35)",
               "Description": "Fast neofetch-like system information tool\n fastfetch is a neofetch-like tool for fetching system information and displaying them in a pretty way. It is written mostly in C to achieve much better performance.",
               "Homepage": "https://github.com/fastfetch-cli/fastfetch",
-              "Installed-Size": "4414",
+              "Installed-Size": "4426",
               "Maintainer": "Carter Li <zhangsongcui@live.cn>",
               "Package": "fastfetch",
               "Priority": "optional",
               "Section": "utils",
-              "Version": "2.73.0"
+              "Version": "2.73.1"
             },
-            "filename": "fastfetch_2.73.0_arm64.deb",
-            "md5": "a3b2b161ea796a2053610a87148c7199",
-            "sha1": "e1327ddee6ce126cdf198d43bbbac5dd4de10fbb",
-            "sha256": "8350e57727b0b3c8543bc4ddb90e9f76bf0ce6c96a83b0a6a636e36ee41bf1a2",
-            "sha512": "4da286f96416ee6443ff5dacf320da8dbca637a3b4c73f21f1a2634b6a01b070ed470a799036cc5cbf614d54b1c6377c4b87b5cba32c043e4b4a96184959b309",
-            "size": 1568298,
-            "upstream_version": "2.73.0",
-            "url": "https://github.com/fastfetch-cli/fastfetch/releases/download/2.73.0/fastfetch-linux-aarch64.deb"
+            "filename": "fastfetch_2.73.1_arm64.deb",
+            "md5": "63a80308f5e4b840e6c2eb4d7ac14e7a",
+            "sha1": "e2de064a311328d3032e0fa21fd902d69032fc96",
+            "sha256": "9067204d178549d4109dc264b629f496c46af84ceb913648048d5c7d5cdfce78",
+            "sha512": "9483a87117b07e73618f3e960d9c48a033a1a25b83277bffe879dc9ed8296d5ff8863d174ac25f5e4affe3937787c2a14e79d9d79cc5b287a72fa025ed10d31a",
+            "size": 1569672,
+            "upstream_version": "2.73.1",
+            "url": "https://github.com/fastfetch-cli/fastfetch/releases/download/2.73.1/fastfetch-linux-aarch64.deb"
           },
-          "resolved_at": "2026-12-19T07:58:49+00:00",
+          "resolved_at": "2026-12-20T08:16:14+00:00",
           "source": "github",
           "update_policy": "track"
         }
@@ -2011,14 +2011,14 @@
       "architectures": {
         "amd64": {
           "artifact": {
-            "asset_name": "code_1.150.0_amd64.deb",
+            "asset_name": "code_1.151.1_amd64.deb",
             "control": {
               "Architecture": "amd64",
               "Conflicts": "visual-studio-code",
               "Depends": "ca-certificates, libasound2 (>= 1.0.17), libatk-bridge2.0-0 (>= 2.5.3), libatk1.0-0 (>= 2.11.90), libatspi2.0-0 (>= 2.9.90), libc6 (>= 2.15), libc6 (>= 2.16), libc6 (>= 2.17), libc6 (>= 2.2.5), libc6 (>= 2.25), libc6 (>= 2.28), libc6 (>= 2.4), libcairo2 (>= 1.6.0), libcups2 (>= 1.6.0), libcurl3-gnutls | libcurl3-nss | libcurl4 | libcurl3, libdbus-1-3 (>= 1.9.14), libexpat1 (>= 2.1~beta3), libgbm1 (>= 17.1.0~rc2), libglib2.0-0 (>= 2.12.0), libglib2.0-0 (>= 2.39.4), libgtk-3-0 (>= 3.9.10), libgtk-3-0 (>= 3.9.10) | libgtk-4-1, libnspr4 (>= 2:4.9-2~), libnss3 (>= 2:3.30), libnss3 (>= 3.26), libpango-1.0-0 (>= 1.14.0), libudev1 (>= 183), libx11-6, libx11-6 (>= 2:1.4.99.1), libx11-xcb1, libxcb1 (>= 1.9.2), libxcomposite1 (>= 1:0.4.4-1), libxdamage1 (>= 1:1.1), libxext6, libxfixes3, libxkbcommon0 (>= 0.5.0), libxkbfile1 (>= 1:1.1.0), libxrandr2, xdg-utils (>= 1.0.2)",
               "Description": "Code editing. Redefined.\n Visual Studio Code is a new choice of tool that combines the simplicity of\n a code editor with what developers need for the core edit-build-debug cycle.\n See https://code.visualstudio.com/docs/setup/linux for installation\n instructions and FAQ.",
               "Homepage": "https://code.visualstudio.com/",
-              "Installed-Size": "976081",
+              "Installed-Size": "978908",
               "Maintainer": "Microsoft Corporation <vscode-linux@microsoft.com>",
               "Package": "code",
               "Priority": "optional",
@@ -2026,31 +2026,31 @@
               "Recommends": "libvulkan1, bubblewrap, socat",
               "Replaces": "visual-studio-code",
               "Section": "devel",
-              "Version": "1.150.0-1796795979"
+              "Version": "1.151.1-1797643246"
             },
-            "filename": "code_1.150.0_amd64.deb",
-            "md5": "56654277a8f0c90a872ade906597acdf",
-            "sha1": "f6726a2df73581a8d9da11286988708bfd654bc9",
-            "sha256": "62f0f3444fd6da00b5cbb5112e35c32d974913be7d19aa9c3b42eafc20dd706e",
-            "sha512": "e1166af6980b61f712fad24e2778972dd446862a22651a3b0f159439191c5e61367c38813801276c5438b13825644acbc9b98104a8b3eec10669e0412ee155dc",
-            "size": 261846202,
-            "upstream_version": "1.150.0",
-            "url": "https://update.code.visualstudio.com/1.150.0/linux-deb-x64/stable"
+            "filename": "code_1.151.1_amd64.deb",
+            "md5": "0567fa366c45e84cc73fd3a8b73ad050",
+            "sha1": "821bc2c74825dedcf641f55bc1890144182704eb",
+            "sha256": "a640c30d7111d6d0bddf9e8aa3ebec9a9a541a43d2299453eb75ad77123f7d93",
+            "sha512": "1982b41cd822966899fa39724e2e1fee1946cf8e4e89f8279aca1e0d4073fda30a4b2ff32f76df01adbc9651769be22b6cc8fc55e30d7eee01efd2383087348e",
+            "size": 263101974,
+            "upstream_version": "1.151.1",
+            "url": "https://update.code.visualstudio.com/1.151.1/linux-deb-x64/stable"
           },
-          "resolved_at": "2026-12-09T14:57:59+00:00",
+          "resolved_at": "2026-12-20T08:16:35+00:00",
           "source": "aur",
           "update_policy": "track"
         },
         "arm64": {
           "artifact": {
-            "asset_name": "code_1.150.0_arm64.deb",
+            "asset_name": "code_1.151.1_arm64.deb",
             "control": {
               "Architecture": "arm64",
               "Conflicts": "visual-studio-code",
               "Depends": "ca-certificates, libasound2 (>= 1.0.17), libatk-bridge2.0-0 (>= 2.5.3), libatk1.0-0 (>= 2.11.90), libatspi2.0-0 (>= 2.9.90), libc6 (>= 2.17), libc6 (>= 2.25), libc6 (>= 2.28), libcairo2 (>= 1.6.0), libcups2 (>= 1.6.0), libcurl3-gnutls | libcurl3-nss | libcurl4 | libcurl3, libdbus-1-3 (>= 1.9.14), libexpat1 (>= 2.1~beta3), libgbm1 (>= 17.1.0~rc2), libglib2.0-0 (>= 2.39.4), libgtk-3-0 (>= 3.9.10), libgtk-3-0 (>= 3.9.10) | libgtk-4-1, libnspr4 (>= 2:4.9-2~), libnss3 (>= 2:3.30), libnss3 (>= 3.26), libpango-1.0-0 (>= 1.14.0), libstdc++6 (>= 4.1.1), libstdc++6 (>= 5), libstdc++6 (>= 5.2), libstdc++6 (>= 6), libstdc++6 (>= 9), libudev1 (>= 183), libx11-6, libx11-6 (>= 2:1.4.99.1), libx11-xcb1, libxcb1 (>= 1.9.2), libxcomposite1 (>= 1:0.4.4-1), libxdamage1 (>= 1:1.1), libxext6, libxfixes3, libxkbcommon0 (>= 0.5.0), libxkbfile1 (>= 1:1.1.0), libxrandr2, xdg-utils (>= 1.0.2)",
               "Description": "Code editing. Redefined.\n Visual Studio Code is a new choice of tool that combines the simplicity of\n a code editor with what developers need for the core edit-build-debug cycle.\n See https://code.visualstudio.com/docs/setup/linux for installation\n instructions and FAQ.",
               "Homepage": "https://code.visualstudio.com/",
-              "Installed-Size": "903350",
+              "Installed-Size": "907577",
               "Maintainer": "Microsoft Corporation <vscode-linux@microsoft.com>",
               "Package": "code",
               "Priority": "optional",
@@ -2058,18 +2058,18 @@
               "Recommends": "libvulkan1, bubblewrap, socat",
               "Replaces": "visual-studio-code",
               "Section": "devel",
-              "Version": "1.150.0-1796796028"
+              "Version": "1.151.1-1797642995"
             },
-            "filename": "code_1.150.0_arm64.deb",
-            "md5": "7b0c971983198a90b7173b6e4b8f0fdd",
-            "sha1": "4790560f81ff853159d5b50c09110ffd022ee203",
-            "sha256": "1993b01db5776d0bdfa79244ff74debd0328fa37ce0f99260bc58532a74825a3",
-            "sha512": "558a1f2453a3aeee36f69a5b85c5ade7166926cf7d4b84c6c3789aa76a628c9cd0f0f7ef30ace09d56f90a9297a6f0da127bdb48cc928345c125cbdb7d8012ca",
-            "size": 235474198,
-            "upstream_version": "1.150.0",
-            "url": "https://update.code.visualstudio.com/1.150.0/linux-deb-arm64/stable"
+            "filename": "code_1.151.1_arm64.deb",
+            "md5": "a01dccc24b403efcb548790b6cd4acfa",
+            "sha1": "1e089d1e7cc20f23565203ec42d0e09bd53c91d6",
+            "sha256": "16d0eb1e2c41cb04c049dfb140017bc4123321b2408388ef57f3ef1f384945ee",
+            "sha512": "97c7c5ca40357272f0ee342babc21ddd0742ee0edd0ba7e400b0bb52bdb5370780fbb276eb20cc72d3d3c67ac857976bb1c6f1d88fe88693a979d8f045f0036d",
+            "size": 236808750,
+            "upstream_version": "1.151.1",
+            "url": "https://update.code.visualstudio.com/1.151.1/linux-deb-arm64/stable"
           },
-          "resolved_at": "2026-12-09T14:58:24+00:00",
+          "resolved_at": "2026-12-20T08:16:39+00:00",
           "source": "aur",
           "update_policy": "track"
         }
