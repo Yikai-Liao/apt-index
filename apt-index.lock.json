@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T08:16:39+00:00",
+  "generated_at": "2026-12-21T09:01:12+00:00",
   "packages": {
     "bat": {
       "architectures": {
@@ -461,13 +461,13 @@
       "architectures": {
         "amd64": {
           "artifact": {
-            "asset_name": "drawio-amd64-32.8.8.deb",
+            "asset_name": "drawio-amd64-33.0.6.deb",
             "control": {
               "Architecture": "amd64",
               "Depends": "libgtk-3-0, libnotify4, libnss3, libxss1, libxtst6, xdg-utils, libatspi2.0-0, libuuid1, libsecret-1-0",
               "Description": "\n  draw.io desktop",
               "Homepage": "https://github.com/jgraph/drawio",
-              "Installed-Size": "364409",
+              "Installed-Size": "365352",
               "License": "GPL-3.0-only",
               "Maintainer": "draw.io <desktop@draw.io>",
               "Package": "draw.io",
@@ -475,30 +475,30 @@
               "Recommends": "libappindicator3-1",
               "Section": "default",
               "Vendor": "draw.io <desktop@draw.io>",
-              "Version": "32.8.8"
+              "Version": "33.0.6"
             },
-            "filename": "draw.io_32.8.8_amd64.deb",
-            "md5": "9d582f233ad9fd21e583803331358423",
-            "sha1": "d32e967a28f6c20b0f1e029b855d166ffe22a562",
-            "sha256": "7860ada2c05ae432295a837f361876e16a54c674ecef9d089aa55825b3093ab5",
-            "sha512": "f195fa6d5c6ca494f9b3b0cc459bec3f844eb8dcdfa1999be1844639f36f59ded20c89c53e5e66e483f21eb174f3a7b507373deb4807b35ad51594512d95a81e",
-            "size": 128629812,
-            "upstream_version": "v32.8.8",
-            "url": "https://github.com/jgraph/drawio-desktop/releases/download/v32.8.8/drawio-amd64-32.8.8.deb"
+            "filename": "draw.io_33.0.6_amd64.deb",
+            "md5": "0fb3cab7b28a1209edd05a887186f1e8",
+            "sha1": "48a2a42f76299708bfd47b6b591399e626b44829",
+            "sha256": "16810174f9ec5d567b021b13e048e4bea95bc663d0253ff12d803ab8e2eaef82",
+            "sha512": "007572620f7e190ff47660cd95fb2288e2042891292a24799591477441eaf94a8b59f85057baaf902d6e979fb0334bf7b5be999eaa8deecfebc246ba62a64795",
+            "size": 128939824,
+            "upstream_version": "v33.0.6",
+            "url": "https://github.com/jgraph/drawio-desktop/releases/download/v33.0.6/drawio-amd64-33.0.6.deb"
           },
-          "resolved_at": "2026-12-15T21:44:56+00:00",
+          "resolved_at": "2026-12-21T09:00:55+00:00",
           "source": "github",
           "update_policy": "track"
         },
         "arm64": {
           "artifact": {
-            "asset_name": "drawio-arm64-32.8.8.deb",
+            "asset_name": "drawio-arm64-33.0.6.deb",
             "control": {
               "Architecture": "arm64",
               "Depends": "libgtk-3-0, libnotify4, libnss3, libxss1, libxtst6, xdg-utils, libatspi2.0-0, libuuid1, libsecret-1-0",
               "Description": "\n  draw.io desktop",
               "Homepage": "https://github.com/jgraph/drawio",
-              "Installed-Size": "368819",
+              "Installed-Size": "369910",
               "License": "GPL-3.0-only",
               "Maintainer": "draw.io <desktop@draw.io>",
               "Package": "draw.io",
@@ -506,18 +506,18 @@
               "Recommends": "libappindicator3-1",
               "Section": "default",
               "Vendor": "draw.io <desktop@draw.io>",
-              "Version": "32.8.8"
+              "Version": "33.0.6"
             },
-            "filename": "draw.io_32.8.8_arm64.deb",
-            "md5": "ac48ba2f69d4453573e42683c1d9fe4b",
-            "sha1": "d9627ffd5b9b9b108288e6194986baf0aae3258f",
-            "sha256": "cfdb4ec21d81444d02182075a558d570f712f583a0bda753c9b30f666aa94149",
-            "sha512": "8417ab0ce35ed4a10bd1705bba1d52798c7170f4df8f97b25047399495d25e2d743f746a416ea8d5d1c0b15c441dd3f958824361f2487b016ef4a92c236d254f",
-            "size": 123678100,
-            "upstream_version": "v32.8.8",
-            "url": "https://github.com/jgraph/drawio-desktop/releases/download/v32.8.8/drawio-arm64-32.8.8.deb"
+            "filename": "draw.io_33.0.6_arm64.deb",
+            "md5": "ee8a5eea696f07e9f7445d43ac728bf2",
+            "sha1": "adf62632832406fb5e78dd83da231d47260bc4d2",
+            "sha256": "182e6cd6336dc71b4aeda8ea303937eeb5a5c3eb11f2832adb13b6feb9f7c9de",
+            "sha512": "aaf2f84cbe46ef847d066ceaac3df0896c4154cc704c5ec1bd6ac0725f35155a1845efa024c2656b69e19983fb44127da83591c097f1710be166c839bd23095b",
+            "size": 123743568,
+            "upstream_version": "v33.0.6",
+            "url": "https://github.com/jgraph/drawio-desktop/releases/download/v33.0.6/drawio-arm64-33.0.6.deb"
           },
-          "resolved_at": "2026-12-15T21:44:58+00:00",
+          "resolved_at": "2026-12-21T09:00:57+00:00",
           "source": "github",
           "update_policy": "track"
         }
@@ -848,7 +848,7 @@
       "architectures": {
         "amd64": {
           "artifact": {
-            "asset_name": "FlClash-0.9.6-linux-amd64.deb",
+            "asset_name": "FlClash-0.9.7-linux-amd64.deb",
             "control": {
               "Architecture": "amd64",
               "Depends": "libsecret-1-0",
@@ -859,24 +859,24 @@
               "Package": "FlClash",
               "Priority": "optional",
               "Section": "x11",
-              "Version": "0.9.6+2026121510"
+              "Version": "0.9.7+2026122018"
             },
-            "filename": "FlClash-0.9.6-linux-amd64.deb",
-            "md5": "1c4a42fd32d0735d871d5a82c2fc6a72",
-            "sha1": "ccfccfe00d8e68f960b92dd8750324801d7373ea",
-            "sha256": "e5ebe87a9132f01922796ca0c36bebc8f57a669e66c853ec2e5e50afaceed239",
-            "sha512": "f084f9e572c898b7c70640b0ed40e2c90ed79f7556ce307f0106045fb92378ba65277b7fbf40eb18920d58f43696fe0854fd572e28371884e90e9701e7301a59",
-            "size": 34911916,
-            "upstream_version": "v0.9.6",
-            "url": "https://github.com/concord-net/FlClash/releases/download/v0.9.6/FlClash-0.9.6-linux-amd64.deb"
+            "filename": "FlClash-0.9.7-linux-amd64.deb",
+            "md5": "3b2ddfc3680f77f9e4b81acf36798b54",
+            "sha1": "9a2bc8ffeef01f67876edca54b135fc4ded85426",
+            "sha256": "e4a6f40e77fd4d8653c98675012f2290602e8af73bde0f6e3750c62de740a999",
+            "sha512": "ffb49dd84a4f348e9e657141f2ebc759e45d8016fe3e108588b24007e5f85b60eaec690be02d3b8e3d111ef3bc743cbf0d0891b4788fd8e6462575a6182dcdda",
+            "size": 35560296,
+            "upstream_version": "v0.9.7",
+            "url": "https://github.com/concord-net/FlClash/releases/download/v0.9.7/FlClash-0.9.7-linux-amd64.deb"
           },
-          "resolved_at": "2026-12-15T21:44:59+00:00",
+          "resolved_at": "2026-12-21T09:00:57+00:00",
           "source": "github",
           "update_policy": "track"
         },
         "arm64": {
           "artifact": {
-            "asset_name": "FlClash-0.9.6-linux-arm64.deb",
+            "asset_name": "FlClash-0.9.7-linux-arm64.deb",
             "control": {
               "Architecture": "arm64",
               "Depends": "libsecret-1-0",
@@ -887,18 +887,18 @@
               "Package": "FlClash",
               "Priority": "optional",
               "Section": "x11",
-              "Version": "0.9.6+2026121510"
+              "Version": "0.9.7+2026122018"
             },
-            "filename": "FlClash-0.9.6-linux-arm64.deb",
-            "md5": "4dccf9c5d5856b2cadd0f055f3dfea15",
-            "sha1": "3cecf58e062f37238b6ce39c8f55b6f2360c7346",
-            "sha256": "98b9624f5bcc9fd9fd41029aabc7deb620ad332d5c4f1a517f26870e3ca91aa3",
-            "sha512": "404ffff57a75c36a1545d224c6bb4906f534664bf716c5bc5413347445f56b751ab9d303c324f2bb66d66c0ff64ca278290a817ddb26b889f31f61f7133cc038",
-            "size": 32025544,
-            "upstream_version": "v0.9.6",
-            "url": "https://github.com/concord-net/FlClash/releases/download/v0.9.6/FlClash-0.9.6-linux-arm64.deb"
+            "filename": "FlClash-0.9.7-linux-arm64.deb",
+            "md5": "60f516b47d123a6bace80a26b6a0ad03",
+            "sha1": "9ce2afe6ab9f99d6d9b0c018579fe343ee99d287",
+            "sha256": "36b2aae18cb75281251a520d6c528b2d6159a7044d1bb6153c8e5ba7a6130673",
+            "sha512": "0cd7b1a55ea9d1f84cfe82680af406f348b72e4374d4484da2248dff1b0abc6c1cae317a73429126c1bfeb87a16c50bdd7b3d0763addcb2b6eb9bcf1371a2b46",
+            "size": 32501900,
+            "upstream_version": "v0.9.7",
+            "url": "https://github.com/concord-net/FlClash/releases/download/v0.9.7/FlClash-0.9.7-linux-arm64.deb"
           },
-          "resolved_at": "2026-12-15T21:45:01+00:00",
+          "resolved_at": "2026-12-21T09:00:58+00:00",
           "source": "github",
           "update_policy": "track"
         }
@@ -1881,13 +1881,13 @@
       "architectures": {
         "amd64": {
           "artifact": {
-            "asset_name": "teams-for-linux_2.35.0_amd64.deb",
+            "asset_name": "teams-for-linux_2.35.1_amd64.deb",
             "control": {
               "Architecture": "amd64",
               "Depends": "libgtk-3-0, libnotify4, libnss3, libxss1, libxtst6, xdg-utils, libatspi2.0-0, libuuid1, libsecret-1-0, libgbm1, libasound2t64 | libasound2",
               "Description": "Teams for Linux\n  Unofficial Microsoft Teams client for Linux using Electron. It uses the Web App and wraps it as a standalone application using Electron.",
               "Homepage": "https://github.com/IsmaelMartinez/teams-for-linux",
-              "Installed-Size": "313525",
+              "Installed-Size": "313273",
               "License": "GPL-3.0-or-later",
               "Maintainer": "Ismael Martinez <ismaelmartinez@gmail.com>",
               "Package": "teams-for-linux",
@@ -1895,30 +1895,30 @@
               "Recommends": "libappindicator3-1, fido2-tools",
               "Section": "net",
               "Vendor": "Ismael Martinez <ismaelmartinez@gmail.com>",
-              "Version": "2.35.0"
+              "Version": "2.35.1"
             },
-            "filename": "teams-for-linux_2.35.0_amd64.deb",
-            "md5": "53be7e216be32dad3ba012d8583fc8ac",
-            "sha1": "c387bfd9c68a47d352fbf332d794fb233243eafa",
-            "sha256": "ff3ad43e1c0ddacc65e4f38c0bec6aef6bc584c6ffe17fa4dd42422bc54e1ee3",
-            "sha512": "4e30e0e3bd747d9c8305b3fb1b7a3d13bc5f3a566be8339573b64c846e574eaa5d47b428d04856d788a8e51cb7c07cc612daed567838305ba4690587464d9f9d",
-            "size": 117433136,
-            "upstream_version": "v2.35.0",
-            "url": "https://github.com/IsmaelMartinez/teams-for-linux/releases/download/v2.35.0/teams-for-linux_2.35.0_amd64.deb"
+            "filename": "teams-for-linux_2.35.1_amd64.deb",
+            "md5": "386de9ec6b1f95f0e7518b8944c42df7",
+            "sha1": "a0fb77b75714040231c157a5786f0c408d61b220",
+            "sha256": "93b9f12fb9d49f4b7aee9bf631cd2ca0973b93fe27a6b6b13a4fe7d969a20722",
+            "sha512": "2046246240fc635bfed8afd088a1a641d5770fb6825524e2fae7971be188de9d486c49654500902bc55ae5aafd8fe175d87a24cca0d731ab78fa5d754d80cd6e",
+            "size": 117218240,
+            "upstream_version": "v2.35.1",
+            "url": "https://github.com/IsmaelMartinez/teams-for-linux/releases/download/v2.35.1/teams-for-linux_2.35.1_amd64.deb"
           },
-          "resolved_at": "2026-12-15T21:45:06+00:00",
+          "resolved_at": "2026-12-21T09:01:04+00:00",
           "source": "github",
           "update_policy": "track"
         },
         "arm64": {
           "artifact": {
-            "asset_name": "teams-for-linux_2.35.0_arm64.deb",
+            "asset_name": "teams-for-linux_2.35.1_arm64.deb",
             "control": {
               "Architecture": "arm64",
               "Depends": "libgtk-3-0, libnotify4, libnss3, libxss1, libxtst6, xdg-utils, libatspi2.0-0, libuuid1, libsecret-1-0, libgbm1, libasound2t64 | libasound2",
               "Description": "Teams for Linux\n  Unofficial Microsoft Teams client for Linux using Electron. It uses the Web App and wraps it as a standalone application using Electron.",
               "Homepage": "https://github.com/IsmaelMartinez/teams-for-linux",
-              "Installed-Size": "318181",
+              "Installed-Size": "317683",
               "License": "GPL-3.0-or-later",
               "Maintainer": "Ismael Martinez <ismaelmartinez@gmail.com>",
               "Package": "teams-for-linux",
@@ -1926,18 +1926,18 @@
               "Recommends": "libappindicator3-1, fido2-tools",
               "Section": "net",
               "Vendor": "Ismael Martinez <ismaelmartinez@gmail.com>",
-              "Version": "2.35.0"
+              "Version": "2.35.1"
             },
-            "filename": "teams-for-linux_2.35.0_arm64.deb",
-            "md5": "be7d321dbef74885d404fd571a768b10",
-            "sha1": "a78066e62839ac0865643eea3c6581de465ad082",
-            "sha256": "0815eb500ccd65fa168f2b6b2b64a38b90248848d4abf3407b0144aacf655ef7",
-            "sha512": "b2a4e280068576f8b1063c01465c829f6345f9a59ff45a7ee8d64c24d17514a8f5f604b32cdea36f8f5cf8427f0c0e59f2676e6f3ed02e1837dfb6dbec2ffac6",
-            "size": 112274848,
-            "upstream_version": "v2.35.0",
-            "url": "https://github.com/IsmaelMartinez/teams-for-linux/releases/download/v2.35.0/teams-for-linux_2.35.0_arm64.deb"
+            "filename": "teams-for-linux_2.35.1_arm64.deb",
+            "md5": "2a81c00a2a2a49cc32a5cedc57efc0d4",
+            "sha1": "b5e14712402b809f8095bf34dda3e224f7a953b3",
+            "sha256": "3fd3c99755daa1cec19c2fcc0693b10b397bd4808f4a8af9431ad0bd8187208f",
+            "sha512": "0d60f9524061ded624542ff9827dae7c207f8fa887daad84f9555e80d10cf1f5d9c25f4084087f29f2b5a563648353e1e99b395c08dab4584bdeeae8e1f08222",
+            "size": 111960988,
+            "upstream_version": "v2.35.1",
+            "url": "https://github.com/IsmaelMartinez/teams-for-linux/releases/download/v2.35.1/teams-for-linux_2.35.1_arm64.deb"
           },
-          "resolved_at": "2026-12-15T21:45:07+00:00",
+          "resolved_at": "2026-12-21T09:01:07+00:00",
           "source": "github",
           "update_policy": "track"
         }
