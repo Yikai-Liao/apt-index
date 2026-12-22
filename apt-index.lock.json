@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T09:01:12+00:00",
+  "generated_at": "2026-12-22T09:00:37+00:00",
   "packages": {
     "bat": {
       "architectures": {
@@ -66,13 +66,13 @@
       "architectures": {
         "amd64": {
           "artifact": {
-            "asset_name": "beekeeper-studio_6.3.5_amd64.deb",
+            "asset_name": "beekeeper-studio_6.3.6_amd64.deb",
             "control": {
               "Architecture": "amd64",
               "Depends": "libgtk-3-0, libnotify4, libnss3, libxss1, libxtst6, xdg-utils, libatspi2.0-0, libuuid1, libsecret-1-0, gnupg",
               "Description": "\n  An easy-to use SQL query editor and database UI for Mac, Windows, and Linux",
               "Homepage": "https://github.com/beekeeper-studio/beekeeper-studio#readme",
-              "Installed-Size": "1158271",
+              "Installed-Size": "1158282",
               "License": "unknown",
               "Maintainer": "Beekeeper Studio Team <matthew@rathbonelabs.com>",
               "Package": "beekeeper-studio",
@@ -80,30 +80,30 @@
               "Recommends": "libappindicator3-1",
               "Section": "default",
               "Vendor": "Beekeeper Studio Team <matthew@rathbonelabs.com>",
-              "Version": "6.3.5"
+              "Version": "6.3.6"
             },
-            "filename": "beekeeper-studio_6.3.5_amd64.deb",
-            "md5": "8dbc9ea09aa91a171bbc5d1843ba49e2",
-            "sha1": "9f7fc7f849ddd50f7de502194363a76b0888fd53",
-            "sha256": "0a936496c9efe57aca2360cdb2f620a6bbdfa7dd4e729ae125359ed549b8b897",
-            "sha512": "671d9001f9df0b6cbca6601dd57f5121d27bba5f78ff07240786e8805ba3c7338db8983ed862fca798c7c88144bbb19bf1e363ab40061f9652e52249607e3b30",
-            "size": 274664180,
-            "upstream_version": "v6.3.5",
-            "url": "https://github.com/beekeeper-studio/beekeeper-studio/releases/download/v6.3.5/beekeeper-studio_6.3.5_amd64.deb"
+            "filename": "beekeeper-studio_6.3.6_amd64.deb",
+            "md5": "62032fd0862af269f96f9cddcf9118f8",
+            "sha1": "c5b7e490c24f9f055e7cdbb2afa7bd8fd4e0fc20",
+            "sha256": "26451c38972837b5d7fada6b050ad1f23c1ee1118952b6994dbe9f122e9e609e",
+            "sha512": "398be60df05e04027bcb8db1954829eb968ffc4a3bc13e4149d6725fb754db61ae70b569c9031709b794a065263f893a007ffc8186697b715c0f59a06dbe59db",
+            "size": 274580244,
+            "upstream_version": "v6.3.6",
+            "url": "https://github.com/beekeeper-studio/beekeeper-studio/releases/download/v6.3.6/beekeeper-studio_6.3.6_amd64.deb"
           },
-          "resolved_at": "2026-12-05T10:49:30+00:00",
+          "resolved_at": "2026-12-22T09:00:20+00:00",
           "source": "github",
           "update_policy": "track"
         },
         "arm64": {
           "artifact": {
-            "asset_name": "beekeeper-studio_6.3.5_arm64.deb",
+            "asset_name": "beekeeper-studio_6.3.6_arm64.deb",
             "control": {
               "Architecture": "arm64",
               "Depends": "libgtk-3-0, libnotify4, libnss3, libxss1, libxtst6, xdg-utils, libatspi2.0-0, libuuid1, libsecret-1-0, gnupg",
               "Description": "\n  An easy-to use SQL query editor and database UI for Mac, Windows, and Linux",
               "Homepage": "https://github.com/beekeeper-studio/beekeeper-studio#readme",
-              "Installed-Size": "1155979",
+              "Installed-Size": "1155989",
               "License": "unknown",
               "Maintainer": "Beekeeper Studio Team <matthew@rathbonelabs.com>",
               "Package": "beekeeper-studio",
@@ -111,18 +111,18 @@
               "Recommends": "libappindicator3-1",
               "Section": "default",
               "Vendor": "Beekeeper Studio Team <matthew@rathbonelabs.com>",
-              "Version": "6.3.5"
+              "Version": "6.3.6"
             },
-            "filename": "beekeeper-studio_6.3.5_arm64.deb",
-            "md5": "95698e93a7da5e485268fea7f2f3fb45",
-            "sha1": "44276210a10fd2bf656f58b80900e2503f14d2f8",
-            "sha256": "191a8ec11c488d703facce8756ad76135d075fb741c91308627820ca0e0541bb",
-            "sha512": "c6a692fadfa3da3459baddd5fbc4cedf817c871c360dc2ef4d4fa4de78300017b986ba58c4639a39ed9f396db934b540fbaf597e41bb1a6cbc4e61ff0b27028d",
-            "size": 266858496,
-            "upstream_version": "v6.3.5",
-            "url": "https://github.com/beekeeper-studio/beekeeper-studio/releases/download/v6.3.5/beekeeper-studio_6.3.5_arm64.deb"
+            "filename": "beekeeper-studio_6.3.6_arm64.deb",
+            "md5": "aeece6095b2cc9ad09cd811f1e1bb743",
+            "sha1": "b82c48eb98de76cfa17863c7d3031652a61f9443",
+            "sha256": "5ef46dd208c2abc1b8d9519d04cd955e2d33418f80c0ae3b433214e7711369d4",
+            "sha512": "e65314911cfd2a4fb2687db8eb325a9929aeb3bb4e479d4a194d495071cba3d36f2cde7ee471614d091bc98af30cd87052508b6c65851154b42330d398ca6c8f",
+            "size": 267069280,
+            "upstream_version": "v6.3.6",
+            "url": "https://github.com/beekeeper-studio/beekeeper-studio/releases/download/v6.3.6/beekeeper-studio_6.3.6_arm64.deb"
           },
-          "resolved_at": "2026-12-05T10:49:34+00:00",
+          "resolved_at": "2026-12-22T09:00:24+00:00",
           "source": "github",
           "update_policy": "track"
         }
@@ -1345,13 +1345,13 @@
       "architectures": {
         "amd64": {
           "artifact": {
-            "asset_name": "mockoon-9.11.0.amd64.deb",
+            "asset_name": "mockoon-9.12.0.amd64.deb",
             "control": {
               "Architecture": "amd64",
               "Depends": "libgtk-3-0, libnotify4, libnss3, libxss1, libxtst6, xdg-utils, libatspi2.0-0, libuuid1, libsecret-1-0",
               "Description": "\n  Mockoon is the easiest and quickest way to run mock APIs locally. No remote deployment, no account required, open source.",
               "Homepage": "https://mockoon.com",
-              "Installed-Size": "331460",
+              "Installed-Size": "332297",
               "License": "MIT",
               "Maintainer": "Mockoon <team@mockoon.com>",
               "Package": "mockoon",
@@ -1359,30 +1359,30 @@
               "Recommends": "libappindicator3-1",
               "Section": "default",
               "Vendor": "Mockoon <team@mockoon.com>",
-              "Version": "9.11.0"
+              "Version": "9.12.0"
             },
-            "filename": "mockoon-9.11.0.amd64.deb",
-            "md5": "4c0a38a78586aa96a81b179b9a293e24",
-            "sha1": "d57dce0d015e65c2c4948a53b726add5b2895c3e",
-            "sha256": "4605e32615d090346dc8256d86d9a560947d2429a68a6e26be1f249da5948f27",
-            "sha512": "f73f2548886a7088eb1178c0b1d7eebb1ff4ad60d18941c98963e9b95838eaeb2ccda2b0bc500697352d090c84702ecd41ac5fc84d5c4166fcdb48e21e6f326d",
-            "size": 107500188,
-            "upstream_version": "v9.11.0",
-            "url": "https://github.com/mockoon/mockoon/releases/download/v9.11.0/mockoon-9.11.0.amd64.deb"
+            "filename": "mockoon-9.12.0.amd64.deb",
+            "md5": "acbd801663a950ff5fc821b8757a654b",
+            "sha1": "5b1a659b80375c3d8bd0391d600dfebe8dc5d65d",
+            "sha256": "c14ea98713a7a37029fa2225fb0a8165b0a90cff7c872f7b1647c427c67617c6",
+            "sha512": "e547edb2445b5774daa0902e6575ed69b51c5234f36fbd74a09a0c5a3bd41fbdc642f375202eab91a5fb763a0b7c8eb974d7452d1febdd0f19dc3b63abb22658",
+            "size": 107734236,
+            "upstream_version": "v9.12.0",
+            "url": "https://github.com/mockoon/mockoon/releases/download/v9.12.0/mockoon-9.12.0.amd64.deb"
           },
-          "resolved_at": "2026-12-05T10:49:35+00:00",
+          "resolved_at": "2026-12-22T09:00:25+00:00",
           "source": "github",
           "update_policy": "track"
         },
         "arm64": {
           "artifact": {
-            "asset_name": "mockoon-9.11.0.arm64.deb",
+            "asset_name": "mockoon-9.12.0.arm64.deb",
             "control": {
               "Architecture": "arm64",
               "Depends": "libgtk-3-0, libnotify4, libnss3, libxss1, libxtst6, xdg-utils, libatspi2.0-0, libuuid1, libsecret-1-0",
               "Description": "\n  Mockoon is the easiest and quickest way to run mock APIs locally. No remote deployment, no account required, open source.",
               "Homepage": "https://mockoon.com",
-              "Installed-Size": "336326",
+              "Installed-Size": "336855",
               "License": "MIT",
               "Maintainer": "Mockoon <team@mockoon.com>",
               "Package": "mockoon",
@@ -1390,18 +1390,18 @@
               "Recommends": "libappindicator3-1",
               "Section": "default",
               "Vendor": "Mockoon <team@mockoon.com>",
-              "Version": "9.11.0"
+              "Version": "9.12.0"
             },
-            "filename": "mockoon-9.11.0.arm64.deb",
-            "md5": "be3ef1ec405524fa6f02057e8b1fbed7",
-            "sha1": "441c64a0ed52796e8e4f396aa869311de7fde209",
-            "sha256": "3daa50fdc806ff5b20a01b74ee4a86ab604351b7e4bd1d188ad3c5ca1463db14",
-            "sha512": "00d0080f06d75735575b7e1f23e890406b8ba215a50e998ac07fb090b3c771553010566a3a08aa322c142cdfc636024f8fc8b4c159c3b90c60969a1f45c72dd4",
-            "size": 102391788,
-            "upstream_version": "v9.11.0",
-            "url": "https://github.com/mockoon/mockoon/releases/download/v9.11.0/mockoon-9.11.0.arm64.deb"
+            "filename": "mockoon-9.12.0.arm64.deb",
+            "md5": "55a22c181802d0996205c9398837c86f",
+            "sha1": "71d6c97d2d255e8afd164108b3e41e7bbeef9a80",
+            "sha256": "88a345884b8a848d332aa1645cd0dd5fe0dd78f52b39d0901d538e2272d7c494",
+            "sha512": "78b8956de22fa805356a3ac10d53540c5e42709e75203ab2b4a68790be5a9f6942fc1a9d188db2dcc90520bc72e5f82e0f7d0a085ff1be1717882e718a44224f",
+            "size": 102519968,
+            "upstream_version": "v9.12.0",
+            "url": "https://github.com/mockoon/mockoon/releases/download/v9.12.0/mockoon-9.12.0.arm64.deb"
           },
-          "resolved_at": "2026-12-05T10:49:37+00:00",
+          "resolved_at": "2026-12-22T09:00:27+00:00",
           "source": "github",
           "update_policy": "track"
         }
