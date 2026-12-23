@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T09:00:37+00:00",
+  "generated_at": "2026-12-23T08:51:27+00:00",
   "packages": {
     "bat": {
       "architectures": {
@@ -361,14 +361,14 @@
       "architectures": {
         "amd64": {
           "artifact": {
-            "asset_name": "cursor_3.35.11_amd64.deb",
+            "asset_name": "cursor_3.36.4_amd64.deb",
             "control": {
               "Architecture": "amd64",
               "Conflicts": "cursor",
               "Depends": "ca-certificates, libasound2 (>= 1.0.17) | libasound2t64 (>= 1.0.17), libatk-bridge2.0-0 (>= 2.5.3) | libatk-bridge2.0-0t64 (>= 2.5.3), libatk1.0-0 (>= 2.11.90) | libatk1.0-0t64 (>= 2.11.90), libatspi2.0-0 (>= 2.9.90) | libatspi2.0-0t64 (>= 2.9.90), libc6 (>= 2.14), libc6 (>= 2.16), libc6 (>= 2.17), libc6 (>= 2.2.5), libc6 (>= 2.25), libc6 (>= 2.28), libc6 (>= 2.4), libcairo2 (>= 1.6.0) | libcairo2t64 (>= 1.6.0), libcups2 (>= 1.6.0) | libcups2t64 (>= 1.6.0), libcurl3-gnutls | libcurl3-nss | libcurl4 | libcurl3, libdbus-1-3 (>= 1.9.14) | libdbus-1-3t64 (>= 1.9.14), libexpat1 (>= 2.1~beta3) | libexpat1t64 (>= 2.1~beta3), libgbm1 (>= 17.1.0~rc2) | libgbm1t64 (>= 17.1.0~rc2), libglib2.0-0 (>= 2.12.0) | libglib2.0-0t64 (>= 2.12.0), libglib2.0-0 (>= 2.39.4) | libglib2.0-0t64 (>= 2.39.4), libgtk-3-0 (>= 3.9.10) | libgtk-3-0t64 (>= 3.9.10), libgtk-3-0 (>= 3.9.10) | libgtk-3-0t64 (>= 3.9.10) | libgtk-4-1 | libgtk-4-1t64, libnspr4 (>= 2:4.9-2~) | libnspr4t64 (>= 2:4.9-2~), libnss3 (>= 2:3.30) | libnss3t64 (>= 2:3.30), libnss3 (>= 3.26) | libnss3t64 (>= 3.26), libpango-1.0-0 (>= 1.14.0) | libpango-1.0-0t64 (>= 1.14.0), libudev1 (>= 183), libx11-6 | libx11-6t64, libx11-6 (>= 2:1.4.99.1) | libx11-6t64 (>= 2:1.4.99.1), libxcb1 (>= 1.9.2) | libxcb1t64 (>= 1.9.2), libxcomposite1 (>= 1:0.4.4-1) | libxcomposite1t64 (>= 1:0.4.4-1), libxdamage1 (>= 1:1.1) | libxdamage1t64 (>= 1:1.1), libxext6 | libxext6t64, libxfixes3 | libxfixes3t64, libxkbcommon0 (>= 0.5.0) | libxkbcommon0t64 (>= 0.5.0), libxkbfile1 (>= 1:1.1.0) | libxkbfile1t64 (>= 1:1.1.0), libxrandr2 | libxrandr2t64, xdg-utils (>= 1.0.2)",
               "Description": "The AI Code Editor.",
               "Homepage": "https://cursor.com",
-              "Installed-Size": "740678",
+              "Installed-Size": "748435",
               "Maintainer": "Cursor <hi@cursor.com>",
               "Package": "cursor",
               "Priority": "optional",
@@ -376,18 +376,18 @@
               "Recommends": "libvulkan1",
               "Replaces": "cursor",
               "Section": "devel",
-              "Version": "3.35.11-1797559915"
+              "Version": "3.36.4-1797985397"
             },
-            "filename": "cursor_3.35.11_amd64.deb",
-            "md5": "8d98fb0e93e9357a424bf4a910736f00",
-            "sha1": "759abcc5f3a1cd6fb663c76327001a976fb044e9",
-            "sha256": "9a9a79d349bd3c8851a0fee8c9723e2d8e7465a67ccf5fa07d26961e3c551636",
-            "sha512": "7ec9e48cf7352af97ce522d16034739e0c84dade92607b36969e5d84762e4b796a09fac4abfbc3e669c4ddd0b8d55d80bd82644292cd5a782fd74087ce433389",
-            "size": 192103828,
-            "upstream_version": "3.35.11",
-            "url": "https://downloads.cursor.com/production/5f33098fd15d430a926ed47b4670d4ee2d1ee805/linux/x64/deb/amd64/deb/cursor_3.35.11_amd64.deb"
+            "filename": "cursor_3.36.4_amd64.deb",
+            "md5": "1bf4a323e6266f6006e1ffd7fc558468",
+            "sha1": "4183164270ed464afc1c294aba4da51ff9184449",
+            "sha256": "d2a02b428b7b0ec73a6b3910dd07a67d884ed2a0837e8b4816ddbce8478e63b3",
+            "sha512": "bc157726195ae83f6653004a23edca5320ed7aee570ca7354b4633c1ee1888a8ce57e2b5c19c939609f2c33499b58f7e7803c63deee07b6f7b6866a8709db22d",
+            "size": 193001664,
+            "upstream_version": "3.36.4",
+            "url": "https://downloads.cursor.com/production/5bc9968f8fd296fb222e9752a5194c9ae05aa76c/linux/x64/deb/amd64/deb/cursor_3.36.4_amd64.deb"
           },
-          "resolved_at": "2026-12-18T08:22:36+00:00",
+          "resolved_at": "2026-12-23T08:51:15+00:00",
           "source": "aur",
           "update_policy": "track"
         }
@@ -1412,14 +1412,14 @@
       "architectures": {
         "amd64": {
           "artifact": {
-            "asset_name": "Motrix_2.7.1_amd64.deb",
+            "asset_name": "Motrix_2.7.2_amd64.deb",
             "control": {
               "Architecture": "amd64",
               "Conflicts": "motrix-turbo",
               "Depends": "libgtk-3-0, libnotify4, libnss3, libxss1, libxtst6, xdg-utils, libatspi2.0-0, libuuid1, libsecret-1-0",
               "Description": "Full-featured download manager\n  Motrix is a full-featured download manager that supports HTTP, FTP, BitTorrent and Magnet downloads.",
               "Homepage": "https://motrix.app",
-              "Installed-Size": "328885",
+              "Installed-Size": "328917",
               "License": "MIT",
               "Maintainer": "Dr_rOot <agalwood.net@gmail.com>",
               "Package": "motrix",
@@ -1429,31 +1429,31 @@
               "Replaces": "motrix-turbo",
               "Section": "default",
               "Vendor": "Dr_rOot <agalwood.net@gmail.com>",
-              "Version": "2.7.1"
+              "Version": "2.7.2"
             },
-            "filename": "motrix_2.7.1_amd64.deb",
-            "md5": "2fa9697bc874351ecb8cd64adb0abbf4",
-            "sha1": "af314bb4e35999b0126ad442082e86a08356f9b2",
-            "sha256": "593cfa3540b248a2cb1740cfd3629ad86d405d774952cd70d370e97a8f3585d4",
-            "sha512": "fb0349630e615f929107e808d5c81c56fface087adf2b68680ae471d3e39df2f25db015f6f5f77c6a02fb25cabea360362bbbf6c9e2772976ca6236071c9185f",
-            "size": 113006136,
-            "upstream_version": "v2.7.1",
-            "url": "https://github.com/agalwood/Motrix/releases/download/v2.7.1/Motrix_2.7.1_amd64.deb"
+            "filename": "motrix_2.7.2_amd64.deb",
+            "md5": "26574d5f367d48ca22d15bde1a956083",
+            "sha1": "b691880b1299d520ae1e679e8623ab737615b8d5",
+            "sha256": "d1051b755f06b60a7006305e6e8f10194228b5d6af1f5fe92d9ae5868b0d4198",
+            "sha512": "e21be2db47f019818d2368f07807fe0cf97695612bfd60f7e522a3228a7965cdc0f3d72a5ab85e094a8e06605c0ea8616383ed75612f38b9dea485265a368367",
+            "size": 113026952,
+            "upstream_version": "v2.7.2",
+            "url": "https://github.com/agalwood/Motrix/releases/download/v2.7.2/Motrix_2.7.2_amd64.deb"
           },
-          "resolved_at": "2026-12-19T07:58:54+00:00",
+          "resolved_at": "2026-12-23T08:51:19+00:00",
           "source": "github",
           "update_policy": "track"
         },
         "arm64": {
           "artifact": {
-            "asset_name": "Motrix_2.7.1_arm64.deb",
+            "asset_name": "Motrix_2.7.2_arm64.deb",
             "control": {
               "Architecture": "arm64",
               "Conflicts": "motrix-turbo",
               "Depends": "libgtk-3-0, libnotify4, libnss3, libxss1, libxtst6, xdg-utils, libatspi2.0-0, libuuid1, libsecret-1-0",
               "Description": "Full-featured download manager\n  Motrix is a full-featured download manager that supports HTTP, FTP, BitTorrent and Magnet downloads.",
               "Homepage": "https://motrix.app",
-              "Installed-Size": "332581",
+              "Installed-Size": "332597",
               "License": "MIT",
               "Maintainer": "Dr_rOot <agalwood.net@gmail.com>",
               "Package": "motrix",
@@ -1463,18 +1463,18 @@
               "Replaces": "motrix-turbo",
               "Section": "default",
               "Vendor": "Dr_rOot <agalwood.net@gmail.com>",
-              "Version": "2.7.1"
+              "Version": "2.7.2"
             },
-            "filename": "motrix_2.7.1_arm64.deb",
-            "md5": "c2dbc29183dcdbaea7216c4dac4162dc",
-            "sha1": "447a0cf90db28cb78063f6dd30e1c0a3fd131e71",
-            "sha256": "18cffcfaf000e558fbc66a2f3df0622cb9d8ae3ba6f0663aece79689b9cb0749",
-            "sha512": "be0253845ca7a7815be1880bde91afee0dd94f7bec9048ac4bf3087e1cfb519cb6ed6d7698d9f0648866f80fd61e386ab0a179bc36358a93ff915eac265f4765",
-            "size": 107821088,
-            "upstream_version": "v2.7.1",
-            "url": "https://github.com/agalwood/Motrix/releases/download/v2.7.1/Motrix_2.7.1_arm64.deb"
+            "filename": "motrix_2.7.2_arm64.deb",
+            "md5": "9726b1c51eda1cfe04b038816b7f1427",
+            "sha1": "8fc13cb842d021d7d28ee7b59dd385a9df2a3dcd",
+            "sha256": "4b20423a7ed7a598d3e375f3399a3917b8c6daf80ddc4f1fd7e6ffc6c6aee456",
+            "sha512": "450474ae7e94f19d3a3536e41f30d7602f15b922f09c205c9ddc838cd9f715b7845172e9765f9211a6b35222fb0b4eec1ced493d8c24db2cecbd64c1f9f0890b",
+            "size": 107828804,
+            "upstream_version": "v2.7.2",
+            "url": "https://github.com/agalwood/Motrix/releases/download/v2.7.2/Motrix_2.7.2_arm64.deb"
           },
-          "resolved_at": "2026-12-19T07:58:56+00:00",
+          "resolved_at": "2026-12-23T08:51:23+00:00",
           "source": "github",
           "update_policy": "track"
         }
@@ -1542,13 +1542,13 @@
       "architectures": {
         "amd64": {
           "artifact": {
-            "asset_name": "obsidian_1.15.1_amd64.deb",
+            "asset_name": "obsidian_1.16.2_amd64.deb",
             "control": {
               "Architecture": "amd64",
               "Depends": "libgtk-3-0, libnotify4, libnss3, libxss1, libxtst6, xdg-utils, libatspi2.0-0, libuuid1, libsecret-1-0",
               "Description": "\n  Obsidian",
               "Homepage": "https://obsidian.md",
-              "Installed-Size": "347799",
+              "Installed-Size": "305497",
               "License": "UNLICENSED",
               "Maintainer": "Dynalist Inc.",
               "Package": "obsidian",
@@ -1556,18 +1556,18 @@
               "Recommends": "libappindicator3-1",
               "Section": "default",
               "Vendor": "Dynalist Inc.",
-              "Version": "1.15.1"
+              "Version": "1.16.2"
             },
-            "filename": "obsidian_1.15.1_amd64.deb",
-            "md5": "9d1fba1b972810c8fbbcfabee533d6dc",
-            "sha1": "0515a0e5d18fa16c78c880b877cf7347796b757f",
-            "sha256": "f77b6dfc8c040214f2febad2b1b9b051b6a838a47b0f4fb90a31cfcb79b8fcec",
-            "sha512": "5349036981fad92a43277a7fee064935f30dafd9f41309f427c1f4a0a6cf22543e06989ddbfe60b3fde753a1c6a001131c1640cd3fc4b404ff0c3c41a902908c",
-            "size": 107976848,
-            "upstream_version": "v1.15.1",
-            "url": "https://github.com/obsidianmd/obsidian-releases/releases/download/v1.15.1/obsidian_1.15.1_amd64.deb"
+            "filename": "obsidian_1.16.2_amd64.deb",
+            "md5": "242c339b460e202b71abdf01440c0b16",
+            "sha1": "744d7d7cf444c2847f6e5bbd27a04a5b528c543c",
+            "sha256": "e9423adc37eda5fd60abb335a4c3b5e008c204ec90dfb59b7ab68dc557bcaeaf",
+            "sha512": "df3c3865c98703ad7d8644fa52545cf3dac679a15aab7a7789a73963c9398699d16313528c2730ac6a83a70dbc1739d320702933a82c61191b16faece5579e8d",
+            "size": 107992072,
+            "upstream_version": "v1.16.2",
+            "url": "https://github.com/obsidianmd/obsidian-releases/releases/download/v1.16.2/obsidian_1.16.2_amd64.deb"
           },
-          "resolved_at": "2026-11-13T09:36:54+00:00",
+          "resolved_at": "2026-12-23T08:51:15+00:00",
           "source": "github",
           "update_policy": "track"
         }
