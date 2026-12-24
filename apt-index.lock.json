@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T08:51:27+00:00",
+  "generated_at": "2026-12-24T08:56:14+00:00",
   "packages": {
     "bat": {
       "architectures": {
@@ -461,13 +461,13 @@
       "architectures": {
         "amd64": {
           "artifact": {
-            "asset_name": "drawio-amd64-33.0.6.deb",
+            "asset_name": "drawio-amd64-33.0.9.deb",
             "control": {
               "Architecture": "amd64",
               "Depends": "libgtk-3-0, libnotify4, libnss3, libxss1, libxtst6, xdg-utils, libatspi2.0-0, libuuid1, libsecret-1-0",
               "Description": "\n  draw.io desktop",
               "Homepage": "https://github.com/jgraph/drawio",
-              "Installed-Size": "365352",
+              "Installed-Size": "362352",
               "License": "GPL-3.0-only",
               "Maintainer": "draw.io <desktop@draw.io>",
               "Package": "draw.io",
@@ -475,30 +475,30 @@
               "Recommends": "libappindicator3-1",
               "Section": "default",
               "Vendor": "draw.io <desktop@draw.io>",
-              "Version": "33.0.6"
+              "Version": "33.0.9"
             },
-            "filename": "draw.io_33.0.6_amd64.deb",
-            "md5": "0fb3cab7b28a1209edd05a887186f1e8",
-            "sha1": "48a2a42f76299708bfd47b6b591399e626b44829",
-            "sha256": "16810174f9ec5d567b021b13e048e4bea95bc663d0253ff12d803ab8e2eaef82",
-            "sha512": "007572620f7e190ff47660cd95fb2288e2042891292a24799591477441eaf94a8b59f85057baaf902d6e979fb0334bf7b5be999eaa8deecfebc246ba62a64795",
-            "size": 128939824,
-            "upstream_version": "v33.0.6",
-            "url": "https://github.com/jgraph/drawio-desktop/releases/download/v33.0.6/drawio-amd64-33.0.6.deb"
+            "filename": "draw.io_33.0.9_amd64.deb",
+            "md5": "54a7ba6e428bff12339dc8c9eb5523e5",
+            "sha1": "923562f053c3f199e13d41aa29bbffac3141692c",
+            "sha256": "906389db3214e431909eff8b882f06cbd28df363fecc77def066b6ce0f4ca8de",
+            "sha512": "9f7b5ae7ccf5396339cd3afe889cfe128e0eba2a5cf8c92fabafd801bd3725a615faccb0fe8b356d527b3cc98bf2579dd0b995dac8c6eda2b7484ba229d3f937",
+            "size": 127888256,
+            "upstream_version": "v33.0.9",
+            "url": "https://github.com/jgraph/drawio-desktop/releases/download/v33.0.9/drawio-amd64-33.0.9.deb"
           },
-          "resolved_at": "2026-12-21T09:00:55+00:00",
+          "resolved_at": "2026-12-24T08:55:52+00:00",
           "source": "github",
           "update_policy": "track"
         },
         "arm64": {
           "artifact": {
-            "asset_name": "drawio-arm64-33.0.6.deb",
+            "asset_name": "drawio-arm64-33.0.9.deb",
             "control": {
               "Architecture": "arm64",
               "Depends": "libgtk-3-0, libnotify4, libnss3, libxss1, libxtst6, xdg-utils, libatspi2.0-0, libuuid1, libsecret-1-0",
               "Description": "\n  draw.io desktop",
               "Homepage": "https://github.com/jgraph/drawio",
-              "Installed-Size": "369910",
+              "Installed-Size": "366910",
               "License": "GPL-3.0-only",
               "Maintainer": "draw.io <desktop@draw.io>",
               "Package": "draw.io",
@@ -506,18 +506,18 @@
               "Recommends": "libappindicator3-1",
               "Section": "default",
               "Vendor": "draw.io <desktop@draw.io>",
-              "Version": "33.0.6"
+              "Version": "33.0.9"
             },
-            "filename": "draw.io_33.0.6_arm64.deb",
-            "md5": "ee8a5eea696f07e9f7445d43ac728bf2",
-            "sha1": "adf62632832406fb5e78dd83da231d47260bc4d2",
-            "sha256": "182e6cd6336dc71b4aeda8ea303937eeb5a5c3eb11f2832adb13b6feb9f7c9de",
-            "sha512": "aaf2f84cbe46ef847d066ceaac3df0896c4154cc704c5ec1bd6ac0725f35155a1845efa024c2656b69e19983fb44127da83591c097f1710be166c839bd23095b",
-            "size": 123743568,
-            "upstream_version": "v33.0.6",
-            "url": "https://github.com/jgraph/drawio-desktop/releases/download/v33.0.6/drawio-arm64-33.0.6.deb"
+            "filename": "draw.io_33.0.9_arm64.deb",
+            "md5": "02cb4ac67f923278d4c3665da0bed720",
+            "sha1": "e57c58b25f30de3bd5087dc3722271a0f25e6085",
+            "sha256": "c0643be40f757f560ad0445c8be56629edbf3103d1d281a9d6505a55cb77eb64",
+            "sha512": "c5dd1db93e3e444a073e3d33fd943c3f8a1f093bd99eb81604575d013bdfbef708a878b1f7677d5f768c306daa0fa702347e3babb43713c1b7b6bbe50c431914",
+            "size": 122750100,
+            "upstream_version": "v33.0.9",
+            "url": "https://github.com/jgraph/drawio-desktop/releases/download/v33.0.9/drawio-arm64-33.0.9.deb"
           },
-          "resolved_at": "2026-12-21T09:00:57+00:00",
+          "resolved_at": "2026-12-24T08:55:54+00:00",
           "source": "github",
           "update_policy": "track"
         }
@@ -1881,13 +1881,13 @@
       "architectures": {
         "amd64": {
           "artifact": {
-            "asset_name": "teams-for-linux_2.35.1_amd64.deb",
+            "asset_name": "teams-for-linux_2.36.0_amd64.deb",
             "control": {
               "Architecture": "amd64",
               "Depends": "libgtk-3-0, libnotify4, libnss3, libxss1, libxtst6, xdg-utils, libatspi2.0-0, libuuid1, libsecret-1-0, libgbm1, libasound2t64 | libasound2",
               "Description": "Teams for Linux\n  Unofficial Microsoft Teams client for Linux using Electron. It uses the Web App and wraps it as a standalone application using Electron.",
               "Homepage": "https://github.com/IsmaelMartinez/teams-for-linux",
-              "Installed-Size": "313273",
+              "Installed-Size": "313297",
               "License": "GPL-3.0-or-later",
               "Maintainer": "Ismael Martinez <ismaelmartinez@gmail.com>",
               "Package": "teams-for-linux",
@@ -1895,30 +1895,30 @@
               "Recommends": "libappindicator3-1, fido2-tools",
               "Section": "net",
               "Vendor": "Ismael Martinez <ismaelmartinez@gmail.com>",
-              "Version": "2.35.1"
+              "Version": "2.36.0"
             },
-            "filename": "teams-for-linux_2.35.1_amd64.deb",
-            "md5": "386de9ec6b1f95f0e7518b8944c42df7",
-            "sha1": "a0fb77b75714040231c157a5786f0c408d61b220",
-            "sha256": "93b9f12fb9d49f4b7aee9bf631cd2ca0973b93fe27a6b6b13a4fe7d969a20722",
-            "sha512": "2046246240fc635bfed8afd088a1a641d5770fb6825524e2fae7971be188de9d486c49654500902bc55ae5aafd8fe175d87a24cca0d731ab78fa5d754d80cd6e",
-            "size": 117218240,
-            "upstream_version": "v2.35.1",
-            "url": "https://github.com/IsmaelMartinez/teams-for-linux/releases/download/v2.35.1/teams-for-linux_2.35.1_amd64.deb"
+            "filename": "teams-for-linux_2.36.0_amd64.deb",
+            "md5": "f685b51735a4f57eec462d882a09d0e2",
+            "sha1": "681f277d5df2d17dc47b27a99af6a26ffe567037",
+            "sha256": "c9730aefd189fcf8cf1bd4440e8eee1612406cb179faff77748d47dc2a95662f",
+            "sha512": "04ba60ad27525f6f194dc40eee7701464e03f61f255f323b26e600c396799c09501fabbfb874f539d2b7d3c300db4e3ab28e58ae1b58eaa75d65b7a7a18505ce",
+            "size": 117504156,
+            "upstream_version": "v2.36.0",
+            "url": "https://github.com/IsmaelMartinez/teams-for-linux/releases/download/v2.36.0/teams-for-linux_2.36.0_amd64.deb"
           },
-          "resolved_at": "2026-12-21T09:01:04+00:00",
+          "resolved_at": "2026-12-24T08:56:00+00:00",
           "source": "github",
           "update_policy": "track"
         },
         "arm64": {
           "artifact": {
-            "asset_name": "teams-for-linux_2.35.1_arm64.deb",
+            "asset_name": "teams-for-linux_2.36.0_arm64.deb",
             "control": {
               "Architecture": "arm64",
               "Depends": "libgtk-3-0, libnotify4, libnss3, libxss1, libxtst6, xdg-utils, libatspi2.0-0, libuuid1, libsecret-1-0, libgbm1, libasound2t64 | libasound2",
               "Description": "Teams for Linux\n  Unofficial Microsoft Teams client for Linux using Electron. It uses the Web App and wraps it as a standalone application using Electron.",
               "Homepage": "https://github.com/IsmaelMartinez/teams-for-linux",
-              "Installed-Size": "317683",
+              "Installed-Size": "317706",
               "License": "GPL-3.0-or-later",
               "Maintainer": "Ismael Martinez <ismaelmartinez@gmail.com>",
               "Package": "teams-for-linux",
@@ -1926,18 +1926,18 @@
               "Recommends": "libappindicator3-1, fido2-tools",
               "Section": "net",
               "Vendor": "Ismael Martinez <ismaelmartinez@gmail.com>",
-              "Version": "2.35.1"
+              "Version": "2.36.0"
             },
-            "filename": "teams-for-linux_2.35.1_arm64.deb",
-            "md5": "2a81c00a2a2a49cc32a5cedc57efc0d4",
-            "sha1": "b5e14712402b809f8095bf34dda3e224f7a953b3",
-            "sha256": "3fd3c99755daa1cec19c2fcc0693b10b397bd4808f4a8af9431ad0bd8187208f",
-            "sha512": "0d60f9524061ded624542ff9827dae7c207f8fa887daad84f9555e80d10cf1f5d9c25f4084087f29f2b5a563648353e1e99b395c08dab4584bdeeae8e1f08222",
-            "size": 111960988,
-            "upstream_version": "v2.35.1",
-            "url": "https://github.com/IsmaelMartinez/teams-for-linux/releases/download/v2.35.1/teams-for-linux_2.35.1_arm64.deb"
+            "filename": "teams-for-linux_2.36.0_arm64.deb",
+            "md5": "b84a30ee9272f7ab774fcbd648020e44",
+            "sha1": "6f09534f37e7c76236652887f9783405fc8d3b99",
+            "sha256": "bea7082b5e75a2419dbbf34b9838a56a9943e7287980519eba1ea9f800520b69",
+            "sha512": "8e098cf50a053bb8596d9acbe7769e7e9e478f3bcc640e55b01cc6abf0ab076590f74410e00b96f82aa038a3715c53746f55ed7c3ee324da9666b0ed71d9d3f5",
+            "size": 112127736,
+            "upstream_version": "v2.36.0",
+            "url": "https://github.com/IsmaelMartinez/teams-for-linux/releases/download/v2.36.0/teams-for-linux_2.36.0_arm64.deb"
           },
-          "resolved_at": "2026-12-21T09:01:07+00:00",
+          "resolved_at": "2026-12-24T08:56:01+00:00",
           "source": "github",
           "update_policy": "track"
         }
