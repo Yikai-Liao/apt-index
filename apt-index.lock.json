@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T08:56:14+00:00",
+  "generated_at": "2026-12-25T09:06:00+00:00",
   "packages": {
     "bat": {
       "architectures": {
@@ -66,13 +66,13 @@
       "architectures": {
         "amd64": {
           "artifact": {
-            "asset_name": "beekeeper-studio_6.3.6_amd64.deb",
+            "asset_name": "beekeeper-studio_6.3.7_amd64.deb",
             "control": {
               "Architecture": "amd64",
               "Depends": "libgtk-3-0, libnotify4, libnss3, libxss1, libxtst6, xdg-utils, libatspi2.0-0, libuuid1, libsecret-1-0, gnupg",
               "Description": "\n  An easy-to use SQL query editor and database UI for Mac, Windows, and Linux",
               "Homepage": "https://github.com/beekeeper-studio/beekeeper-studio#readme",
-              "Installed-Size": "1158282",
+              "Installed-Size": "1158290",
               "License": "unknown",
               "Maintainer": "Beekeeper Studio Team <matthew@rathbonelabs.com>",
               "Package": "beekeeper-studio",
@@ -80,30 +80,30 @@
               "Recommends": "libappindicator3-1",
               "Section": "default",
               "Vendor": "Beekeeper Studio Team <matthew@rathbonelabs.com>",
-              "Version": "6.3.6"
+              "Version": "6.3.7"
             },
-            "filename": "beekeeper-studio_6.3.6_amd64.deb",
-            "md5": "62032fd0862af269f96f9cddcf9118f8",
-            "sha1": "c5b7e490c24f9f055e7cdbb2afa7bd8fd4e0fc20",
-            "sha256": "26451c38972837b5d7fada6b050ad1f23c1ee1118952b6994dbe9f122e9e609e",
-            "sha512": "398be60df05e04027bcb8db1954829eb968ffc4a3bc13e4149d6725fb754db61ae70b569c9031709b794a065263f893a007ffc8186697b715c0f59a06dbe59db",
-            "size": 274580244,
-            "upstream_version": "v6.3.6",
-            "url": "https://github.com/beekeeper-studio/beekeeper-studio/releases/download/v6.3.6/beekeeper-studio_6.3.6_amd64.deb"
+            "filename": "beekeeper-studio_6.3.7_amd64.deb",
+            "md5": "b653415cab15480ec5fd9a905b1fbee2",
+            "sha1": "b71ebd66e25113d2a9c2416767b87249ac1d9554",
+            "sha256": "dec894506006982b1ecb8ec8ebe249d8760123eb5c9af789b0c14bd709561a3f",
+            "sha512": "84178b53df1f71fea0b48a8c980f906dc918178c6bcf88b344cbc2de5ee511b2aae7ad2cb139b0013d3ce88fdb5fa555713b4cac0700ee96e576af83f2ede723",
+            "size": 274583180,
+            "upstream_version": "v6.3.7",
+            "url": "https://github.com/beekeeper-studio/beekeeper-studio/releases/download/v6.3.7/beekeeper-studio_6.3.7_amd64.deb"
           },
-          "resolved_at": "2026-12-22T09:00:20+00:00",
+          "resolved_at": "2026-12-25T09:05:35+00:00",
           "source": "github",
           "update_policy": "track"
         },
         "arm64": {
           "artifact": {
-            "asset_name": "beekeeper-studio_6.3.6_arm64.deb",
+            "asset_name": "beekeeper-studio_6.3.7_arm64.deb",
             "control": {
               "Architecture": "arm64",
               "Depends": "libgtk-3-0, libnotify4, libnss3, libxss1, libxtst6, xdg-utils, libatspi2.0-0, libuuid1, libsecret-1-0, gnupg",
               "Description": "\n  An easy-to use SQL query editor and database UI for Mac, Windows, and Linux",
               "Homepage": "https://github.com/beekeeper-studio/beekeeper-studio#readme",
-              "Installed-Size": "1155989",
+              "Installed-Size": "1155997",
               "License": "unknown",
               "Maintainer": "Beekeeper Studio Team <matthew@rathbonelabs.com>",
               "Package": "beekeeper-studio",
@@ -111,18 +111,18 @@
               "Recommends": "libappindicator3-1",
               "Section": "default",
               "Vendor": "Beekeeper Studio Team <matthew@rathbonelabs.com>",
-              "Version": "6.3.6"
+              "Version": "6.3.7"
             },
-            "filename": "beekeeper-studio_6.3.6_arm64.deb",
-            "md5": "aeece6095b2cc9ad09cd811f1e1bb743",
-            "sha1": "b82c48eb98de76cfa17863c7d3031652a61f9443",
-            "sha256": "5ef46dd208c2abc1b8d9519d04cd955e2d33418f80c0ae3b433214e7711369d4",
-            "sha512": "e65314911cfd2a4fb2687db8eb325a9929aeb3bb4e479d4a194d495071cba3d36f2cde7ee471614d091bc98af30cd87052508b6c65851154b42330d398ca6c8f",
-            "size": 267069280,
-            "upstream_version": "v6.3.6",
-            "url": "https://github.com/beekeeper-studio/beekeeper-studio/releases/download/v6.3.6/beekeeper-studio_6.3.6_arm64.deb"
+            "filename": "beekeeper-studio_6.3.7_arm64.deb",
+            "md5": "a4501f486bb19cc27aae43005aee3430",
+            "sha1": "3335e1fa227900e61de94f560425a485008b61a2",
+            "sha256": "109d5267fa90146910844321c0afb8c95c408b17a95c50616df657658d817490",
+            "sha512": "e0dc799f1c35663c53c5c8329d338e3aa9973cad3b8d6c5aa36440f43f8add892b221eae86fbb4e21fb6ca94653e19d2da99dd209b839026724c824d344926d3",
+            "size": 267073844,
+            "upstream_version": "v6.3.7",
+            "url": "https://github.com/beekeeper-studio/beekeeper-studio/releases/download/v6.3.7/beekeeper-studio_6.3.7_arm64.deb"
           },
-          "resolved_at": "2026-12-22T09:00:24+00:00",
+          "resolved_at": "2026-12-25T09:05:39+00:00",
           "source": "github",
           "update_policy": "track"
         }
@@ -133,59 +133,59 @@
       "architectures": {
         "amd64": {
           "artifact": {
-            "asset_name": "bottom_0.15.0-1_amd64.deb",
+            "asset_name": "bottom_0.16.0-1_amd64.deb",
             "control": {
               "Architecture": "amd64",
               "Conflicts": "btm",
               "Depends": "libc6 (>= 2.34)",
               "Description": "A customizable cross-platform graphical process/system monitor for the\n terminal. Supports Linux, macOS, and Windows.\n .\n By default, bottom will look for a config file in ~/.config/bottom/bottom.toml.\n A config file can be specified using `-C`. If a config file does not exist at\n the specified or default location, a default one will be created for the user\n there.",
               "Homepage": "https://bottom.pages.dev/stable",
-              "Installed-Size": "5057",
+              "Installed-Size": "5423",
               "Maintainer": "Clement Tsang <cjhtsang@uwaterloo.ca>",
               "Package": "bottom",
               "Priority": "optional",
               "Section": "utility",
-              "Version": "0.15.0-1"
+              "Version": "0.16.0-1"
             },
-            "filename": "bottom_0.15.0-1_amd64.deb",
-            "md5": "90c480088dbd866f3cb07de5c7b29f26",
-            "sha1": "c366b92aadaece7e34bd3002dc01a98b6ff282ec",
-            "sha256": "02aabca9cd9dd41d3fbf3642e96b5a7b266027fd0ba9eb78a96e4c5eeabcd8c8",
-            "sha512": "4048c1ac3f718e9d8c2d39781531ebba8773a34ed36658543333bc7f5f78959bbe7ffd06299f0e25814ddf15978f9e82c8c4329334331197f9e78a40218deaaf",
-            "size": 1516576,
-            "upstream_version": "0.15.0",
-            "url": "https://github.com/ClementTsang/bottom/releases/download/0.15.0/bottom_0.15.0-1_amd64.deb"
+            "filename": "bottom_0.16.0-1_amd64.deb",
+            "md5": "bbe36c01acbf8d651f1dfc8526ca7c05",
+            "sha1": "69ea44cc2e7b2c081e8277d965b9de88086ed4d6",
+            "sha256": "e0842c9da3e0182d42f187d9d22a5ee4aac89580df507e905cc309d37630eaa2",
+            "sha512": "fa2d75a18ea36f036d280f4d29957a0f2ececc83f1f16bc8ff89d8d73b419e55b37a282794e3a6793d140f30b2dedce6896af9f6d595298a9f07fcd5ab44cb55",
+            "size": 1614320,
+            "upstream_version": "0.16.0",
+            "url": "https://github.com/ClementTsang/bottom/releases/download/0.16.0/bottom_0.16.0-1_amd64.deb"
           },
-          "resolved_at": "2026-11-01T09:19:12+00:00",
+          "resolved_at": "2026-12-25T09:05:33+00:00",
           "source": "github",
           "update_policy": "track"
         },
         "arm64": {
           "artifact": {
-            "asset_name": "bottom_0.15.0-1_arm64.deb",
+            "asset_name": "bottom_0.16.0-1_arm64.deb",
             "control": {
               "Architecture": "arm64",
               "Conflicts": "btm",
               "Depends": "libc6 (>= 2.34)",
               "Description": "A customizable cross-platform graphical process/system monitor for the\n terminal. Supports Linux, macOS, and Windows.\n .\n By default, bottom will look for a config file in ~/.config/bottom/bottom.toml.\n A config file can be specified using `-C`. If a config file does not exist at\n the specified or default location, a default one will be created for the user\n there.",
               "Homepage": "https://bottom.pages.dev/stable",
-              "Installed-Size": "4389",
+              "Installed-Size": "4659",
               "Maintainer": "Clement Tsang <cjhtsang@uwaterloo.ca>",
               "Package": "bottom",
               "Priority": "optional",
               "Section": "utility",
-              "Version": "0.15.0-1"
+              "Version": "0.16.0-1"
             },
-            "filename": "bottom_0.15.0-1_arm64.deb",
-            "md5": "37d679d75fe4d9884eed79ed4d184971",
-            "sha1": "ae7e6044a92572ebdd30597e48d5be1b937931f7",
-            "sha256": "1b70cef7d66fedc6df227f85d34a4238d99f3e3800cfb3fd14bafb072b6dece9",
-            "sha512": "c84d61624ec31ebb3291990a899a54988b890ca57a8ad1851b4baa59e7eb3c1e0614faecddabebad23f4c9a237d96aba6a93447093218c215c602389cd16bdb7",
-            "size": 1296112,
-            "upstream_version": "0.15.0",
-            "url": "https://github.com/ClementTsang/bottom/releases/download/0.15.0/bottom_0.15.0-1_arm64.deb"
+            "filename": "bottom_0.16.0-1_arm64.deb",
+            "md5": "d35770a215f6f67d042dda95c2d01e51",
+            "sha1": "1f15bec789fbf00a2dddaf8bac6039735d34b526",
+            "sha256": "864ce5a4a61d59e0c61b0c5da241d8c568672c3a33236241f5ba8a58f952ae8c",
+            "sha512": "5d624300db1ed1d9aab82031e69c14ecc1060bfb21c57234c68a64c22caf449cf2bc76e402919fad52d424f42ef20011e7e74cde2554f68224b9f1d9d9b9e080",
+            "size": 1373268,
+            "upstream_version": "0.16.0",
+            "url": "https://github.com/ClementTsang/bottom/releases/download/0.16.0/bottom_0.16.0-1_arm64.deb"
           },
-          "resolved_at": "2026-11-01T09:19:12+00:00",
+          "resolved_at": "2026-12-25T09:05:34+00:00",
           "source": "github",
           "update_policy": "track"
         }
