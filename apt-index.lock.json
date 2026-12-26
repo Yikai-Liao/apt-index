@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T09:06:00+00:00",
+  "generated_at": "2026-12-26T08:44:11+00:00",
   "packages": {
     "bat": {
       "architectures": {
@@ -133,7 +133,7 @@
       "architectures": {
         "amd64": {
           "artifact": {
-            "asset_name": "bottom_0.16.0-1_amd64.deb",
+            "asset_name": "bottom_0.16.1-1_amd64.deb",
             "control": {
               "Architecture": "amd64",
               "Conflicts": "btm",
@@ -145,47 +145,47 @@
               "Package": "bottom",
               "Priority": "optional",
               "Section": "utility",
-              "Version": "0.16.0-1"
+              "Version": "0.16.1-1"
             },
-            "filename": "bottom_0.16.0-1_amd64.deb",
-            "md5": "bbe36c01acbf8d651f1dfc8526ca7c05",
-            "sha1": "69ea44cc2e7b2c081e8277d965b9de88086ed4d6",
-            "sha256": "e0842c9da3e0182d42f187d9d22a5ee4aac89580df507e905cc309d37630eaa2",
-            "sha512": "fa2d75a18ea36f036d280f4d29957a0f2ececc83f1f16bc8ff89d8d73b419e55b37a282794e3a6793d140f30b2dedce6896af9f6d595298a9f07fcd5ab44cb55",
-            "size": 1614320,
-            "upstream_version": "0.16.0",
-            "url": "https://github.com/ClementTsang/bottom/releases/download/0.16.0/bottom_0.16.0-1_amd64.deb"
+            "filename": "bottom_0.16.1-1_amd64.deb",
+            "md5": "94a8b29423648c42f92118ded0eaefa6",
+            "sha1": "c96f94b72b541369f31492baa4c95884e78b7ec0",
+            "sha256": "9e5a810b2d63b79a85803650308ac075ef81447e44a4b09ec0cfd0975dace039",
+            "sha512": "f19176db5275675cc8e02724d043204b8b9f8931690b4ef432f778a65c66501423d5f722a3b20da857892e3cc7fabed6081641e9ea918c84d26b9dbee748d238",
+            "size": 1615000,
+            "upstream_version": "0.16.1",
+            "url": "https://github.com/ClementTsang/bottom/releases/download/0.16.1/bottom_0.16.1-1_amd64.deb"
           },
-          "resolved_at": "2026-12-25T09:05:33+00:00",
+          "resolved_at": "2026-12-26T08:43:51+00:00",
           "source": "github",
           "update_policy": "track"
         },
         "arm64": {
           "artifact": {
-            "asset_name": "bottom_0.16.0-1_arm64.deb",
+            "asset_name": "bottom_0.16.1-1_arm64.deb",
             "control": {
               "Architecture": "arm64",
               "Conflicts": "btm",
               "Depends": "libc6 (>= 2.34)",
               "Description": "A customizable cross-platform graphical process/system monitor for the\n terminal. Supports Linux, macOS, and Windows.\n .\n By default, bottom will look for a config file in ~/.config/bottom/bottom.toml.\n A config file can be specified using `-C`. If a config file does not exist at\n the specified or default location, a default one will be created for the user\n there.",
               "Homepage": "https://bottom.pages.dev/stable",
-              "Installed-Size": "4659",
+              "Installed-Size": "4655",
               "Maintainer": "Clement Tsang <cjhtsang@uwaterloo.ca>",
               "Package": "bottom",
               "Priority": "optional",
               "Section": "utility",
-              "Version": "0.16.0-1"
+              "Version": "0.16.1-1"
             },
-            "filename": "bottom_0.16.0-1_arm64.deb",
-            "md5": "d35770a215f6f67d042dda95c2d01e51",
-            "sha1": "1f15bec789fbf00a2dddaf8bac6039735d34b526",
-            "sha256": "864ce5a4a61d59e0c61b0c5da241d8c568672c3a33236241f5ba8a58f952ae8c",
-            "sha512": "5d624300db1ed1d9aab82031e69c14ecc1060bfb21c57234c68a64c22caf449cf2bc76e402919fad52d424f42ef20011e7e74cde2554f68224b9f1d9d9b9e080",
-            "size": 1373268,
-            "upstream_version": "0.16.0",
-            "url": "https://github.com/ClementTsang/bottom/releases/download/0.16.0/bottom_0.16.0-1_arm64.deb"
+            "filename": "bottom_0.16.1-1_arm64.deb",
+            "md5": "ccc34679c3bc254d077ee20e31b8c796",
+            "sha1": "c56db272e0f9c041b86c4748568b4b4835e9ff51",
+            "sha256": "6292bf7a61ec7e77a0ca53b02486f40030deff4851f6fc5867d38b0de96271e4",
+            "sha512": "3825b7a01a7554000d134eae95d6c2cebeed7262e7cf2d1f1634613073c6bb0c5ca544e386140d795affe03561a1292ed4b10d043b5c1baa68f2a12ab9cb1848",
+            "size": 1372808,
+            "upstream_version": "0.16.1",
+            "url": "https://github.com/ClementTsang/bottom/releases/download/0.16.1/bottom_0.16.1-1_arm64.deb"
           },
-          "resolved_at": "2026-12-25T09:05:34+00:00",
+          "resolved_at": "2026-12-26T08:43:52+00:00",
           "source": "github",
           "update_policy": "track"
         }
