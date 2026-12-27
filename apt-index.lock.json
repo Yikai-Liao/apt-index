@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T08:44:11+00:00",
+  "generated_at": "2026-12-27T08:55:50+00:00",
   "packages": {
     "bat": {
       "architectures": {
@@ -398,59 +398,59 @@
       "architectures": {
         "amd64": {
           "artifact": {
-            "asset_name": "deadbeef-static_1.10.4~alpha-1_amd64.deb",
+            "asset_name": "deadbeef-static_1.11.0~alpha-1_amd64.deb",
             "control": {
               "Architecture": "amd64",
               "Depends": "libasound2 (>> 1.0.16), libc6 (>= 2.7-1), libcairo2 (>= 1.2.4), libgcc1 (>= 1:4.1.1), libglib2.0-0 (>= 2.16.0), libgtk2.0-0 (>= 2.12.0), libx11-6",
               "Description": "The Ultimate Music Player\n DeaDBeeF (as in 0xDEADBEEF) is a cross-platform audio player\n .\n Features:\n .\n  * mp3, ogg vorbis, flac, ape, wv, wav\n  * ID3v1, ID3v2.2, ID3v2.3, ID3v2.4, APEv2, xing/info tags support\n  * character set detection for non-unicode ID3 tags - supports cp1251\n    and iso8859-1\n  * unicode tags are fully supported as well (both utf8 and ucs2)\n  * cuesheet support for mp3, ogg, flac, ape\n  * autodetection of utf8/cp1251/iso8859-1 charsets in cuesheets\n  * sid and some popular chiptune formats like nsf\n  * tracker modules like mod, s3m, it, xm, etc\n  * HVSC song length database support for sid\n  * gtk2 interface with custom highly speed/memory optimized widgets\n  * no GNOME or KDE dependencies - just gtk2 and several small libraries\n  * minimize to tray, with scrollwheel volume control\n  * drag and drop, both inside of playlist, and from filemanagers and such\n  * control playback from command line (allows global hotkeys using xbindkeys)\n  * seeking works in all supported formats\n  * plugin support; ships with several standard plugins, such as global hotkeys\n    and last.fm scrobbler; sdk is included\n  * duration calculation is as precise as possible for vbr mp3\n    files (with and without xing/info tags)",
               "Homepage": "http://deadbeef.sourceforge.net/",
-              "Installed-Size": "32077",
+              "Installed-Size": "40142",
               "Maintainer": "Oleksiy Yakovenko <waker@users.sf.net>",
               "Package": "deadbeef-static",
               "Priority": "optional",
               "Recommends": "libpulse0, libdbus-1-3",
               "Section": "sound",
-              "Version": "1.10.4-alpha-1"
+              "Version": "1.11.0-alpha-1"
             },
-            "filename": "deadbeef-static_1.10.4~alpha-1_amd64.deb",
-            "md5": "652c190334195d1c4b53e86f34073846",
-            "sha1": "7381d1df2ce60e78a4401017160d63694a00912a",
-            "sha256": "bababc875dbc68fae88f2a1dd1d86ba0439f8d2ffb9e58cb290c3f2900dff3c7",
-            "sha512": "bd43e4b17bfb6347aaf832c68823fbef37a0d949b25d592957fd5ca8a07d41b0d68dd8fd9b05ef6bc4ee4e637c8d480ddef9afefb4de62654f2e7e30b3e67b0f",
-            "size": 13282968,
-            "upstream_version": "deadbeef-static_1.10.4~alpha-1_amd64.deb",
-            "url": "https://sourceforge.net/projects/deadbeef/files/Builds/master/linux/deadbeef-static_1.10.4~alpha-1_amd64.deb/download"
+            "filename": "deadbeef-static_1.11.0~alpha-1_amd64.deb",
+            "md5": "1f46a99aaf392c5da6921ff0884a0eb7",
+            "sha1": "09a00316b3b7f7b9a91409b92537880b47e6dba8",
+            "sha256": "4bbd16be2892435f2817c9dabc4f93edcafe344d1834fffa57e8d5af13459bcb",
+            "sha512": "0482746e34b55ee9892969c70da5082599d0443a31fafb24ced94a7c7745cb62a368528e212e22e379bde0c4ab79cc120f0b381dbc2969888b76e08bbb94e242",
+            "size": 15853234,
+            "upstream_version": "deadbeef-static_1.11.0~alpha-1_amd64.deb",
+            "url": "https://sourceforge.net/projects/deadbeef/files/Builds/master/linux/deadbeef-static_1.11.0~alpha-1_amd64.deb/download"
           },
-          "resolved_at": "2026-12-03T00:36:01+00:00",
+          "resolved_at": "2026-12-27T08:55:26+00:00",
           "source": "sourceforge",
           "update_policy": "track"
         },
         "arm64": {
           "artifact": {
-            "asset_name": "deadbeef-static_1.10.4~alpha-1_arm64.deb",
+            "asset_name": "deadbeef-static_1.11.0~alpha-1_arm64.deb",
             "control": {
               "Architecture": "arm64",
               "Depends": "libasound2 (>> 1.0.16), libc6 (>= 2.7-1), libcairo2 (>= 1.2.4), libgcc1 (>= 1:4.1.1), libglib2.0-0 (>= 2.16.0), libgtk2.0-0 (>= 2.12.0), libx11-6",
               "Description": "The Ultimate Music Player\n DeaDBeeF (as in 0xDEADBEEF) is a cross-platform audio player\n .\n Features:\n .\n  * mp3, ogg vorbis, flac, ape, wv, wav\n  * ID3v1, ID3v2.2, ID3v2.3, ID3v2.4, APEv2, xing/info tags support\n  * character set detection for non-unicode ID3 tags - supports cp1251\n    and iso8859-1\n  * unicode tags are fully supported as well (both utf8 and ucs2)\n  * cuesheet support for mp3, ogg, flac, ape\n  * autodetection of utf8/cp1251/iso8859-1 charsets in cuesheets\n  * sid and some popular chiptune formats like nsf\n  * tracker modules like mod, s3m, it, xm, etc\n  * HVSC song length database support for sid\n  * gtk2 interface with custom highly speed/memory optimized widgets\n  * no GNOME or KDE dependencies - just gtk2 and several small libraries\n  * minimize to tray, with scrollwheel volume control\n  * drag and drop, both inside of playlist, and from filemanagers and such\n  * control playback from command line (allows global hotkeys using xbindkeys)\n  * seeking works in all supported formats\n  * plugin support; ships with several standard plugins, such as global hotkeys\n    and last.fm scrobbler; sdk is included\n  * duration calculation is as precise as possible for vbr mp3\n    files (with and without xing/info tags)",
               "Homepage": "http://deadbeef.sourceforge.net/",
-              "Installed-Size": "30724",
+              "Installed-Size": "40225",
               "Maintainer": "Oleksiy Yakovenko <waker@users.sf.net>",
               "Package": "deadbeef-static",
               "Priority": "optional",
               "Recommends": "libpulse0, libdbus-1-3",
               "Section": "sound",
-              "Version": "1.10.4-alpha-1"
+              "Version": "1.11.0-alpha-1"
             },
-            "filename": "deadbeef-static_1.10.4~alpha-1_arm64.deb",
-            "md5": "096f7b17288f823e99310420d8b3f05e",
-            "sha1": "20a3709b630dea5753492cf8970d518839a5ab4e",
-            "sha256": "7738981d9689e79d4e5b7c742fdd9344a11a9c1e98f1acd65327b230c155a726",
-            "sha512": "dd02cc5b49f5d39bf87c902dcbb6da8e5cdba20bc1e6d0692217fc803dce9dfb1df472c02e1950d361bd328311c02067eb732f5a735c5000aeef23fa245c5c17",
-            "size": 12829738,
-            "upstream_version": "deadbeef-static_1.10.4~alpha-1_arm64.deb",
-            "url": "https://sourceforge.net/projects/deadbeef/files/Builds/master/linux/deadbeef-static_1.10.4~alpha-1_arm64.deb/download"
+            "filename": "deadbeef-static_1.11.0~alpha-1_arm64.deb",
+            "md5": "87dfd4a0b960c1be71f1969be345a867",
+            "sha1": "1837a16f6c30b9609b81c35c25923111c5aab7a8",
+            "sha256": "46dd95e5419d03e9255ef0d371937e2aa655ede15a5aff37754007317765c3b7",
+            "sha512": "63bfe3fac91cd9f888832d671bf16aca496e3dfe63bc145faf1d5b15643f12d14412ce642879f2867974ee8e17dd81c69303e4873c8b8c8958ab8754b7093484",
+            "size": 15733400,
+            "upstream_version": "deadbeef-static_1.11.0~alpha-1_arm64.deb",
+            "url": "https://sourceforge.net/projects/deadbeef/files/Builds/master/linux/deadbeef-static_1.11.0~alpha-1_arm64.deb/download"
           },
-          "resolved_at": "2026-12-03T00:36:04+00:00",
+          "resolved_at": "2026-12-27T08:55:37+00:00",
           "source": "sourceforge",
           "update_policy": "track"
         }
