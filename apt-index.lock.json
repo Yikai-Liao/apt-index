@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T08:55:50+00:00",
+  "generated_at": "2026-12-28T09:53:45+00:00",
   "packages": {
     "bat": {
       "architectures": {
@@ -2147,59 +2147,59 @@
       "architectures": {
         "amd64": {
           "artifact": {
-            "asset_name": "wechat-x86-4.1.13.26.deb",
+            "asset_name": "wechat-x86-4.1.13.29.deb",
             "control": {
               "Architecture": "amd64",
               "Depends": "fonts-noto-cjk | google-noto-cjk-fonts",
               "Description": "wechat from Tencent",
-              "Installed-Size": "771664",
+              "Installed-Size": "771611",
               "Maintainer": "WeChat Team <>",
               "Package": "wechat",
               "Pre-Depends": "dpkg (>= 1.14.0)",
               "Priority": "optional",
               "Provides": "wechat",
               "Source": "wechat-stable",
-              "Version": "4.1.13.26"
+              "Version": "4.1.13.29"
             },
-            "filename": "wechat_4.1.13.26_amd64.deb",
-            "md5": "3293e535c3bbcde61d82a8f5b16963f8",
-            "sha1": "f1bce108c9299bdc330da706d764278ca5b1cd62",
-            "sha256": "a0db8caeee8d1e6cfe0aa5ce58710270f8d74a90ff4920f53a3fc22aa0956fe9",
-            "sha512": "b3ec30ea855e2d9a69ced8d101d20afcced81d936d9d9a619d5d374354e7bbec7bef2475cecf1f418bfc0216fbff211905be689e1107f41e993d2f4db4148549",
-            "size": 231861976,
-            "upstream_version": "4.1.13.26",
+            "filename": "wechat_4.1.13.29_amd64.deb",
+            "md5": "f85571a1bc18791eb67302ff1bb3370b",
+            "sha1": "cf80fdf2e827dc82354c1f86ba84494995cf109d",
+            "sha256": "d5b21c6e21186a58b2c2fd41712a4ef90f9452735931a6b8500e85c5b0913b0b",
+            "sha512": "83938bf6a46172d1936b91e0e2950b1b14f4d0d62f20820a084e84f4e9086599bcc7f529143edb56d0924fecf2d8c85616f7d9289ce389a813e7a64828548885",
+            "size": 231889724,
+            "upstream_version": "4.1.13.29",
             "url": "https://dldir1v6.qq.com/weixin/Universal/Linux/WeChatLinux_x86_64.deb"
           },
-          "resolved_at": "2026-10-13T09:29:06+00:00",
+          "resolved_at": "2026-12-28T09:53:37+00:00",
           "source": "aur",
           "update_policy": "track"
         },
         "arm64": {
           "artifact": {
-            "asset_name": "wechat-arm-4.1.13.26.deb",
+            "asset_name": "wechat-arm-4.1.13.29.deb",
             "control": {
               "Architecture": "arm64",
               "Depends": "fonts-noto-cjk | google-noto-cjk-fonts",
               "Description": "wechat from Tencent",
-              "Installed-Size": "734912",
+              "Installed-Size": "734894",
               "Maintainer": "WeChat Team <>",
               "Package": "wechat",
               "Pre-Depends": "dpkg (>= 1.14.0)",
               "Priority": "optional",
               "Provides": "wechat",
               "Source": "wechat-stable",
-              "Version": "4.1.13.26"
+              "Version": "4.1.13.29"
             },
-            "filename": "wechat_4.1.13.26_arm64.deb",
-            "md5": "8f0d9577d7797cc4e0816853db6f9684",
-            "sha1": "c1d5c8d4570060b09367f222fd73f543e56ba899",
-            "sha256": "374732eda88a6f3a7e4eb315e64e5fac73ef17923d504d242964f19ed1b80c75",
-            "sha512": "0983ecd98e05f7ffaef4ad275be5d6c8d8aeebe1cc996b1d4e8446e355c9d12ec7dcaba1434add018e7c6234c7f8d35709ded819404e42a852803730a58042ec",
-            "size": 211858460,
-            "upstream_version": "4.1.13.26",
+            "filename": "wechat_4.1.13.29_arm64.deb",
+            "md5": "c574a8fee7fd44203230486f4f9d6406",
+            "sha1": "b3ca2e80165bf05d2d272fd470382b795801c58c",
+            "sha256": "b9ee12ba417ff68840d57020ef7014abb23c7b4f4c00ce807672b100c90bc853",
+            "sha512": "97c626c83e43b03043c6b36cc751b0f0d85ce696b74812f8235dce33ab00a78c2350d74fb565c9e59e70d197c4bbeaad4d810c45a0d916d57dee9019ac25787d",
+            "size": 211831284,
+            "upstream_version": "4.1.13.29",
             "url": "https://dldir1v6.qq.com/weixin/Universal/Linux/WeChatLinux_arm64.deb"
           },
-          "resolved_at": "2026-10-13T09:29:15+00:00",
+          "resolved_at": "2026-12-28T09:53:45+00:00",
           "source": "aur",
           "update_policy": "track"
         }
