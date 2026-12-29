@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T09:53:45+00:00",
+  "generated_at": "2026-12-29T09:41:40+00:00",
   "packages": {
     "bat": {
       "architectures": {
@@ -361,14 +361,14 @@
       "architectures": {
         "amd64": {
           "artifact": {
-            "asset_name": "cursor_3.36.4_amd64.deb",
+            "asset_name": "cursor_3.36.17_amd64.deb",
             "control": {
               "Architecture": "amd64",
               "Conflicts": "cursor",
               "Depends": "ca-certificates, libasound2 (>= 1.0.17) | libasound2t64 (>= 1.0.17), libatk-bridge2.0-0 (>= 2.5.3) | libatk-bridge2.0-0t64 (>= 2.5.3), libatk1.0-0 (>= 2.11.90) | libatk1.0-0t64 (>= 2.11.90), libatspi2.0-0 (>= 2.9.90) | libatspi2.0-0t64 (>= 2.9.90), libc6 (>= 2.14), libc6 (>= 2.16), libc6 (>= 2.17), libc6 (>= 2.2.5), libc6 (>= 2.25), libc6 (>= 2.28), libc6 (>= 2.4), libcairo2 (>= 1.6.0) | libcairo2t64 (>= 1.6.0), libcups2 (>= 1.6.0) | libcups2t64 (>= 1.6.0), libcurl3-gnutls | libcurl3-nss | libcurl4 | libcurl3, libdbus-1-3 (>= 1.9.14) | libdbus-1-3t64 (>= 1.9.14), libexpat1 (>= 2.1~beta3) | libexpat1t64 (>= 2.1~beta3), libgbm1 (>= 17.1.0~rc2) | libgbm1t64 (>= 17.1.0~rc2), libglib2.0-0 (>= 2.12.0) | libglib2.0-0t64 (>= 2.12.0), libglib2.0-0 (>= 2.39.4) | libglib2.0-0t64 (>= 2.39.4), libgtk-3-0 (>= 3.9.10) | libgtk-3-0t64 (>= 3.9.10), libgtk-3-0 (>= 3.9.10) | libgtk-3-0t64 (>= 3.9.10) | libgtk-4-1 | libgtk-4-1t64, libnspr4 (>= 2:4.9-2~) | libnspr4t64 (>= 2:4.9-2~), libnss3 (>= 2:3.30) | libnss3t64 (>= 2:3.30), libnss3 (>= 3.26) | libnss3t64 (>= 3.26), libpango-1.0-0 (>= 1.14.0) | libpango-1.0-0t64 (>= 1.14.0), libudev1 (>= 183), libx11-6 | libx11-6t64, libx11-6 (>= 2:1.4.99.1) | libx11-6t64 (>= 2:1.4.99.1), libxcb1 (>= 1.9.2) | libxcb1t64 (>= 1.9.2), libxcomposite1 (>= 1:0.4.4-1) | libxcomposite1t64 (>= 1:0.4.4-1), libxdamage1 (>= 1:1.1) | libxdamage1t64 (>= 1:1.1), libxext6 | libxext6t64, libxfixes3 | libxfixes3t64, libxkbcommon0 (>= 0.5.0) | libxkbcommon0t64 (>= 0.5.0), libxkbfile1 (>= 1:1.1.0) | libxkbfile1t64 (>= 1:1.1.0), libxrandr2 | libxrandr2t64, xdg-utils (>= 1.0.2)",
               "Description": "The AI Code Editor.",
               "Homepage": "https://cursor.com",
-              "Installed-Size": "748435",
+              "Installed-Size": "748621",
               "Maintainer": "Cursor <hi@cursor.com>",
               "Package": "cursor",
               "Priority": "optional",
@@ -376,18 +376,18 @@
               "Recommends": "libvulkan1",
               "Replaces": "cursor",
               "Section": "devel",
-              "Version": "3.36.4-1797985397"
+              "Version": "3.36.17-1798476504"
             },
-            "filename": "cursor_3.36.4_amd64.deb",
-            "md5": "1bf4a323e6266f6006e1ffd7fc558468",
-            "sha1": "4183164270ed464afc1c294aba4da51ff9184449",
-            "sha256": "d2a02b428b7b0ec73a6b3910dd07a67d884ed2a0837e8b4816ddbce8478e63b3",
-            "sha512": "bc157726195ae83f6653004a23edca5320ed7aee570ca7354b4633c1ee1888a8ce57e2b5c19c939609f2c33499b58f7e7803c63deee07b6f7b6866a8709db22d",
-            "size": 193001664,
-            "upstream_version": "3.36.4",
-            "url": "https://downloads.cursor.com/production/5bc9968f8fd296fb222e9752a5194c9ae05aa76c/linux/x64/deb/amd64/deb/cursor_3.36.4_amd64.deb"
+            "filename": "cursor_3.36.17_amd64.deb",
+            "md5": "38a582894b5648d25b876c917f0e8f27",
+            "sha1": "8b367eaee233537874f570d82862a5324e61ac66",
+            "sha256": "0a60e07c99043c4f72b9d081dbed9d8924de95d061793e9413efb203daaf8953",
+            "sha512": "9ba3f66d928b8e87cc04b7dd86bed404df4fea2443e9f43088d4297b9a9d5cacecdc11c4dffddb5698e2ab5affe9310a70971837514b2a5e0a43e6c0c87248ff",
+            "size": 193043104,
+            "upstream_version": "3.36.17",
+            "url": "https://downloads.cursor.com/production/5c09263f429eb7cf507fe340eafd085d06af34b3/linux/x64/deb/amd64/deb/cursor_3.36.17_amd64.deb"
           },
-          "resolved_at": "2026-12-23T08:51:15+00:00",
+          "resolved_at": "2026-12-29T09:41:25+00:00",
           "source": "aur",
           "update_policy": "track"
         }
