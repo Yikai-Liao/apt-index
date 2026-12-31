@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T09:25:22+00:00",
+  "generated_at": "2026-12-31T09:30:47+00:00",
   "packages": {
     "bat": {
       "architectures": {
@@ -361,14 +361,14 @@
       "architectures": {
         "amd64": {
           "artifact": {
-            "asset_name": "cursor_3.37.7_amd64.deb",
+            "asset_name": "cursor_3.37.9_amd64.deb",
             "control": {
               "Architecture": "amd64",
               "Conflicts": "cursor",
               "Depends": "ca-certificates, libasound2 (>= 1.0.17) | libasound2t64 (>= 1.0.17), libatk-bridge2.0-0 (>= 2.5.3) | libatk-bridge2.0-0t64 (>= 2.5.3), libatk1.0-0 (>= 2.11.90) | libatk1.0-0t64 (>= 2.11.90), libatspi2.0-0 (>= 2.9.90) | libatspi2.0-0t64 (>= 2.9.90), libc6 (>= 2.14), libc6 (>= 2.16), libc6 (>= 2.17), libc6 (>= 2.2.5), libc6 (>= 2.25), libc6 (>= 2.28), libc6 (>= 2.4), libcairo2 (>= 1.6.0) | libcairo2t64 (>= 1.6.0), libcups2 (>= 1.6.0) | libcups2t64 (>= 1.6.0), libcurl3-gnutls | libcurl3-nss | libcurl4 | libcurl3, libdbus-1-3 (>= 1.9.14) | libdbus-1-3t64 (>= 1.9.14), libexpat1 (>= 2.1~beta3) | libexpat1t64 (>= 2.1~beta3), libgbm1 (>= 17.1.0~rc2) | libgbm1t64 (>= 17.1.0~rc2), libglib2.0-0 (>= 2.12.0) | libglib2.0-0t64 (>= 2.12.0), libglib2.0-0 (>= 2.39.4) | libglib2.0-0t64 (>= 2.39.4), libgtk-3-0 (>= 3.9.10) | libgtk-3-0t64 (>= 3.9.10), libgtk-3-0 (>= 3.9.10) | libgtk-3-0t64 (>= 3.9.10) | libgtk-4-1 | libgtk-4-1t64, libnspr4 (>= 2:4.9-2~) | libnspr4t64 (>= 2:4.9-2~), libnss3 (>= 2:3.30) | libnss3t64 (>= 2:3.30), libnss3 (>= 3.26) | libnss3t64 (>= 3.26), libpango-1.0-0 (>= 1.14.0) | libpango-1.0-0t64 (>= 1.14.0), libudev1 (>= 183), libx11-6 | libx11-6t64, libx11-6 (>= 2:1.4.99.1) | libx11-6t64 (>= 2:1.4.99.1), libxcb1 (>= 1.9.2) | libxcb1t64 (>= 1.9.2), libxcomposite1 (>= 1:0.4.4-1) | libxcomposite1t64 (>= 1:0.4.4-1), libxdamage1 (>= 1:1.1) | libxdamage1t64 (>= 1:1.1), libxext6 | libxext6t64, libxfixes3 | libxfixes3t64, libxkbcommon0 (>= 0.5.0) | libxkbcommon0t64 (>= 0.5.0), libxkbfile1 (>= 1:1.1.0) | libxkbfile1t64 (>= 1:1.1.0), libxrandr2 | libxrandr2t64, xdg-utils (>= 1.0.2)",
               "Description": "The AI Code Editor.",
               "Homepage": "https://cursor.com",
-              "Installed-Size": "789029",
+              "Installed-Size": "788824",
               "Maintainer": "Cursor <hi@cursor.com>",
               "Package": "cursor",
               "Priority": "optional",
@@ -376,18 +376,18 @@
               "Recommends": "libvulkan1",
               "Replaces": "cursor",
               "Section": "devel",
-              "Version": "3.37.7-1798595742"
+              "Version": "3.37.9-1798656652"
             },
-            "filename": "cursor_3.37.7_amd64.deb",
-            "md5": "d092ecb31a0df0425ca34bc13ca78ec1",
-            "sha1": "b794dac6d4e96be05e954033e4228e8b88795c82",
-            "sha256": "fa20948e3964fdf8b305e9d95a89235b398d8de2215508c47841a9486b8e068c",
-            "sha512": "d176443413176d6b0717f2ee7a4c3005c4d6ca52dbe2d591e0cbd5fd6219fa88bc6485fd6e85a1da6e87f1f9db081e39ab0eb1f45fa90cecc8f429390052a662",
-            "size": 203478660,
-            "upstream_version": "3.37.7",
-            "url": "https://downloads.cursor.com/production/be9b735cfbfa6dbd3e7a13d4dc8ec8b7f98e3d6e/linux/x64/deb/amd64/deb/cursor_3.37.7_amd64.deb"
+            "filename": "cursor_3.37.9_amd64.deb",
+            "md5": "c9afc968b26662dcefbc94c559efdba3",
+            "sha1": "33fed734af6bc577e55e4192c3e9f72ec6dad95d",
+            "sha256": "e10463f346fa8145c68027cdb0c4033fecf523646c8984a617984e9ef7f69599",
+            "sha512": "44d73e7ef40d00ccb939ff97a2011bd56a2e63188a691fc1caa6599bcf72e4508ad9607c3564ee221e538f6a69163b2adcb81be9b3ce3ff26d2921a497da1ac0",
+            "size": 203464832,
+            "upstream_version": "3.37.9",
+            "url": "https://downloads.cursor.com/production/7dd8d6c50e5b31703f6680c0f888041fe403ee92/linux/x64/deb/amd64/deb/cursor_3.37.9_amd64.deb"
           },
-          "resolved_at": "2026-12-30T09:25:04+00:00",
+          "resolved_at": "2026-12-31T09:30:27+00:00",
           "source": "aur",
           "update_policy": "track"
         }
@@ -600,23 +600,23 @@
               "Depends": "libc6 (>= 2.35)",
               "Description": "Fast neofetch-like system information tool\n fastfetch is a neofetch-like tool for fetching system information and displaying them in a pretty way. It is written mostly in C to achieve much better performance.",
               "Homepage": "https://github.com/fastfetch-cli/fastfetch",
-              "Installed-Size": "4623",
+              "Installed-Size": "4671",
               "Maintainer": "Carter Li <zhangsongcui@live.cn>",
               "Package": "fastfetch",
               "Priority": "optional",
               "Section": "utils",
-              "Version": "2.73.1"
+              "Version": "2.74.0"
             },
             "filename": "fastfetch-linux-amd64.deb",
-            "md5": "e5e289ea77e4b3948a898ea8c2ef4a6a",
-            "sha1": "f3b98115229c5f8b84045c66b54658ef4430cd8d",
-            "sha256": "2654351546c3a3ecb81f8ace541d797a35c88aa350b69649108d83ab07c2cc39",
-            "sha512": "e11bab6f6ff1e8ce91234fad1b4b51d86a08d7b1d9a7b73fedbb68d303e0be2b6de0ccf735bf4039e54db22463ffdf9cd2d732351eb4420f95d4427aa9cc4cd3",
-            "size": 1539716,
-            "upstream_version": "2.73.1",
-            "url": "https://github.com/fastfetch-cli/fastfetch/releases/download/2.73.1/fastfetch-linux-amd64.deb"
+            "md5": "ee8a38ff5a5d8a11ba8a2ce7748f6e5b",
+            "sha1": "735329970aafdb277af50a84fb41412e9348f22a",
+            "sha256": "7119da62107dff163d4856ade1a3dc084cc36c183656f6903f4c4560f9421c9a",
+            "sha512": "dd3c993e1a333d48b79678eda016514f913e9f9ea40abfa74708ee6b513a21587485d5473116e4d3adf2f1a1179c9272654f717577b3daadfa7cc5b620b7b4d4",
+            "size": 1565376,
+            "upstream_version": "2.74.0",
+            "url": "https://github.com/fastfetch-cli/fastfetch/releases/download/2.74.0/fastfetch-linux-amd64.deb"
           },
-          "resolved_at": "2026-12-20T08:16:13+00:00",
+          "resolved_at": "2026-12-31T09:30:22+00:00",
           "source": "github",
           "update_policy": "track"
         },
@@ -628,23 +628,23 @@
               "Depends": "libc6 (>= 2.35)",
               "Description": "Fast neofetch-like system information tool\n fastfetch is a neofetch-like tool for fetching system information and displaying them in a pretty way. It is written mostly in C to achieve much better performance.",
               "Homepage": "https://github.com/fastfetch-cli/fastfetch",
-              "Installed-Size": "4426",
+              "Installed-Size": "4486",
               "Maintainer": "Carter Li <zhangsongcui@live.cn>",
               "Package": "fastfetch",
               "Priority": "optional",
               "Section": "utils",
-              "Version": "2.73.1"
+              "Version": "2.74.0"
             },
-            "filename": "fastfetch_2.73.1_arm64.deb",
-            "md5": "63a80308f5e4b840e6c2eb4d7ac14e7a",
-            "sha1": "e2de064a311328d3032e0fa21fd902d69032fc96",
-            "sha256": "9067204d178549d4109dc264b629f496c46af84ceb913648048d5c7d5cdfce78",
-            "sha512": "9483a87117b07e73618f3e960d9c48a033a1a25b83277bffe879dc9ed8296d5ff8863d174ac25f5e4affe3937787c2a14e79d9d79cc5b287a72fa025ed10d31a",
-            "size": 1569672,
-            "upstream_version": "2.73.1",
-            "url": "https://github.com/fastfetch-cli/fastfetch/releases/download/2.73.1/fastfetch-linux-aarch64.deb"
+            "filename": "fastfetch_2.74.0_arm64.deb",
+            "md5": "d6e5d06382e36c66fbf64b070e63fb9b",
+            "sha1": "a4ecfab3941b84bc82b752d5dd37c2f981af52c8",
+            "sha256": "2eb49684c193382e9030b7a4a2aedc2c05e9cc8c6fa2a6aa7b735e527e6ecdf1",
+            "sha512": "afd7abb802d5c6da4c7432ed1952cd5701b207ae39a7d7ea186083b09772eb48fe946080cc798bb1fcb6eba61eff24c2f932eb08ca8a7f18b02eb54d94edd175",
+            "size": 1603226,
+            "upstream_version": "2.74.0",
+            "url": "https://github.com/fastfetch-cli/fastfetch/releases/download/2.74.0/fastfetch-linux-aarch64.deb"
           },
-          "resolved_at": "2026-12-20T08:16:14+00:00",
+          "resolved_at": "2026-12-31T09:30:23+00:00",
           "source": "github",
           "update_policy": "track"
         }
@@ -1881,13 +1881,13 @@
       "architectures": {
         "amd64": {
           "artifact": {
-            "asset_name": "teams-for-linux_2.36.0_amd64.deb",
+            "asset_name": "teams-for-linux_2.37.0_amd64.deb",
             "control": {
               "Architecture": "amd64",
               "Depends": "libgtk-3-0, libnotify4, libnss3, libxss1, libxtst6, xdg-utils, libatspi2.0-0, libuuid1, libsecret-1-0, libgbm1, libasound2t64 | libasound2",
               "Description": "Teams for Linux\n  Unofficial Microsoft Teams client for Linux using Electron. It uses the Web App and wraps it as a standalone application using Electron.",
               "Homepage": "https://github.com/IsmaelMartinez/teams-for-linux",
-              "Installed-Size": "313297",
+              "Installed-Size": "313892",
               "License": "GPL-3.0-or-later",
               "Maintainer": "Ismael Martinez <ismaelmartinez@gmail.com>",
               "Package": "teams-for-linux",
@@ -1895,30 +1895,30 @@
               "Recommends": "libappindicator3-1, fido2-tools",
               "Section": "net",
               "Vendor": "Ismael Martinez <ismaelmartinez@gmail.com>",
-              "Version": "2.36.0"
+              "Version": "2.37.0"
             },
-            "filename": "teams-for-linux_2.36.0_amd64.deb",
-            "md5": "f685b51735a4f57eec462d882a09d0e2",
-            "sha1": "681f277d5df2d17dc47b27a99af6a26ffe567037",
-            "sha256": "c9730aefd189fcf8cf1bd4440e8eee1612406cb179faff77748d47dc2a95662f",
-            "sha512": "04ba60ad27525f6f194dc40eee7701464e03f61f255f323b26e600c396799c09501fabbfb874f539d2b7d3c300db4e3ab28e58ae1b58eaa75d65b7a7a18505ce",
-            "size": 117504156,
-            "upstream_version": "v2.36.0",
-            "url": "https://github.com/IsmaelMartinez/teams-for-linux/releases/download/v2.36.0/teams-for-linux_2.36.0_amd64.deb"
+            "filename": "teams-for-linux_2.37.0_amd64.deb",
+            "md5": "b572b58abe08bbb38472265668e055ce",
+            "sha1": "a3c87854007e4624cc754a70bcddb0fceaf9b5ec",
+            "sha256": "f7ccd47c414c32a06525d19bd943e90acf393b1ca887002a733b119fa7db5888",
+            "sha512": "6e4e182055dd532f2994c425a676e754607c13460d93259bc7de5baf8e910596619bd12021a94baf88b65985e02c950c7bf881b5c6165b46d3390ccd29f4a519",
+            "size": 117682352,
+            "upstream_version": "v2.37.0",
+            "url": "https://github.com/IsmaelMartinez/teams-for-linux/releases/download/v2.37.0/teams-for-linux_2.37.0_amd64.deb"
           },
-          "resolved_at": "2026-12-24T08:56:00+00:00",
+          "resolved_at": "2026-12-31T09:30:33+00:00",
           "source": "github",
           "update_policy": "track"
         },
         "arm64": {
           "artifact": {
-            "asset_name": "teams-for-linux_2.36.0_arm64.deb",
+            "asset_name": "teams-for-linux_2.37.0_arm64.deb",
             "control": {
               "Architecture": "arm64",
               "Depends": "libgtk-3-0, libnotify4, libnss3, libxss1, libxtst6, xdg-utils, libatspi2.0-0, libuuid1, libsecret-1-0, libgbm1, libasound2t64 | libasound2",
               "Description": "Teams for Linux\n  Unofficial Microsoft Teams client for Linux using Electron. It uses the Web App and wraps it as a standalone application using Electron.",
               "Homepage": "https://github.com/IsmaelMartinez/teams-for-linux",
-              "Installed-Size": "317706",
+              "Installed-Size": "318450",
               "License": "GPL-3.0-or-later",
               "Maintainer": "Ismael Martinez <ismaelmartinez@gmail.com>",
               "Package": "teams-for-linux",
@@ -1926,18 +1926,18 @@
               "Recommends": "libappindicator3-1, fido2-tools",
               "Section": "net",
               "Vendor": "Ismael Martinez <ismaelmartinez@gmail.com>",
-              "Version": "2.36.0"
+              "Version": "2.37.0"
             },
-            "filename": "teams-for-linux_2.36.0_arm64.deb",
-            "md5": "b84a30ee9272f7ab774fcbd648020e44",
-            "sha1": "6f09534f37e7c76236652887f9783405fc8d3b99",
-            "sha256": "bea7082b5e75a2419dbbf34b9838a56a9943e7287980519eba1ea9f800520b69",
-            "sha512": "8e098cf50a053bb8596d9acbe7769e7e9e478f3bcc640e55b01cc6abf0ab076590f74410e00b96f82aa038a3715c53746f55ed7c3ee324da9666b0ed71d9d3f5",
-            "size": 112127736,
-            "upstream_version": "v2.36.0",
-            "url": "https://github.com/IsmaelMartinez/teams-for-linux/releases/download/v2.36.0/teams-for-linux_2.36.0_arm64.deb"
+            "filename": "teams-for-linux_2.37.0_arm64.deb",
+            "md5": "4e6851b41349ed8e20ab8f532e65dad4",
+            "sha1": "1d314f478ff1ce76d86583be33439b8a2553827b",
+            "sha256": "8fa0e1f32887204b897329f038b55da7efee529ec836d0b7b4efa4dbc8a1225e",
+            "sha512": "2de82d50c4de2e6c22bb6fcbaffd185c912ac488aa0668fb1fb57712218514b3e34549d7cb1dd3239d5342559cd3946f1e9fd4d774866007185b6f3837b60cc7",
+            "size": 112418548,
+            "upstream_version": "v2.37.0",
+            "url": "https://github.com/IsmaelMartinez/teams-for-linux/releases/download/v2.37.0/teams-for-linux_2.37.0_arm64.deb"
           },
-          "resolved_at": "2026-12-24T08:56:01+00:00",
+          "resolved_at": "2026-12-31T09:30:34+00:00",
           "source": "github",
           "update_policy": "track"
         }
